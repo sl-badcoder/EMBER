@@ -2401,9 +2401,15 @@ retry_candidates:
     return chunk ? root_chunk_from_chunk(pmm, chunk) : NULL;
 }
 
+typedef struct
+{
+    uvm_gpu_root_chunk_t *root;
+    bool was_cached;
+} uvm_pending_eviction_t;
+
 // Select and reclaim one root through the existing VA-block eviction path.
 static bool eager_eviction_one(uvm_pmm_gpu_t *pmm,
-                                uvm_gpu_root_chunk_t **out_root,
+                                uvm_pending_eviction_t *pending,
                                 uvm_eviction_candidates_t *candidates)
 {
     NvU64 diagnostic_start = uvm_perf_diag_begin();
@@ -2458,26 +2464,74 @@ static bool eager_eviction_one(uvm_pmm_gpu_t *pmm,
         return false;
     }
 
-    uvm_spin_lock(&pmm->list_lock);
-    if (observed_valid)
+    if (observed_valid) {
+        uvm_spin_lock(&pmm->list_lock);
         adaptive_replacement_feedback(pmm, last_access_ns > ready_ns);
-    if (cached_root)
-        ++pmm->eager_eviction.cached_root_releases;
-    else
-        ++pmm->eager_eviction.allocated_root_releases;
-    uvm_spin_unlock(&pmm->list_lock);
+        uvm_spin_unlock(&pmm->list_lock);
+    }
 
     // Keep the root pinned until the caller drains the submitted batch.
-    *out_root = root_chunk;
+    pending->root = root_chunk;
+    pending->was_cached = cached_root;
     return true;
 }
 
-static unsigned eager_eviction_batch(uvm_pmm_gpu_t *pmm, unsigned limit, unsigned low)
+static bool eager_eviction_drain(uvm_pmm_gpu_t *pmm, const uvm_pending_eviction_t *pending, NvU64 reuse_target)
+{
+    uvm_gpu_root_chunk_t *root = pending->root;
+    uvm_gpu_chunk_t *chunk = &root->chunk;
+    NV_STATUS status = NV_OK;
+    bool retained = false;
+
+    if (reuse_target) {
+        uvm_pmm_gpu_root_chunk_lock(pmm, root);
+        status = uvm_tracker_wait(&root->tracker);
+        if (status != NV_OK)
+            UVM_ASSERT(uvm_global_get_status() != NV_OK);
+        // A previous waiter may already have cleared a failed tracker.
+        else
+            status = uvm_global_get_status();
+
+        uvm_spin_lock(&pmm->list_lock);
+        // Check headroom again after the wait: other frees may have filled it.
+        if (status == NV_OK && chunk_is_root_chunk(chunk) && uvm_gpu_chunk_is_user(chunk) &&
+            chunk->state == UVM_PMM_GPU_CHUNK_STATE_TEMP_PINNED && !chunk->in_eviction &&
+            !chunk->parent && !chunk->suballoc && !chunk->va_block && !chunk->va_space &&
+            list_empty(&chunk->list) && prefetch_free_bytes_locked(pmm) < reuse_target) {
+            // Eviction cleared is_zero. Keep the initialized tracker and
+            // publish on the non-zero free list with a new VAB generation.
+            vab_root_changed(root);
+            chunk_unpin(pmm, chunk, UVM_PMM_GPU_CHUNK_STATE_FREE);
+            chunk_update_lists_locked(pmm, chunk);
+            retained = true;
+        }
+        uvm_spin_unlock(&pmm->list_lock);
+        uvm_pmm_gpu_root_chunk_unlock(pmm, root);
+    }
+
+    if (!retained) {
+        free_root_chunk(pmm, root, FREE_ROOT_CHUNK_MODE_DEFAULT);
+        uvm_spin_lock(&pmm->list_lock);
+        ++pmm->vab_stats.background_roots_freed;
+        if (pending->was_cached)
+            ++pmm->eager_eviction.cached_root_releases;
+        else
+            ++pmm->eager_eviction.allocated_root_releases;
+        if (status != NV_OK)
+            ++pmm->vab_stats.background_failures;
+        uvm_spin_unlock(&pmm->list_lock);
+    }
+
+    return status == NV_OK;
+}
+
+static unsigned eager_eviction_batch(uvm_pmm_gpu_t *pmm, unsigned limit, unsigned low, NvU64 reuse_target)
 {
     // Bound stack use and outstanding pinned VRAM independently of the module
-    // parameter. Copies for these roots can run before the first PMA free waits.
-    uvm_gpu_root_chunk_t *pending[UVM_EVICTION_CANDIDATES_MAX];
+    // parameter. Copies for these roots can run before the first drain waits.
+    uvm_pending_eviction_t pending[UVM_EVICTION_CANDIDATES_MAX];
     unsigned submitted = 0;
+    unsigned reclaimed = 0;
     unsigned count;
     unsigned i;
     bool exhausted = false;
@@ -2498,18 +2552,17 @@ static unsigned eager_eviction_batch(uvm_pmm_gpu_t *pmm, unsigned limit, unsigne
         }
 
         // Drain successful submissions even if selecting a later root failed.
-        // free_root_chunk waits for each root's tracker before releasing VRAM.
         for (i = 0; i < count; ++i) {
             NvU64 diagnostic_start = uvm_perf_diag_begin();
-            free_root_chunk(pmm, pending[i], FREE_ROOT_CHUNK_MODE_DEFAULT);
+            if (eager_eviction_drain(pmm, &pending[i], reuse_target))
+                ++reclaimed;
+            else
+                exhausted = true;
             uvm_perf_diag_end(UVM_PERF_DIAG_EVICTION_DRAIN, diagnostic_start);
-            uvm_spin_lock(&pmm->list_lock);
-            ++pmm->vab_stats.background_roots_freed;
-            uvm_spin_unlock(&pmm->list_lock);
         }
     }
 
-    return submitted;
+    return reclaimed;
 }
 
 static bool replacement_eviction_work(uvm_pmm_gpu_t *pmm, unsigned batch_count)
@@ -2543,10 +2596,11 @@ static bool replacement_eviction_work(uvm_pmm_gpu_t *pmm, unsigned batch_count)
 
     // Zero disables the legacy low-watermark stop. The explicit limit bounds
     // reclaim to the observed shortage, rather than draining to a percentage.
-    evicted = eager_eviction_batch(pmm, limit, 0);
+    evicted = eager_eviction_batch(pmm, limit, 0, uvm_pmm_to_gpu(pmm)->mem_info.numa.enabled ? 0 : needed);
 
     uvm_spin_lock(&pmm->list_lock);
     pmm->eager_eviction.replacement_roots -= min(evicted, pmm->eager_eviction.replacement_roots);
+    // Both retained roots and PMA releases make space for replacement.
     pmm->eager_eviction.replacement_freed_roots += evicted;
     productive = evicted == limit && pmm->eager_eviction.replacement_roots != 0;
     pmm->eager_eviction.active = false;
@@ -2643,7 +2697,7 @@ static void eager_eviction_work_impl(struct work_struct *work)
     pmm->eager_eviction.active = true;
     uvm_spin_unlock(&pmm->list_lock);
 
-    evicted = eager_eviction_batch(pmm, batch_count, low);
+    evicted = eager_eviction_batch(pmm, batch_count, low, 0);
 
     uvm_spin_lock(&pmm->list_lock);
     usage = eager_eviction_usage_percent(pmm);

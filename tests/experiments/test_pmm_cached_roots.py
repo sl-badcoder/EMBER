@@ -15,6 +15,9 @@ PRELUDE=r'''
 typedef uint64_t NvU64; typedef unsigned NvU32;
 typedef unsigned uvm_pmm_gpu_chunk_state_t;
 typedef unsigned uvm_pmm_gpu_memory_type_t;
+typedef NvU64 uvm_chunk_size_t;
+#define UVM_PMM_LIST_ZERO 1
+#define UVM_PMM_LIST_NO_ZERO 0
 #define UVM_PMM_GPU_CHUNK_STATE_FREE 0
 #define UVM_PMM_GPU_CHUNK_STATE_ALLOCATED 1
 #define UVM_PMM_GPU_CHUNK_STATE_TEMP_PINNED 2
@@ -57,13 +60,25 @@ static void uvm_pmm_gpu_root_chunk_lock(uvm_pmm_gpu_t *p,uvm_gpu_root_chunk_t *r
 static void uvm_pmm_gpu_root_chunk_unlock(uvm_pmm_gpu_t *p,uvm_gpu_root_chunk_t *r) {(void)p;(void)r;}
 static void uvm_tracker_init(int *t) {*t=1;}
 static void vab_root_changed(uvm_gpu_root_chunk_t *r) {(void)r;}
+static uvm_gpu_chunk_t *free_candidate;
+static unsigned num_subchunks(uvm_gpu_chunk_t *c) {(void)c;return 2;}
+static bool chunk_is_in_eviction(uvm_pmm_gpu_t *p,uvm_gpu_chunk_t *c) {(void)p;return c->in_eviction;}
+static uvm_gpu_chunk_t *find_free_chunk_locked(uvm_pmm_gpu_t *p,unsigned type,uvm_chunk_size_t size,unsigned zero) {
+ assert(p->list_lock && size==UVM_CHUNK_SIZE_MAX);
+ if (free_candidate->list.linked && free_candidate->type==type && free_candidate->is_zero==zero)
+  return free_candidate;
+ return NULL;
+}
 '''
 CASES=r'''
 int main(void) {
  uvm_pmm_gpu_t p={.lock=1,.pma_lock=1};uvm_gpu_root_chunk_t r={.chunk={.state=4}};
  // A PMA batch adds unclaimed user roots to the reusable cache.
  init_root_chunk(&p,0,&r,0,false);assert(p.root_chunks.cached_free_root_count==1);
- p.list_lock=1;chunk_pin(&p,&r.chunk);assert(!p.root_chunks.cached_free_root_count&&p.root_chunks.pinned_count==1);
+ free_candidate=&r.chunk;
+ assert(claim_free_chunk(&p,0,UVM_CHUNK_SIZE_MAX)==&r.chunk);
+ assert(!p.root_chunks.cached_free_root_count&&p.root_chunks.pinned_count==1&&!r.chunk.list.linked);
+ p.list_lock=1;
  chunk_unpin(&p,&r.chunk,1);assert(!p.root_chunks.cached_free_root_count);
  chunk_free_locked(&p,&r.chunk);assert(p.root_chunks.cached_free_root_count==1);
  // A root selected for mandatory cache draining loses credit immediately,
@@ -88,7 +103,7 @@ int main(void) {
 '''
 def main():
  source=(ROOT/'kernel-open/nvidia-uvm/uvm_pmm_gpu.c').read_text();code=PRELUDE
- for name in ('chunk_pin','chunk_unpin','chunk_start_eviction','init_root_chunk','chunk_free_locked'):
+ for name in ('chunk_pin','chunk_unpin','chunk_start_eviction','init_root_chunk','chunk_free_locked','claim_free_chunk'):
   code+=function(source,name)
  code+=CASES
  with tempfile.TemporaryDirectory(prefix='cached-roots-') as d:

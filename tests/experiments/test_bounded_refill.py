@@ -42,10 +42,16 @@ static unsigned prepares;
 static void vab_prepare_roots(uvm_pmm_gpu_t *p) {assert(!p->list_lock);++prepares;}
 static unsigned expedited;
 static void mod_delayed_work(int q,int*w,unsigned long d){assert(!q&&w&&!d);++expedited;}
-static unsigned eager_eviction_batch(uvm_pmm_gpu_t *p,unsigned limit,unsigned low) {
+static unsigned eager_eviction_batch(uvm_pmm_gpu_t *p,unsigned limit,unsigned low,NvU64 reuse_target) {
  assert(!p->list_lock && p->eager_eviction.active && !p->eager_eviction.prefetch_count);
  assert(limit && limit<=16 && !low);++batch_calls;unsigned freed=min(limit,max_batch);
- p->pma_stats->numFreePages64k+=(NvU64)freed*UVM_CHUNK_SIZE_MAX/UVM_PAGE_SIZE_64K;
+ if (gpu.mem_info.numa.enabled) {
+  assert(!reuse_target);
+  p->pma_stats->numFreePages64k+=(NvU64)freed*UVM_CHUNK_SIZE_MAX/UVM_PAGE_SIZE_64K;
+ } else {
+  assert(reuse_target==(96ULL<<20));
+  p->root_chunks.cached_free_root_count+=freed;
+ }
  return freed;
 }
 '''
@@ -72,10 +78,10 @@ int main(void) {
  assert(replacement_eviction_work(&p,16) && p.eager_eviction.replacement_roots==16);
  assert(!replacement_eviction_work(&p,16) && !p.eager_eviction.replacement_roots);
  assert(batch_calls==3 && p.eager_eviction.replacement_freed_roots==48);
- assert(stats.numFreePages64k*UVM_PAGE_SIZE_64K==(96ULL<<20));
+ assert(!stats.numFreePages64k && p.root_chunks.cached_free_root_count==48);
  assert(begin(UVM_CHUNK_SIZE_MAX)==UVM_CHUNK_SIZE_MAX);
  assert(p.eager_eviction.prefetch_count==1 && p.eager_eviction.budget.reserved_bytes==UVM_CHUNK_SIZE_MAX);
- stats.numFreePages64k-=UVM_CHUNK_SIZE_MAX/UVM_PAGE_SIZE_64K;
+ --p.root_chunks.cached_free_root_count;
  uvm_pmm_gpu_eager_eviction_prefetch_end(&p,&r,UVM_CHUNK_SIZE_MAX,true);
  assert(!p.eager_eviction.prefetch_count && !p.eager_eviction.budget.reserved_bytes);
  assert(!replacement_eviction_work(&p,16) && batch_calls==3);
@@ -93,6 +99,8 @@ int main(void) {
  assert(!p.eager_eviction.budget.reserved_bytes);
  reset();p.root_chunks.cached_free_root_count=48;gpu.mem_info.numa.enabled=true;
  assert(!begin(UVM_CHUNK_SIZE_MAX) && p.eager_eviction.replacement_roots==48);
+ assert(replacement_eviction_work(&p,16) && p.eager_eviction.replacement_roots==32);
+ assert(stats.numFreePages64k*UVM_PAGE_SIZE_64K==(32ULL<<20) && p.root_chunks.cached_free_root_count==48);
  // Cap-only denial cannot request replacement or exceed inflight bytes.
  reset();stats.numFreePages64k=(1024ULL<<20)/UVM_PAGE_SIZE_64K;
  assert(begin(32ULL<<20)==(32ULL<<20));uvm_prefetch_reservation_t held=r;

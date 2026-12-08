@@ -79,8 +79,8 @@ static unsigned uvm_perf_prefetch_refault_max_neighbors=1;
 #define NSEC_PER_MSEC 1000000ULL
 struct chunk;
 struct list_head { struct chunk *first; };
-typedef struct chunk { struct { struct chunk *next; } list; bool is_zero, claimed; NvU64 address; unsigned state; void *va_block; } uvm_gpu_chunk_t;
-typedef struct { uvm_gpu_chunk_t chunk; NvU64 vab_generation,vab_ready_generation,vab_ready_ns; } uvm_gpu_root_chunk_t;
+typedef struct chunk { struct { struct chunk *next; } list; struct chunk *parent; struct { unsigned allocated; } *suballoc; bool in_eviction; bool is_zero, claimed; NvU64 address; unsigned state; void *va_block, *va_space; } uvm_gpu_chunk_t;
+typedef struct { uvm_gpu_chunk_t chunk; int tracker; NvU64 vab_generation,vab_ready_generation,vab_ready_ns; } uvm_gpu_root_chunk_t;
 /* VAB stats */
 typedef struct { int dummy; } uvm_parent_gpu_t;
 typedef struct { uvm_parent_gpu_t *parent; struct { NvU64 size; struct {bool enabled;} numa; } mem_info; } uvm_gpu_t;
@@ -101,7 +101,16 @@ static bool uvm_gpu_vab_get_recency(uvm_parent_gpu_t *p,const uvm_vab_snapshot_t
     if(mock_recency_race || uvm_vab_classify(s,address,size,ready)==UVM_VAB_REGION_UNKNOWN)return false;
     *last=max(ready,mock_recency[address/UVM_CHUNK_SIZE_MAX]); return true;
 }
-static unsigned visits, evictions, freed, mock_usage, fail_at;
+static unsigned visits, evictions, freed, mock_usage, fail_at, waits;
+static NV_STATUS tracker_error;
+#define UVM_PMM_GPU_CHUNK_STATE_TEMP_PINNED 7
+#define list_empty(list) (!(list)->next)
+static bool chunk_is_root_chunk(uvm_gpu_chunk_t *c) {(void)c;return true;}
+static bool uvm_gpu_chunk_is_user(uvm_gpu_chunk_t *c) {(void)c;return true;}
+static void uvm_pmm_gpu_root_chunk_lock(uvm_pmm_gpu_t *p,uvm_gpu_root_chunk_t *r) {assert(!p->list_lock && r->tracker==1);}
+static void uvm_pmm_gpu_root_chunk_unlock(uvm_pmm_gpu_t *p,uvm_gpu_root_chunk_t *r) {assert(!p->list_lock && !r->tracker);}
+static NV_STATUS uvm_tracker_wait(int *tracker) {assert(*tracker==1);*tracker=0;++waits;return tracker_error;}
+static NV_STATUS uvm_global_get_status(void) {return tracker_error;}
 static int migration_status;
 #define list_for_each_entry(entry,head,member) for((entry)=(head)->first;(entry) && (++visits,1);(entry)=(entry)->member.next)
 static uvm_gpu_chunk_t *list_first_chunk(struct list_head *h) {return h->first;}
@@ -120,24 +129,43 @@ static void chunk_start_eviction(uvm_pmm_gpu_t *p,uvm_gpu_chunk_t *c) {
 }
 static bool chunk_is_evictable(uvm_pmm_gpu_t *p,uvm_gpu_chunk_t *c) {assert(p->list_lock);return !c->claimed && c->state==UVM_PMM_GPU_CHUNK_STATE_ALLOCATED;}
 static NV_STATUS evict_root_chunk(uvm_pmm_gpu_t *p,uvm_gpu_root_chunk_t *r,int context) {
-    assert(p->lock && !p->list_lock && r->chunk.claimed && context==PMM_CONTEXT_DEFAULT);++evictions;return fail_at && evictions==fail_at ? 1 : migration_status;
+    assert(p->lock && !p->list_lock && r->chunk.claimed && context==PMM_CONTEXT_DEFAULT);++evictions;
+    if (fail_at && evictions==fail_at) return 1;
+    if (migration_status) return migration_status;
+    r->chunk.list.next=NULL;r->chunk.va_block=NULL;r->chunk.is_zero=false;
+    r->chunk.state=UVM_PMM_GPU_CHUNK_STATE_TEMP_PINNED;r->tracker=1;
+    return NV_OK;
 }
 static unsigned eager_eviction_usage_percent(uvm_pmm_gpu_t *p) {(void)p;return mock_usage;}
 static unsigned eager_eviction_usage_percent_pending(uvm_pmm_gpu_t *p,unsigned pending) {(void)p;return mock_usage-pending;}
 static void free_root_chunk(uvm_pmm_gpu_t *p,uvm_gpu_root_chunk_t *r,int mode) {assert(!p->lock && !p->list_lock && r->chunk.claimed && mode==0);++freed;--mock_usage;}
+static void chunk_unpin(uvm_pmm_gpu_t *p,uvm_gpu_chunk_t *c,unsigned state) {
+ assert(p->list_lock && !root_chunk_from_chunk(p,c)->tracker && c->state==UVM_PMM_GPU_CHUNK_STATE_TEMP_PINNED);
+ c->state=state;c->claimed=false;++p->root_chunks.cached_free_root_count;
+}
+static void chunk_update_lists_locked(uvm_pmm_gpu_t *p,uvm_gpu_chunk_t *c) {
+ assert(p->list_lock && c->state==UVM_PMM_GPU_CHUNK_STATE_FREE && !c->is_zero);
+ c->list.next=p->free_list[UVM_PMM_LIST_NO_ZERO].first;p->free_list[UVM_PMM_LIST_NO_ZERO].first=c;
+}
 '''
 
 SCENARIOS = r'''
+static bool select_one(uvm_pmm_gpu_t *p,uvm_gpu_root_chunk_t **out,uvm_eviction_candidates_t *candidates) {
+ uvm_pending_eviction_t pending;
+ if (!eager_eviction_one(p,&pending,candidates)) return false;
+ *out=pending.root;
+ return true;
+}
 static bool one(uvm_pmm_gpu_t *p,uvm_gpu_root_chunk_t **out) {
  uvm_eviction_candidates_t candidates={.limit=1};
- return eager_eviction_one(p,out,&candidates);
+ return select_one(p,out,&candidates);
 }
 static uvm_pmm_gpu_t p;
 static uvm_gpu_root_chunk_t roots[256];
 static void reset(void){
  memset(&p,0,sizeof(p));memset(roots,0,sizeof(roots));memset(&mock_snapshot,0,sizeof(mock_snapshot));
  mock_now=1000000000ULL;uvm_perf_vab_min_residency_ms=100;uvm_perf_prefetch_replacement_enable=false;
- visits=evictions=freed=fail_at=0;mock_usage=100;migration_status=0;snapshot_calls=0;
+ visits=evictions=freed=fail_at=waits=0;tracker_error=NV_OK;mock_usage=100;migration_status=0;snapshot_calls=0;
  memset(mock_recency,0,sizeof(mock_recency));mock_recency_race=false;
  mock_snapshot.valid=true;mock_snapshot.eviction_enabled=true;mock_snapshot.lru_enabled=true;
  mock_snapshot.sampled_ns=mock_now;mock_snapshot.linear_base=0;mock_snapshot.granularity=5;
@@ -223,7 +251,7 @@ int main(void){
  assert(!one(&p,&out));
  // A batch scans the used list once and preserves oldest-first ordering.
  reset();for(unsigned i=0;i<6;++i){add(i,2);mock_recency[i]=mock_now-(i+1)*NSEC_PER_MSEC;}
- assert(eager_eviction_batch(&p,4,0)==4);
+ assert(eager_eviction_batch(&p,4,0,0)==4);
  assert(visits==6 && roots[5].chunk.claimed && roots[4].chunk.claimed &&
         roots[3].chunk.claimed && roots[2].chunk.claimed && !roots[1].chunk.claimed);
  // At realistic list sizes a full 16-victim batch still makes one scan.
@@ -236,68 +264,85 @@ int main(void){
    for(unsigned j=0;j<256;++j)
      if(!roots[j].chunk.claimed && (best==256 || max(roots[j].vab_ready_ns,mock_recency[j])<max(roots[best].vab_ready_ns,mock_recency[best]) ||
         (max(roots[j].vab_ready_ns,mock_recency[j])==max(roots[best].vab_ready_ns,mock_recency[best]) && j>best)))best=j;
-   assert(eager_eviction_one(&p,&out,&ranked)&&out==&roots[best]);
+   assert(select_one(&p,&out,&ranked)&&out==&roots[best]);
  }
  assert(visits==256);
  reset();for(unsigned i=0;i<256;++i)add(i,2);
- assert(eager_eviction_batch(&p,16,0)==16 && visits==256);
+ assert(eager_eviction_batch(&p,16,0,0)==16 && visits==256);
  printf("Selection scan regression: 256 visits for 16 victims (previously 3976).\n");
  // Larger configured batches collect another bounded group after draining.
  reset();for(unsigned i=0;i<256;++i)add(i,2);
- assert(eager_eviction_batch(&p,32,0)==32 && visits==256+240);
+ assert(eager_eviction_batch(&p,32,0,0)==32 && visits==256+240);
  // Candidate generations and current VAB evidence are revalidated before use.
  reset();for(unsigned i=0;i<4;++i)add(i,2);
  uvm_eviction_candidates_t candidates={.limit=4};
  uvm_spin_lock(&p.list_lock);eviction_candidates_collect(&p,&mock_snapshot,&candidates);uvm_spin_unlock(&p.list_lock);
  vab_root_changed(&roots[3]);mock_snapshot.access_bits[0]=1ULL<<2;
- assert(eager_eviction_one(&p,&out,&candidates)&&out==&roots[1]);
- assert(eager_eviction_one(&p,&out,&candidates)&&out==&roots[0]);
- assert(!eager_eviction_one(&p,&out,&candidates));
+ assert(select_one(&p,&out,&candidates)&&out==&roots[1]);
+ assert(select_one(&p,&out,&candidates)&&out==&roots[0]);
+ assert(!select_one(&p,&out,&candidates));
  // Roots claimed by another caller are skipped, without rescanning.
  reset();for(unsigned i=0;i<3;++i)add(i,2);
  candidates=(uvm_eviction_candidates_t){.limit=3};
  uvm_spin_lock(&p.list_lock);eviction_candidates_collect(&p,&mock_snapshot,&candidates);uvm_spin_unlock(&p.list_lock);
  roots[2].chunk.claimed=true;
- assert(eager_eviction_one(&p,&out,&candidates)&&out==&roots[1]);
+ assert(select_one(&p,&out,&candidates)&&out==&roots[1]);
  mock_recency_race=true;
- assert(!eager_eviction_one(&p,&out,&candidates));
+ assert(!select_one(&p,&out,&candidates));
  assert(!roots[0].chunk.claimed && visits==5);
  // A newer sample reranks candidates using current recency.
  reset();for(unsigned i=0;i<3;++i){add(i,2);mock_recency[i]=mock_now-(i+1)*NSEC_PER_MSEC;}
  candidates=(uvm_eviction_candidates_t){.limit=2};
- assert(eager_eviction_one(&p,&out,&candidates)&&out==&roots[2]);
+ assert(select_one(&p,&out,&candidates)&&out==&roots[2]);
  ++mock_snapshot.sampled_ns;++mock_now;mock_recency[1]=mock_now;
- assert(eager_eviction_one(&p,&out,&candidates)&&out==&roots[0]);
+ assert(select_one(&p,&out,&candidates)&&out==&roots[0]);
  // If the cached best root becomes hot, one refill finds an outside root.
  reset();for(unsigned i=0;i<3;++i)add(i,2);
  candidates=(uvm_eviction_candidates_t){.limit=1};
  uvm_spin_lock(&p.list_lock);eviction_candidates_collect(&p,&mock_snapshot,&candidates);uvm_spin_unlock(&p.list_lock);
  mock_snapshot.access_bits[0]=1ULL<<2;
- assert(eager_eviction_one(&p,&out,&candidates)&&out==&roots[1]);
+ assert(select_one(&p,&out,&candidates)&&out==&roots[1]);
  assert(candidates.refilled && p.vab_stats.background_hot_skips>0);
  // An invalidation before a successful pick is remembered until exhaustion.
  reset();for(unsigned i=0;i<3;++i)add(i,2);
  candidates=(uvm_eviction_candidates_t){.limit=2};
  uvm_spin_lock(&p.list_lock);eviction_candidates_collect(&p,&mock_snapshot,&candidates);uvm_spin_unlock(&p.list_lock);
  mock_snapshot.access_bits[0]=1ULL<<2;
- assert(eager_eviction_one(&p,&out,&candidates)&&out==&roots[1]);
- assert(eager_eviction_one(&p,&out,&candidates)&&out==&roots[0]);
+ assert(select_one(&p,&out,&candidates)&&out==&roots[1]);
+ assert(select_one(&p,&out,&candidates)&&out==&roots[0]);
  assert(candidates.refilled);
  // Expired snapshots never authorize a cached eviction.
  reset();add(0,2);candidates=(uvm_eviction_candidates_t){.limit=1};
  uvm_spin_lock(&p.list_lock);eviction_candidates_collect(&p,&mock_snapshot,&candidates);uvm_spin_unlock(&p.list_lock);
  mock_now+=301;
- assert(!eager_eviction_one(&p,&out,&candidates)&&!evictions);
+ assert(!select_one(&p,&out,&candidates)&&!evictions);
  // Non-LRU selection stops scanning once the batch has enough cold roots.
  reset();for(unsigned i=0;i<6;++i)add(i,2);mock_snapshot.lru_enabled=false;
- assert(eager_eviction_batch(&p,2,0)==2&&visits==2);
+ assert(eager_eviction_batch(&p,2,0,0)==2&&visits==2);
  // Completed frees and failures are counted separately; batches stop at low.
  reset();for(unsigned i=0;i<5;++i)add(i,2);
- assert(eager_eviction_batch(&p,16,98)==2&&p.vab_stats.background_roots_freed==2);
+ assert(eager_eviction_batch(&p,16,98,0)==2&&p.vab_stats.background_roots_freed==2);
  reset();for(unsigned i=0;i<5;++i)add(i,2);fail_at=2;
- assert(eager_eviction_batch(&p,16,95)==1&&p.vab_stats.background_failures==1);
+ assert(eager_eviction_batch(&p,16,95,0)==1&&p.vab_stats.background_failures==1);
  uvm_pmm_gpu_vab_stats_t stats;uvm_pmm_gpu_vab_stats(&p,&mock_snapshot,&stats);
  assert(stats.eligible_roots==3&&stats.used_cold==3);
+ // Replacement publishes a drained non-zero root up to the headroom target.
+ reset();uvm_perf_prefetch_replacement_enable=true;add(0,2);add(1,2);
+ assert(eager_eviction_batch(&p,2,0,UVM_CHUNK_SIZE_MAX)==2 && waits==2 && freed==1);
+ assert(p.root_chunks.cached_free_root_count==1 && p.vab_stats.background_roots_freed==1);
+ assert(p.eager_eviction.allocated_root_releases==1 && !p.eager_eviction.cached_root_releases);
+ uvm_gpu_chunk_t *cached=p.free_list[UVM_PMM_LIST_NO_ZERO].first;
+ assert(cached && cached->state==UVM_PMM_GPU_CHUNK_STATE_FREE && !cached->is_zero && !cached->va_block);
+ assert(root_chunk_from_chunk(&p,cached)->vab_generation==2 && !root_chunk_from_chunk(&p,cached)->vab_ready_ns);
+ uvm_mutex_lock(&p.lock);assert(pick_root_chunk_to_evict(&p)==root_chunk_from_chunk(&p,cached));uvm_mutex_unlock(&p.lock);
+ // Legacy recovery returns an already-free root to PMA and classifies the release.
+ reset();roots[0].chunk.state=UVM_PMM_GPU_CHUNK_STATE_FREE;p.free_list[UVM_PMM_LIST_NO_ZERO].first=&roots[0].chunk;
+ assert(eager_eviction_batch(&p,1,98,0)==1 && !waits && freed==1);
+ assert(p.eager_eviction.cached_root_releases==1 && !p.eager_eviction.allocated_root_releases);
+ // Tracker failure releases the root and supplies no replacement progress.
+ reset();uvm_perf_prefetch_replacement_enable=true;add(0,2);tracker_error=1;
+ assert(!eager_eviction_batch(&p,1,0,UVM_CHUNK_SIZE_MAX) && waits==1 && freed==1);
+ assert(!p.root_chunks.cached_free_root_count && p.vab_stats.background_failures==1);
  // Statistics expose idle, mature-but-unretired cohorts without changing policy.
  reset();
  p.eager_eviction.budget.cohorts[0]=(uvm_prefetch_cohort_t){.id=1,.tick=1,.blocks=32,.returns=16};
@@ -341,7 +386,9 @@ def main():
     start = source.index('#define UVM_EVICTION_CANDIDATES_MAX')
     end = source.index('// One used-list scan', start)
     code += source[start:end]
-    for name in ('vab_root_changed','vab_root_state','vab_pick_allocated','get_first_allocated_chunk','vab_pick_root','pick_root_chunk_to_evict','eviction_candidate_newer','eviction_candidates_sift','eviction_candidates_collect','eviction_candidates_pick','eager_eviction_one','eager_eviction_batch','uvm_pmm_gpu_vab_stats'):
+    start = source.rindex('typedef struct', 0, source.index('} uvm_pending_eviction_t;'))
+    code += source[start:source.index('// Select and reclaim one root', start)]
+    for name in ('vab_root_changed','vab_root_state','vab_pick_allocated','get_first_allocated_chunk','vab_pick_root','pick_root_chunk_to_evict','eviction_candidate_newer','eviction_candidates_sift','eviction_candidates_collect','eviction_candidates_pick','eager_eviction_one','eager_eviction_drain','eager_eviction_batch','uvm_pmm_gpu_vab_stats'):
         code+=function(source,name)
     code+=SCENARIOS
     with tempfile.TemporaryDirectory(prefix='demand-first-eviction-') as directory:
