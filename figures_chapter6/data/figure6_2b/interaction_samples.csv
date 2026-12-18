@@ -1,0 +1,35 @@
+workload,setting,parameter_1,parameter_2,repeat,runtime_s,output_token_throughput,source_log
+k-means,small_small,8,4,1,1.25888,,20261215_132703_27373/00001_kmeans_none_uvm1_run1/uvm/kmeans_none_12GiB_run1.log
+k-means,small_small,8,4,2,1.17051,,20261215_132703_27373/00002_kmeans_none_uvm1_run2/uvm/kmeans_none_12GiB_run1.log
+k-means,small_large,8,32,1,1.2,,20261215_132703_27373/00003_kmeans_none_uvm2_run1/uvm/kmeans_none_12GiB_run1.log
+k-means,small_large,8,32,2,1.24651,,20261215_132703_27373/00004_kmeans_none_uvm2_run2/uvm/kmeans_none_12GiB_run1.log
+k-means,large_small,64,4,1,1.27194,,20261215_132703_27373/00005_kmeans_none_uvm3_run1/uvm/kmeans_none_12GiB_run1.log
+k-means,large_small,64,4,2,1.34351,,20261215_132703_27373/00006_kmeans_none_uvm3_run2/uvm/kmeans_none_12GiB_run1.log
+k-means,large_large,64,32,1,1.16449,,20261215_132703_27373/00007_kmeans_none_uvm4_run1/uvm/kmeans_none_12GiB_run1.log
+k-means,large_large,64,32,2,1.14917,,20261215_132703_27373/00008_kmeans_none_uvm4_run2/uvm/kmeans_none_12GiB_run1.log
+radix-sort,small_small,8,4,1,3.272774,,20261215_132703_27373/00009_thrust_sort_none_uvm1_run1/run.log
+radix-sort,small_small,8,4,2,3.270452,,20261215_132703_27373/00010_thrust_sort_none_uvm1_run2/run.log
+radix-sort,small_large,8,32,1,3.328215,,20261215_132703_27373/00011_thrust_sort_none_uvm2_run1/run.log
+radix-sort,small_large,8,32,2,3.346307,,20261215_132703_27373/00012_thrust_sort_none_uvm2_run2/run.log
+radix-sort,large_small,64,4,1,3.310829,,20261215_132703_27373/00013_thrust_sort_none_uvm3_run1/run.log
+radix-sort,large_small,64,4,2,3.349658,,20261215_132703_27373/00014_thrust_sort_none_uvm3_run2/run.log
+radix-sort,large_large,64,32,1,3.396424,,20261215_132703_27373/00015_thrust_sort_none_uvm4_run1/run.log
+radix-sort,large_large,64,32,2,3.367210,,20261215_132703_27373/00016_thrust_sort_none_uvm4_run2/run.log
+k-means,base,32,16,1,1.07874,,20261215_125417_3814/00013_kmeans_none_uvm7_run1/uvm/kmeans_none_12GiB_run1.log
+k-means,base,32,16,2,1.09199,,20261215_125417_3814/00014_kmeans_none_uvm7_run2/uvm/kmeans_none_12GiB_run1.log
+radix-sort,base,32,16,1,3.455690,,20261215_130223_25488/00013_thrust_sort_none_uvm7_run1/run.log
+radix-sort,base,32,16,2,3.430251,,20261215_130223_25488/00014_thrust_sort_none_uvm7_run2/run.log
+vLLM,base,32,16,1,,102.22814361733805,20261215_134646_26831/00013_vllm_managed_uvm7_run1/result.json
+vLLM,small_small,8,4,1,,130.88681139393626,20261215_152055_7268/00001_vllm_managed_uvm1_run1/result.json
+vLLM,small_large,8,32,1,,130.5354615751704,20261215_152055_7268/00002_vllm_managed_uvm2_run1/result.json
+vLLM,large_small,64,4,1,,127.18655219901947,20261215_152055_7268/00003_vllm_managed_uvm3_run1/result.json
+vLLM,large_large,64,32,1,,96.04300182730424,20261215_152055_7268/00004_vllm_managed_uvm4_run1/result.json
+crystal,base,32,16,1,0.2575121538461539,, /Users/senadlemesgalera/__ME__/University/TUM/Finish/thesis/plots/data/raw/20261215_154914_39794/00030_crystal_none_uvm15_run2/run.log
+crystal,base,32,16,2,0.26773853846153844,, /Users/senadlemesgalera/__ME__/University/TUM/Finish/thesis/plots/data/raw/20261215_154914_39794/00038_crystal_none_uvm19_run2/run.log
+crystal,small_small,8,4,1,0.27877076923076927,, /Users/senadlemesgalera/__ME__/University/TUM/Finish/thesis/plots/data/raw/20261215_163913_162892/00001_crystal_none_uvm1_run1/run.log
+crystal,small_small,8,4,2,0.27162200000000003,, /Users/senadlemesgalera/__ME__/University/TUM/Finish/thesis/plots/data/raw/20261215_163913_162892/00002_crystal_none_uvm1_run2/run.log
+crystal,small_large,8,32,1,0.26793930769230767,, /Users/senadlemesgalera/__ME__/University/TUM/Finish/thesis/plots/data/raw/20261215_163913_162892/00003_crystal_none_uvm2_run1/run.log
+crystal,small_large,8,32,2,0.28649992307692307,, /Users/senadlemesgalera/__ME__/University/TUM/Finish/thesis/plots/data/raw/20261215_163913_162892/00004_crystal_none_uvm2_run2/run.log
+crystal,large_small,64,4,1,0.2479703076923077,, /Users/senadlemesgalera/__ME__/University/TUM/Finish/thesis/plots/data/raw/20261215_163913_162892/00005_crystal_none_uvm3_run1/run.log
+crystal,large_large,64,32,1,0.24201407692307692,, /Users/senadlemesgalera/__ME__/University/TUM/Finish/thesis/plots/data/raw/20261215_163913_162892/00007_crystal_none_uvm4_run1/run.log
+crystal,large_large,64,32,2,0.24593192307692308,, /Users/senadlemesgalera/__ME__/University/TUM/Finish/thesis/plots/data/raw/20261215_163913_162892/00008_crystal_none_uvm4_run2/run.log

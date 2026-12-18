@@ -1,0 +1,14 @@
+configuration,repeat,output_tokens_per_second,source_file,usage
+uvm,1,94.43275349075896,20261216_103020_7626/00003_vllm_managed_run1/result.json,mean_and_range
+uvm,2,94.4361932944881,20261216_103020_7626/00004_vllm_managed_run2/result.json,mean_and_range
+uvm,3,76.27360249939642,results-vllm/kv-uvm-batch-24.json (pass 0),mean_and_range
+uvm_without_tbn,1,36.26980330868826,20261216_105801_64304/00003_vllm_managed_run1/result.json,mean_and_range
+uvm_without_tbn,2,36.33445129255469,20261216_105801_64304/00004_vllm_managed_run2/result.json,mean_and_range
+zero_copy,1,13.202214116368705,00009_vllm_managed_zero_copy_run1/result.json,mean_and_range
+zero_copy,2,13.19610974729103,00010_vllm_managed_zero_copy_run2/result.json,mean_and_range
+prefetch,1,27.81933419452792,00011_vllm_managed_prefetch_run1/result.json,mean_and_range
+prefetch,2,27.80887859697109,00012_vllm_managed_prefetch_run2/result.json,mean_and_range
+base_eviction,1,27.477105573613724,00013_vllm_managed_base_eviction_run1/result.json,mean_and_range
+base_eviction,2,27.481578001116194,00014_vllm_managed_base_eviction_run2/result.json,mean_and_range
+our_eviction,1,136.30571988295233,00015_vllm_managed_our_eviction_run1/result.json,mean_and_range
+our_eviction,2,137.2124499184399,00016_vllm_managed_our_eviction_run2/result.json,mean_and_range

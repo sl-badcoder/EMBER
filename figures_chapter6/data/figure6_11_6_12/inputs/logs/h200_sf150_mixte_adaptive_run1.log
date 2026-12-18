@@ -1,0 +1,3160 @@
+  (cd /work/master_thesis/benchmark && python3 /work/master_thesis/benchmark/scripts/prepare_crystal.py --source /work/master_thesis/benchmark/crystal --cache /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/crystal_data/sf150 --work /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source --scale-factor 150 --variant none --jobs 1)
++ make clean
+rm -f dbgen qgen build.o driver.o bm_utils.o rnd.o print.o load_stub.o bcd2.o speed_seed.o text.o permute.o build.o bm_utils.o qgen.o rnd.o varsub.o text.o bcd2.o permute.o speed_seed.o 
++ make -j1 dbgen
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89   -c -o build.o build.c
+build.c: In function ‘gen_phone’:
+build.c:80:25: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+   80 |     sprintf(target, "%02d", 10 + (ind % NATIONS_MAX));
+      |                      ~~~^   ~~~~~~~~~~~~~~~~~~~~~~~~
+      |                         |      |
+      |                         int    long int
+      |                      %02ld
+build.c:81:29: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+   81 |     sprintf(target + 3, "%03d", acode);
+      |                          ~~~^   ~~~~~
+      |                             |   |
+      |                             int long int
+      |                          %03ld
+build.c:82:29: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+   82 |     sprintf(target + 7, "%03d", exchg);
+      |                          ~~~^   ~~~~~
+      |                             |   |
+      |                             int long int
+      |                          %03ld
+build.c:83:30: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+   83 |     sprintf(target + 11, "%04d", number);
+      |                           ~~~^   ~~~~~~
+      |                              |   |
+      |                              int long int
+      |                           %04ld
+build.c: In function ‘gen_category’:
+build.c:94:27: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+   94 |   sprintf(target + 4, "%01d", num1);
+      |                        ~~~^   ~~~~
+      |                           |   |
+      |                           int long int
+      |                        %01ld
+build.c:95:27: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+   95 |   sprintf(target + 5, "%01d", num2);
+      |                        ~~~^   ~~~~
+      |                           |   |
+      |                           int long int
+      |                        %01ld
+In file included from build.c:22:
+build.c: In function ‘mk_cust’:
+dss.h:362:23: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long int’ [-Wformat=]
+  362 | #define  C_NAME_FMT   "%s%09d"
+      |                       ^~~~~~~~
+build.c:104:26: note: in expansion of macro ‘C_NAME_FMT’
+  104 |         sprintf(c->name, C_NAME_FMT, C_NAME_TAG, n_cust);
+      |                          ^~~~~~~~~~
+dss.h:362:29: note: format string is defined here
+  362 | #define  C_NAME_FMT   "%s%09d"
+      |                          ~~~^
+      |                             |
+      |                             int
+      |                          %09ld
+build.c: In function ‘mk_part’:
+build.c:413:30: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long int’ [-Wformat=]
+  413 |         sprintf(p->mfgr, "%s%d", "MFGR#", mfgr);
+      |                             ~^            ~~~~
+      |                              |            |
+      |                              int          long int
+      |                             %ld
+build.c:416:30: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long int’ [-Wformat=]
+  416 |     sprintf(p->category, "%s%d", p->mfgr,cat);
+      |                             ~^           ~~~
+      |                              |           |
+      |                              int         long int
+      |                             %ld
+build.c:420:30: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long int’ [-Wformat=]
+  420 |         sprintf(p->brand,"%s%d",p->category,brnd);
+      |                             ~^              ~~~~
+      |                              |              |
+      |                              int            long int
+      |                             %ld
+build.c: In function ‘mk_time’:
+dss.h:520:17: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+  520 |    sprintf(tgt, "19%02d%02d%02d", yr, mn, dy)
+      |                 ^~~~~~~~~~~~~~~~
+build.c:565:17: note: in expansion of macro ‘PR_DATE’
+  565 |                 PR_DATE(t->alpha, y, m,
+      |                 ^~~~~~~
+dss.h:520:23: note: format string is defined here
+  520 |    sprintf(tgt, "19%02d%02d%02d", yr, mn, dy)
+      |                    ~~~^
+      |                       |
+      |                       int
+      |                    %02ld
+dss.h:520:17: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long int’ [-Wformat=]
+  520 |    sprintf(tgt, "19%02d%02d%02d", yr, mn, dy)
+      |                 ^~~~~~~~~~~~~~~~
+build.c:565:17: note: in expansion of macro ‘PR_DATE’
+  565 |                 PR_DATE(t->alpha, y, m,
+      |                 ^~~~~~~
+dss.h:520:27: note: format string is defined here
+  520 |    sprintf(tgt, "19%02d%02d%02d", yr, mn, dy)
+      |                        ~~~^
+      |                           |
+      |                           int
+      |                        %02ld
+dss.h:520:17: warning: format ‘%d’ expects argument of type ‘int’, but argument 5 has type ‘long int’ [-Wformat=]
+  520 |    sprintf(tgt, "19%02d%02d%02d", yr, mn, dy)
+      |                 ^~~~~~~~~~~~~~~~
+build.c:565:17: note: in expansion of macro ‘PR_DATE’
+  565 |                 PR_DATE(t->alpha, y, m,
+      |                 ^~~~~~~
+dss.h:520:31: note: format string is defined here
+  520 |    sprintf(tgt, "19%02d%02d%02d", yr, mn, dy)
+      |                            ~~~^
+      |                               |
+      |                               int
+      |                            %02ld
+build.c: In function ‘gen_city’:
+build.c:613:35: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+  613 |     sprintf(cityName+CITY_FIX-1,"%d",randomPick);
+      |                                  ~^  ~~~~~~~~~~
+      |                                   |  |
+      |                                   |  long int
+      |                                   int
+      |                                  %ld
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89   -c -o driver.o driver.c
+driver.c: In function ‘partial’:
+driver.c:605:67: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long int’ [-Wformat=]
+  605 |                 fprintf (stderr, "\tStarting to load stage %d of %d for %s...",
+      |                                                                  ~^
+      |                                                                   |
+      |                                                                   int
+      |                                                                  %ld
+  606 |                         s, children, tdefs[tbl].comment);
+      |                            ~~~~~~~~                                
+      |                            |
+      |                            long int
+driver.c: In function ‘pload’:
+driver.c:634:45: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+  634 |                 fprintf (stderr, "Starting %d children to load %s",
+      |                                            ~^
+      |                                             |
+      |                                             int
+      |                                            %ld
+  635 |                         children, tdefs[tbl].comment);
+      |                         ~~~~~~~~             
+      |                         |
+      |                         long int
+driver.c: In function ‘main’:
+driver.c:1019:59: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+ 1019 |                                 "Generating update pair #%d for %s [pid: %d]",
+      |                                                          ~^
+      |                                                           |
+      |                                                           int
+      |                                                          %ld
+ 1020 |                                 upd_num + 1, tdefs[LINE].comment, DSS_PROC);
+      |                                 ~~~~~~~~~~~                
+      |                                         |
+      |                                         long int
+driver.c:1118:90: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 5 has type ‘__pid_t’ {aka ‘int’} [-Wformat=]
+ 1118 |                                                 fprintf (stderr, "%s data for %s [pid: %ld]",
+      |                                                                                        ~~^
+      |                                                                                          |
+      |                                                                                          long int
+      |                                                                                        %d
+driver.c:1125:80: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+ 1125 |                                         printf("Validation checksum for %s at %d GB: %0x\n",
+      |                                                                               ~^
+      |                                                                                |
+      |                                                                                int
+      |                                                                               %ld
+ 1126 |                                                  tdefs[i].name, scale, tdefs[i].vtotal);
+      |                                                                 ~~~~~           
+      |                                                                 |
+      |                                                                 long int
+driver.c:1125:88: warning: format ‘%x’ expects argument of type ‘unsigned int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+ 1125 |                                         printf("Validation checksum for %s at %d GB: %0x\n",
+      |                                                                                      ~~^
+      |                                                                                        |
+      |                                                                                        unsigned int
+      |                                                                                      %0lx
+ 1126 |                                                  tdefs[i].name, scale, tdefs[i].vtotal);
+      |                                                                        ~~~~~~~~~~~~~~~  
+      |                                                                                |
+      |                                                                                long unsigned int
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89   -c -o bm_utils.o bm_utils.c
+bm_utils.c: In function ‘tbl_open’:
+bm_utils.c:379:51: warning: ‘%s’ directive writing up to 255 bytes into a region of size 231 [-Wformat-overflow=]
+  379 |         sprintf(prompt, "Do you want to overwrite %s ?", fullpath);
+      |                                                   ^~     ~~~~~~~~
+bm_utils.c:379:9: note: ‘sprintf’ output between 28 and 283 bytes into a destination of size 256
+  379 |         sprintf(prompt, "Do you want to overwrite %s ?", fullpath);
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89   -c -o rnd.o rnd.c
+rnd.c: In function ‘row_stop’:
+rnd.c:59:83: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long int’ [-Wformat=]
+   59 |                                 fprintf(stderr, "\nSEED CHANGE: seed[%d].usage = %d\n",
+      |                                                                                  ~^
+      |                                                                                   |
+      |                                                                                   int
+      |                                                                                  %ld
+   60 |                                         i, Seed[i].usage);
+      |                                            ~~~~~~~~~~~~~                           
+      |                                                   |
+      |                                                   long int
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89   -c -o print.o print.c
+print.c: In function ‘dbg_print’:
+print.c:132:46: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 3 has type ‘int’ [-Wformat=]
+  132 |                         fprintf(target, "%12ld.%02ld", dollars, cents);
+      |                                          ~~~~^         ~~~~~~~
+      |                                              |         |
+      |                                              long int  int
+      |                                          %12d
+print.c:132:52: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 4 has type ‘int’ [-Wformat=]
+  132 |                         fprintf(target, "%12ld.%02ld", dollars, cents);
+      |                                                ~~~~^            ~~~~~
+      |                                                    |            |
+      |                                                    long int     int
+      |                                                %02d
+print.c:134:44: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 3 has type ‘int’ [-Wformat=]
+  134 |                         fprintf(target, "%ld.%02ld", dollars, cents);
+      |                                          ~~^         ~~~~~~~
+      |                                            |         |
+      |                                            long int  int
+      |                                          %d
+print.c:134:50: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 4 has type ‘int’ [-Wformat=]
+  134 |                         fprintf(target, "%ld.%02ld", dollars, cents);
+      |                                              ~~~~^            ~~~~~
+      |                                                  |            |
+      |                                                  long int     int
+      |                                              %02d
+print.c:138:48: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+  138 |                         fprintf(target, "%c ", (char)data);
+      |                                                ^
+print.c:140:47: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+  140 |                         fprintf(target, "%c", (char)data);
+      |                                               ^
+In file included from print.c:18:
+print.c: In function ‘pr_line’:
+dss.h:510:62: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  510 | #define PR_INT(f, str)                  dbg_print(DT_INT, f, (void *)str, 0, 1)
+      |                                                              ^
+print.c:265:9: note: in expansion of macro ‘PR_INT’
+  265 |         PR_INT(fp_l, o->lineorders[i].linenumber);
+      |         ^~~~~~
+print.c: In function ‘pr_date’:
+dss.h:510:62: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  510 | #define PR_INT(f, str)                  dbg_print(DT_INT, f, (void *)str, 0, 1)
+      |                                                              ^
+print.c:663:5: note: in expansion of macro ‘PR_INT’
+  663 |     PR_INT(d_fp, d->year);
+      |     ^~~~~~
+dss.h:510:62: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  510 | #define PR_INT(f, str)                  dbg_print(DT_INT, f, (void *)str, 0, 1)
+      |                                                              ^
+print.c:664:5: note: in expansion of macro ‘PR_INT’
+  664 |     PR_INT(d_fp, d->yearmonthnum);
+      |     ^~~~~~
+dss.h:510:62: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  510 | #define PR_INT(f, str)                  dbg_print(DT_INT, f, (void *)str, 0, 1)
+      |                                                              ^
+print.c:666:5: note: in expansion of macro ‘PR_INT’
+  666 |     PR_INT(d_fp, d->daynuminweek);
+      |     ^~~~~~
+dss.h:510:62: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  510 | #define PR_INT(f, str)                  dbg_print(DT_INT, f, (void *)str, 0, 1)
+      |                                                              ^
+print.c:667:5: note: in expansion of macro ‘PR_INT’
+  667 |     PR_INT(d_fp, d->daynuminmonth);
+      |     ^~~~~~
+dss.h:510:62: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  510 | #define PR_INT(f, str)                  dbg_print(DT_INT, f, (void *)str, 0, 1)
+      |                                                              ^
+print.c:668:5: note: in expansion of macro ‘PR_INT’
+  668 |     PR_INT(d_fp, d->daynuminyear);
+      |     ^~~~~~
+dss.h:510:62: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  510 | #define PR_INT(f, str)                  dbg_print(DT_INT, f, (void *)str, 0, 1)
+      |                                                              ^
+print.c:669:5: note: in expansion of macro ‘PR_INT’
+  669 |     PR_INT(d_fp, d->monthnuminyear);
+      |     ^~~~~~
+dss.h:510:62: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  510 | #define PR_INT(f, str)                  dbg_print(DT_INT, f, (void *)str, 0, 1)
+      |                                                              ^
+print.c:670:5: note: in expansion of macro ‘PR_INT’
+  670 |     PR_INT(d_fp, d->weeknuminyear);
+      |     ^~~~~~
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89   -c -o load_stub.o load_stub.c
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89   -c -o bcd2.o bcd2.c
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89   -c -o speed_seed.o speed_seed.c
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89   -c -o text.o text.c
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89   -c -o permute.o permute.c
+gcc -DDBNAME=\"dss\" -DLINUX  -DDB2  -DSSBM  -std=gnu89  -o dbgen build.o driver.o bm_utils.o rnd.o print.o load_stub.o bcd2.o speed_seed.o text.o permute.o -lm
++ make -B -j1 loader
+gcc -o loader load_modified.c
++ ./dbgen -f -s 150 -T a
+SSBM (Star Schema Benchmark) Population Generator (Version 1.0.0)
+Copyright Transaction Processing Performance Council 1994 - 2000
++ python3 convert.py /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/crystal_data/sf150/dbgen/
++ ./loader --lineorder /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/crystal_data/sf150/dbgen/lineorder.tbl --ddate /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/crystal_data/sf150/dbgen/date.tbl --customer /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/crystal_data/sf150/dbgen/customer.tbl.p --supplier /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/crystal_data/sf150/dbgen/supplier.tbl.p --part /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/crystal_data/sf150/dbgen/part.tbl.p --datadir /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/crystal_data/sf150/columnar
+{
+  "requested_gib": null,
+  "scale_factor": 150,
+  "lengths": {
+    "LO": 900035136,
+    "P": 1600000,
+    "S": 300000,
+    "C": 4500000,
+    "D": 2556
+  },
+  "columnar_bytes": 75277746328
+}
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && make -j1 NVCC=nvcc bin/ssb/q11 bin/ssb/q12 bin/ssb/q13 bin/ssb/q21 bin/ssb/q22 bin/ssb/q23 bin/ssb/q31 bin/ssb/q32 bin/ssb/q33 bin/ssb/q34 bin/ssb/q41 bin/ssb/q42 bin/ssb/q43)
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q11.cu -o obj/ssb/q11.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.91 (CPU)       1.00 (elapsed)
+Back end time                        0.24 (CPU)       0.00 (elapsed)
+Total compilation time               1.15 (CPU)       1.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.87 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.89 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.276 ms
+ptxas info    : Compiling entry function '_Z11QueryKernelILj512ELj4EEvPjS0_S0_S0_jPy' for 'sm_90'
+ptxas info    : Function properties for _Z11QueryKernelILj512ELj4EEvPjS0_S0_S0_jPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, used 1 barriers
+ptxas info    : Compile time = 13.572 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q11.o -o bin/ssb/q11
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q12.cu -o obj/ssb/q12.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.92 (CPU)       1.00 (elapsed)
+Back end time                        0.24 (CPU)       0.00 (elapsed)
+Total compilation time               1.15 (CPU)       1.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.85 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.87 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.159 ms
+ptxas info    : Compiling entry function '_Z14DeviceSelectIfILj512ELj4EEvPjS0_S0_S0_jPy' for 'sm_90'
+ptxas info    : Function properties for _Z14DeviceSelectIfILj512ELj4EEvPjS0_S0_S0_jPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, used 1 barriers
+ptxas info    : Compile time = 14.205 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q12.o -o bin/ssb/q12
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q13.cu -o obj/ssb/q13.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.88 (CPU)       1.00 (elapsed)
+Back end time                        0.25 (CPU)       0.00 (elapsed)
+Total compilation time               1.14 (CPU)       1.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.85 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.87 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.147 ms
+ptxas info    : Compiling entry function '_Z14DeviceSelectIfILj512ELj4EEvPjS0_S0_S0_jPy' for 'sm_90'
+ptxas info    : Function properties for _Z14DeviceSelectIfILj512ELj4EEvPjS0_S0_S0_jPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, used 1 barriers
+ptxas info    : Compile time = 13.978 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q13.o -o bin/ssb/q13
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q21.cu -o obj/ssb/q21.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.89 (CPU)       1.00 (elapsed)
+Back end time                        0.26 (CPU)       0.00 (elapsed)
+Total compilation time               1.16 (CPU)       1.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/ssb/q21.cu(147): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Front end time                       0.83 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.86 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.180 ms
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 0 barriers
+ptxas info    : Compile time = 17.302 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 5.696 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.392 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers
+ptxas info    : Compile time = 6.820 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q21.o -o bin/ssb/q21
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q22.cu -o obj/ssb/q22.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.88 (CPU)       1.00 (elapsed)
+Back end time                        0.23 (CPU)       0.00 (elapsed)
+Total compilation time               1.11 (CPU)       1.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.85 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.88 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.176 ms
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 0 barriers
+ptxas info    : Compile time = 17.348 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 5.736 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.697 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers
+ptxas info    : Compile time = 6.838 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q22.o -o bin/ssb/q22
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q23.cu -o obj/ssb/q23.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.89 (CPU)       1.00 (elapsed)
+Back end time                        0.24 (CPU)       0.00 (elapsed)
+Total compilation time               1.14 (CPU)       1.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/ssb/q23.cu(147): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Front end time                       0.88 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.90 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.216 ms
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 0 barriers
+ptxas info    : Compile time = 17.162 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 5.618 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 5.780 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers
+ptxas info    : Compile time = 6.821 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q23.o -o bin/ssb/q23
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q31.cu -o obj/ssb/q31.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.88 (CPU)       1.00 (elapsed)
+Back end time                        0.26 (CPU)       1.00 (elapsed)
+Total compilation time               1.13 (CPU)       2.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/ssb/q31.cu(157): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Front end time                       0.84 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.86 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.187 ms
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 19.598 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 7.769 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 7.187 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 7.117 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q31.o -o bin/ssb/q31
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q32.cu -o obj/ssb/q32.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.87 (CPU)       1.00 (elapsed)
+Back end time                        0.24 (CPU)       1.00 (elapsed)
+Total compilation time               1.11 (CPU)       2.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/ssb/q32.cu(153): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Front end time                       0.85 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.87 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.109 ms
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 17.748 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.813 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.299 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.272 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q32.o -o bin/ssb/q32
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q33.cu -o obj/ssb/q33.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.87 (CPU)       1.00 (elapsed)
+Back end time                        0.26 (CPU)       1.00 (elapsed)
+Total compilation time               1.13 (CPU)       2.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/ssb/q33.cu(156): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Front end time                       0.88 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.90 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.157 ms
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 17.550 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.572 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.571 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.556 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q33.o -o bin/ssb/q33
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q34.cu -o obj/ssb/q34.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.89 (CPU)       1.00 (elapsed)
+Back end time                        0.26 (CPU)       0.00 (elapsed)
+Total compilation time               1.16 (CPU)       1.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/ssb/q34.cu(156): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Front end time                       0.86 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.87 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.133 ms
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 17.606 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_S0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_S0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.530 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.570 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.550 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q34.o -o bin/ssb/q34
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q41.cu -o obj/ssb/q41.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.86 (CPU)       1.00 (elapsed)
+Back end time                        0.26 (CPU)       0.00 (elapsed)
+Total compilation time               1.12 (CPU)       1.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/ssb/q41.cu(36): warning #177-D: variable "s_nation" was declared but never referenced
+    unsigned s_nation[ITEMS_PER_THREAD];
+             ^
+
+Front end time                       0.86 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.88 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.109 ms
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 31 registers, used 0 barriers
+ptxas info    : Compile time = 20.717 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 5.452 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 19 registers, used 0 barriers
+ptxas info    : Compile time = 7.656 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.278 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers
+ptxas info    : Compile time = 7.807 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q41.o -o bin/ssb/q41
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q42.cu -o obj/ssb/q42.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.87 (CPU)       1.00 (elapsed)
+Back end time                        0.27 (CPU)       0.00 (elapsed)
+Total compilation time               1.15 (CPU)       1.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/ssb/q42.cu(188): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Front end time                       0.87 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.89 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.232 ms
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 0 barriers
+ptxas info    : Compile time = 22.525 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 7.071 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 7.130 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers
+ptxas info    : Compile time = 6.825 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.277 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q42.o -o bin/ssb/q42
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q43.cu -o obj/ssb/q43.o
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.90 (CPU)       1.00 (elapsed)
+Back end time                        0.27 (CPU)       1.00 (elapsed)
+Total compilation time               1.16 (CPU)       2.00 (elapsed)
+cub/cub/host/mutex.cuh(86): warning #2809-D: ignoring return value from routine declared with "nodiscard" attribute
+          mtx.try_lock();
+                      ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/ssb/q43.cu(186): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Front end time                       0.86 (CPU)       1.00 (elapsed)
+Back end time                        0.01 (CPU)       0.00 (elapsed)
+Total compilation time               0.88 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers, used 0 barriers
+ptxas info    : Compile time = 1.184 ms
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 0 barriers
+ptxas info    : Compile time = 22.533 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.723 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.300 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers
+ptxas info    : Compile time = 5.951 ms
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 7.228 ms
+cub/cub/host/mutex.cuh: In member function 'void cub::Mutex::TryLock()':
+cub/cub/host/mutex.cuh:86:15: warning: ignoring return value of 'bool std::mutex::try_lock()', declared with attribute 'nodiscard' [-Wunused-result]
+   86 |         mtx.try_lock();
+      |         ~~~~~~^~
+/usr/include/c++/13/bits/std_mutex.h:122:1: note: declared here
+  122 |     try_lock() noexcept
+      | ^   ~~~~
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q43.o -o bin/ssb/q43
+rm obj/ssb/q41.o obj/ssb/q33.o obj/ssb/q43.o obj/ssb/q13.o obj/ssb/q12.o obj/ssb/q42.o obj/ssb/q23.o obj/ssb/q21.o obj/ssb/q22.o obj/ssb/q31.o obj/ssb/q34.o obj/ssb/q11.o obj/ssb/q32.o
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q11 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+** LOADED DATA **
+LO_LEN 900035136
+** LOADED DATA TO GPU **
+Revenue: 67021206275755
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q11,574.487,0.000,574.487
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q12 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+** LOADED DATA **
+0x74d63d6a3010
+0x74d566d46010
+0x74d4903e9010
+0x74d3b9a8c010
+Revenue: 14463671053716
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q12,570.832,0.000,570.832
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q13 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+** LOADED DATA **
+** LOADED DATA TO GPU **
+Revenue: 3911836197176
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q13,570.508,0.000,570.508
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q21 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+1992 40 97296177217
+1993 40 95759538423
+1994 40 96288094380
+1995 40 97096006726
+1996 40 97034609258
+1997 40 96535540445
+1998 40 56386216356
+1992 41 105081617184
+1993 41 103866933635
+1994 41 103674864313
+1995 41 105389492142
+1996 41 104608240023
+1997 41 104540135684
+1998 41 61966499590
+1992 42 101404036393
+1993 42 101584887396
+1994 42 100193661835
+1995 42 101576986802
+1996 42 101351729914
+1997 42 101068053974
+1998 42 59984398709
+1992 43 102862642844
+1993 43 101719610448
+1994 43 101935794377
+1995 43 103158767556
+1996 43 101765760900
+1997 43 101270022963
+1998 43 59694190132
+1992 44 99433546494
+1993 44 98710893379
+1994 44 99722629124
+1995 44 98345923997
+1996 44 100768838628
+1997 44 99450054998
+1998 44 57420915060
+1992 45 94221159786
+1993 45 94283523300
+1994 45 94196877543
+1995 45 93644139325
+1996 45 93624317058
+1997 45 93602106586
+1998 45 55457506590
+1992 46 97905899426
+1993 46 98970757629
+1994 46 98131007541
+1995 46 97605176729
+1996 46 97885633987
+1997 46 96370700020
+1998 46 56700303741
+1992 47 98778255042
+1993 47 99914932680
+1994 47 97195844051
+1995 47 99311142275
+1996 47 98694064087
+1997 47 99064135729
+1998 47 57672020790
+1992 48 92935670071
+1993 48 92015001003
+1994 48 93684011952
+1995 48 92796937144
+1996 48 91684069018
+1997 48 93189987705
+1998 48 53615494951
+1992 49 97564893688
+1993 49 96151025017
+1994 49 98319244683
+1995 49 96806931364
+1996 49 96002233985
+1997 49 97444174604
+1998 49 56891837854
+1992 50 102910414346
+1993 50 100939804924
+1994 50 100637450749
+1995 50 100231712715
+1996 50 103147854228
+1997 50 101652024794
+1998 50 59376827426
+1992 51 96599411670
+1993 51 96818504862
+1994 51 97489879853
+1995 51 96825064061
+1996 51 96347479743
+1997 51 96845735184
+1998 51 57197873882
+1992 52 101145418683
+1993 52 100148116880
+1994 52 101129892908
+1995 52 101310144097
+1996 52 100627885912
+1997 52 101266057139
+1998 52 58622586434
+1992 53 103716520840
+1993 53 102787976660
+1994 53 103368893604
+1995 53 102235000717
+1996 53 102874713667
+1997 53 104753162661
+1998 53 60419853209
+1992 54 99792380357
+1993 54 98860734422
+1994 54 100572209757
+1995 54 98867790340
+1996 54 100683274570
+1997 54 99901855360
+1998 54 58248726539
+1992 55 103589109981
+1993 55 104201511486
+1994 55 103881562717
+1995 55 102426365950
+1996 55 103981549633
+1997 55 104085674487
+1998 55 61392824954
+1992 56 99834389322
+1993 56 100535915469
+1994 56 100460144921
+1995 56 99710690819
+1996 56 100965707265
+1997 56 100641344714
+1998 56 58263372416
+1992 57 100944196519
+1993 57 101030000536
+1994 57 100736433371
+1995 57 100239903353
+1996 57 101531501572
+1997 57 99497618914
+1998 57 58974225034
+1992 58 97655810478
+1993 58 96581413378
+1994 58 96151159357
+1995 58 95413607308
+1996 58 96560226715
+1997 58 96387906575
+1998 58 56928991893
+1992 59 98239145352
+1993 59 98001196604
+1994 59 97444456092
+1995 59 97910447000
+1996 59 99051582995
+1997 59 98433501135
+1998 59 57436611172
+1992 60 99456827744
+1993 60 98454759890
+1994 60 99538405725
+1995 60 98907159219
+1996 60 98524283517
+1997 60 98347588984
+1998 60 57502882711
+1992 61 98894828332
+1993 61 97720174488
+1994 61 97518683485
+1995 61 99083046095
+1996 61 98420713563
+1997 61 97447762361
+1998 61 56804792425
+1992 62 94378328541
+1993 62 94961114032
+1994 62 95644463694
+1995 62 94227749525
+1996 62 94602452410
+1997 62 95710690036
+1998 62 55246152958
+1992 63 99127983039
+1993 63 99060589820
+1994 63 97331986552
+1995 63 98056209448
+1996 63 99027692935
+1997 63 98177808854
+1998 63 57590310472
+1992 64 97408277940
+1993 64 96631553980
+1994 64 97652876371
+1995 64 96210817457
+1996 64 97222117215
+1997 64 96521887466
+1998 64 57067685874
+1992 65 101701812532
+1993 65 101141637465
+1994 65 99555940087
+1995 65 100082364771
+1996 65 101272793494
+1997 65 101754406267
+1998 65 59623849886
+1992 66 93340266348
+1993 66 94785343325
+1994 66 94241079917
+1995 66 94068742236
+1996 66 94516703256
+1997 66 95839140383
+1998 66 55492626545
+1992 67 100660151567
+1993 67 99755944602
+1994 67 100769158282
+1995 67 101762846598
+1996 67 100550022458
+1997 67 99499187883
+1998 67 58859092536
+1992 68 99875678561
+1993 68 97572618603
+1994 68 98820075643
+1995 68 98057930898
+1996 68 98948353162
+1997 68 98773401544
+1998 68 56942571788
+1992 69 96048335446
+1993 69 95317716484
+1994 69 95598225220
+1995 69 96088504254
+1996 69 96482174642
+1997 69 96083845836
+1998 69 56020062394
+1992 70 101176551005
+1993 70 100181429869
+1994 70 98136766632
+1995 70 99716043439
+1996 70 99995002683
+1997 70 98528107513
+1998 70 59000538924
+1992 71 105566093334
+1993 71 106805476354
+1994 71 106267683370
+1995 71 105935596547
+1996 71 105027149663
+1997 71 105043471951
+1998 71 61944316707
+1992 72 95993865480
+1993 72 95336242154
+1994 72 95354941689
+1995 72 95511698593
+1996 72 95100303783
+1997 72 94854046503
+1998 72 55249127655
+1992 73 100470895032
+1993 73 98730856315
+1994 73 98518296193
+1995 73 99184807165
+1996 73 98404548487
+1997 73 99307753796
+1998 73 57730846307
+1992 74 100739355313
+1993 74 100789828519
+1994 74 100760013715
+1995 74 101237665489
+1996 74 101188775162
+1997 74 100920147840
+1998 74 58810888933
+1992 75 99372568989
+1993 75 97453657773
+1994 75 95487336339
+1995 75 97782245741
+1996 75 98074306363
+1997 75 97272323747
+1998 75 57655586024
+1992 76 99819150678
+1993 76 99889840961
+1994 76 100128772040
+1995 76 100200302546
+1996 76 99137799213
+1997 76 99801574650
+1998 76 60587125428
+1992 77 93682641352
+1993 77 93240186685
+1994 77 92529302023
+1995 77 95717011356
+1996 77 93353251421
+1997 77 94492616286
+1998 77 54752961576
+1992 78 98192762262
+1993 78 96715845508
+1994 78 97905642098
+1995 78 98952543789
+1996 78 98543928872
+1997 78 98503358118
+1998 78 57862749502
+1992 79 102797766885
+1993 79 102391244328
+1994 79 103973990091
+1995 79 103607129950
+1996 79 102797359141
+1997 79 102551965199
+1998 79 60339291815
+Res Count: 280
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q21,572.745,0.000,572.745
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q22 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+Result:
+1992 260 99353797197
+1993 260 100402863754
+1994 260 98784515777
+1995 260 98348319927
+1996 260 99928421055
+1997 260 99187967389
+1998 260 58068334703
+1992 261 101474911529
+1993 261 101464303198
+1994 261 101467476942
+1995 261 101602145545
+1996 261 101690101957
+1997 261 101125920924
+1998 261 59364647634
+1992 262 99540378958
+1993 262 99127127686
+1994 262 99142182597
+1995 262 100101991869
+1996 262 98608653756
+1997 262 100074038460
+1998 262 58179663782
+1992 263 97390889052
+1993 263 96539883118
+1994 263 95635646443
+1995 263 97502134738
+1996 263 97403159052
+1997 263 97267519137
+1998 263 56989029690
+1992 264 100511690785
+1993 264 101433566113
+1994 264 99254024916
+1995 264 100709109117
+1996 264 99127843959
+1997 264 100955760908
+1998 264 57724399544
+1992 265 100977011129
+1993 265 101215153905
+1994 265 101903098341
+1995 265 101996888723
+1996 265 99850256875
+1997 265 99823204186
+1998 265 59407352203
+1992 266 102740643193
+1993 266 101724803014
+1994 266 103102086308
+1995 266 102649498333
+1996 266 101683501183
+1997 266 102928921884
+1998 266 61163302745
+1992 267 102454031557
+1993 267 102229388729
+1994 267 103064854162
+1995 267 102981245387
+1996 267 102354279549
+1997 267 102796952830
+1998 267 60675351882
+Res Count: 56
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q22,571.656,0.000,571.656
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q23 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+Result:
+1992 260 98315365142
+1993 260 98651820295
+1994 260 97833749449
+1995 260 98486976966
+1996 260 99632933325
+1997 260 98371990891
+1998 260 57916541122
+Res Count: 7
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q23,571.771,0.000,571.771
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q31 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+** LOADED DATA **
+** LOADED DATA TO GPU **
+Result:
+1992 8 8 799721323459
+1993 8 8 795329793743
+1994 8 8 793656596308
+1995 8 8 795317591863
+1996 8 8 797560437096
+1997 8 8 795713806462
+1992 9 8 795416498945
+1993 9 8 797792148487
+1994 9 8 794637574193
+1995 9 8 793117159542
+1996 9 8 799604967017
+1997 9 8 792982846161
+1992 12 8 790181327617
+1993 12 8 790796626739
+1994 12 8 789877282511
+1995 12 8 786300973838
+1996 12 8 797189439453
+1997 12 8 789814481624
+1992 18 8 793133487075
+1993 18 8 790887570147
+1994 18 8 791253348965
+1995 18 8 788917536653
+1996 18 8 793444231200
+1997 18 8 788212252966
+1992 21 8 794461056470
+1993 21 8 794727165597
+1994 21 8 793235918097
+1995 21 8 789934145286
+1996 21 8 792125212002
+1997 21 8 793219964689
+1992 8 9 789512296127
+1993 8 9 788212682561
+1994 8 9 788610409175
+1995 8 9 788250499554
+1996 8 9 786905995978
+1997 8 9 786072877366
+1992 9 9 793620079829
+1993 9 9 791160005986
+1994 9 9 790701363676
+1995 9 9 790933949572
+1996 9 9 792913831911
+1997 9 9 788765147903
+1992 12 9 787664126358
+1993 12 9 784312159102
+1994 12 9 786122202594
+1995 12 9 782849998303
+1996 12 9 791704056652
+1997 12 9 783700486498
+1992 18 9 789188160465
+1993 18 9 783559266822
+1994 18 9 784529412844
+1995 18 9 786680511915
+1996 18 9 788751712278
+1997 18 9 784326547832
+1992 21 9 788076717847
+1993 21 9 786395482779
+1994 21 9 782688460841
+1995 21 9 784271201379
+1996 21 9 787928103280
+1997 21 9 781973461380
+1992 8 12 800084404854
+1993 8 12 799083364310
+1994 8 12 801589178361
+1995 8 12 799451169930
+1996 8 12 803653395545
+1997 8 12 798538623703
+1992 9 12 800843312249
+1993 9 12 799459565510
+1994 9 12 804472724410
+1995 9 12 804094853401
+1996 9 12 803561660229
+1997 9 12 801323397402
+1992 12 12 796079935145
+1993 12 12 795363765002
+1994 12 12 794633653146
+1995 12 12 796658538976
+1996 12 12 795290020336
+1997 12 12 794105046273
+1992 18 12 802775607970
+1993 18 12 792510594023
+1994 18 12 794527601827
+1995 18 12 796108659896
+1996 18 12 796271000803
+1997 18 12 792730659194
+1992 21 12 801760149355
+1993 21 12 796192230171
+1994 21 12 795324305144
+1995 21 12 797305955312
+1996 21 12 797589624271
+1997 21 12 796513593536
+1992 8 18 809722013794
+1993 8 18 799690842453
+1994 8 18 802093463352
+1995 8 18 803750751196
+1996 8 18 802581633689
+1997 8 18 799500671635
+1992 9 18 806016458393
+1993 9 18 803193066898
+1994 9 18 802879633874
+1995 9 18 799221683075
+1996 9 18 801502177705
+1997 9 18 803367901265
+1992 12 18 798605965248
+1993 12 18 797270816024
+1994 12 18 797005480755
+1995 12 18 795543590352
+1996 12 18 795256529515
+1997 12 18 796481339425
+1992 18 18 798105153598
+1993 18 18 797332614499
+1994 18 18 799706768259
+1995 18 18 797501971585
+1996 18 18 801888499209
+1997 18 18 794998376828
+1992 21 18 800261237157
+1993 21 18 794959284786
+1994 21 18 800252089745
+1995 21 18 799585722232
+1996 21 18 799598168577
+1997 21 18 797035071950
+1992 8 21 801973971255
+1993 8 21 802521126947
+1994 8 21 800095780771
+1995 8 21 803882350914
+1996 8 21 802588147315
+1997 8 21 799490709613
+1992 9 21 803010250624
+1993 9 21 798254173489
+1994 9 21 799171072199
+1995 9 21 803612355469
+1996 9 21 803273032904
+1997 9 21 803442412837
+1992 12 21 796862298369
+1993 12 21 795838018166
+1994 12 21 796709465107
+1995 12 21 791974794300
+1996 12 21 801582741720
+1997 12 21 795467251722
+1992 18 21 800790626722
+1993 18 21 794154478789
+1994 18 21 796403717935
+1995 18 21 796439332681
+1996 18 21 801637937322
+1997 18 21 796704901319
+1992 21 21 802453948148
+1993 21 21 798170157493
+1994 21 21 799568825363
+1995 21 21 798790482437
+1996 21 21 800626442209
+1997 21 21 799986627365
+Res Count: 150
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q31,573.417,0.000,573.417
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q32 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+** LOADED DATA **
+** LOADED DATA TO GPU **
+Result:
+1992 240 240 3887743946
+1993 240 240 3831667080
+1994 240 240 3540132818
+1995 240 240 4146450170
+1996 240 240 3990825701
+1997 240 240 3536869811
+1992 241 240 3960430523
+1993 241 240 4038310305
+1994 241 240 3677153165
+1995 241 240 4144112764
+1996 241 240 3852944086
+1997 241 240 3982583088
+1992 242 240 3762026802
+1993 242 240 3673254598
+1994 242 240 3886551691
+1995 242 240 4015094296
+1996 242 240 3971509448
+1997 242 240 4127160336
+1992 243 240 4035684784
+1993 243 240 4012970103
+1994 243 240 3831865997
+1995 243 240 3905505866
+1996 243 240 3783371413
+1997 243 240 3402567986
+1992 244 240 4119882545
+1993 244 240 3842300564
+1994 244 240 3838634275
+1995 244 240 4075770169
+1996 244 240 4203923251
+1997 244 240 3591797774
+1992 245 240 3546906842
+1993 245 240 3878207956
+1994 245 240 3805860707
+1995 245 240 3704125438
+1996 245 240 3998072510
+1997 245 240 3597035721
+1992 246 240 3839874950
+1993 246 240 3753243024
+1994 246 240 3664840223
+1995 246 240 3918089946
+1996 246 240 3431381208
+1997 246 240 3951001498
+1992 247 240 3750446099
+1993 247 240 3795312235
+1994 247 240 4117230865
+1995 247 240 3834567212
+1996 247 240 3937428734
+1997 247 240 4064787827
+1992 248 240 3913489594
+1993 248 240 3643739850
+1994 248 240 4014925643
+1995 248 240 3692521473
+1996 248 240 3899846187
+1997 248 240 3222521320
+1992 249 240 3768892554
+1993 249 240 4042532346
+1994 249 240 3909974075
+1995 249 240 3883571965
+1996 249 240 3682785247
+1997 249 240 4109993888
+1992 240 241 3546193334
+1993 240 241 3286468922
+1994 240 241 3423842792
+1995 240 241 3498280534
+1996 240 241 3318205642
+1997 240 241 3484639865
+1992 241 241 3151012156
+1993 241 241 3406146851
+1994 241 241 3328644519
+1995 241 241 3536790447
+1996 241 241 3523502548
+1997 241 241 3251566445
+1992 242 241 3413842157
+1993 242 241 3553166755
+1994 242 241 2966739305
+1995 242 241 3780571507
+1996 242 241 3843669871
+1997 242 241 3155448661
+1992 243 241 3439510026
+1993 243 241 3239612150
+1994 243 241 3548212863
+1995 243 241 3295531963
+1996 243 241 3419687874
+1997 243 241 3622805144
+1992 244 241 3281745587
+1993 244 241 3489439065
+1994 244 241 3316099273
+1995 244 241 3136762558
+1996 244 241 3390824790
+1997 244 241 3298494167
+1992 245 241 3210922839
+1993 245 241 3215475750
+1994 245 241 3218113636
+1995 245 241 3270422571
+1996 245 241 3619124712
+1997 245 241 3392703618
+1992 246 241 3300776606
+1993 246 241 3170184418
+1994 246 241 3309666801
+1995 246 241 3274439629
+1996 246 241 3312788347
+1997 246 241 3141306844
+1992 247 241 3706125263
+1993 247 241 3757423312
+1994 247 241 3553478604
+1995 247 241 3168664903
+1996 247 241 3448985944
+1997 247 241 3229340609
+1992 248 241 3484693270
+1993 248 241 3411500805
+1994 248 241 3449895177
+1995 248 241 3063333612
+1996 248 241 3700274746
+1997 248 241 3564885283
+1992 249 241 3244369736
+1993 249 241 3242067225
+1994 249 241 3040688867
+1995 249 241 3625570899
+1996 249 241 3293909473
+1997 249 241 3214407502
+1992 240 242 3806970591
+1993 240 242 3274784743
+1994 240 242 3369623306
+1995 240 242 3351481911
+1996 240 242 3595138195
+1997 240 242 3706679363
+1992 241 242 3279826859
+1993 241 242 3666785668
+1994 241 242 3345350835
+1995 241 242 3338393212
+1996 241 242 3565125027
+1997 241 242 3386930058
+1992 242 242 3253557296
+1993 242 242 3572595979
+1994 242 242 3086678845
+1995 242 242 3478093353
+1996 242 242 3310692454
+1997 242 242 3612379242
+1992 243 242 3467673427
+1993 243 242 3179457532
+1994 243 242 3228187763
+1995 243 242 3194789648
+1996 243 242 3192583443
+1997 243 242 3235120170
+1992 244 242 3590656060
+1993 244 242 3164594001
+1994 244 242 3611473443
+1995 244 242 3287704602
+1996 244 242 3052550220
+1997 244 242 3435509942
+1992 245 242 3137183618
+1993 245 242 3489597387
+1994 245 242 3231128498
+1995 245 242 3176360505
+1996 245 242 3413338931
+1997 245 242 3063379859
+1992 246 242 3443898593
+1993 246 242 3382307401
+1994 246 242 3275806824
+1995 246 242 3473172924
+1996 246 242 3616893315
+1997 246 242 3350064052
+1992 247 242 3598173622
+1993 247 242 3406232172
+1994 247 242 3618160526
+1995 247 242 3318414617
+1996 247 242 3550472677
+1997 247 242 3497734476
+1992 248 242 3303663748
+1993 248 242 3310411606
+1994 248 242 3462032143
+1995 248 242 3605316196
+1996 248 242 3927518918
+1997 248 242 3197880883
+1992 249 242 3171646819
+1993 249 242 3453974365
+1994 249 242 3273530379
+1995 249 242 3130258547
+1996 249 242 3658090408
+1997 249 242 3303612541
+1992 240 243 3157931526
+1993 240 243 3222367181
+1994 240 243 3419647937
+1995 240 243 3652524912
+1996 240 243 3562054406
+1997 240 243 3659052465
+1992 241 243 3597909260
+1993 241 243 3235807039
+1994 241 243 3753963182
+1995 241 243 3723749551
+1996 241 243 3534928459
+1997 241 243 3533372773
+1992 242 243 3502922793
+1993 242 243 3394087084
+1994 242 243 3613930171
+1995 242 243 3339425568
+1996 242 243 3566523450
+1997 242 243 3535953050
+1992 243 243 4056031927
+1993 243 243 3435164306
+1994 243 243 3320549020
+1995 243 243 3571453577
+1996 243 243 3510168483
+1997 243 243 3675034317
+1992 244 243 3918087223
+1993 244 243 3518123087
+1994 244 243 3142381088
+1995 244 243 3798597422
+1996 244 243 3603260572
+1997 244 243 3517848400
+1992 245 243 3641023596
+1993 245 243 3445307408
+1994 245 243 3523173365
+1995 245 243 3433747558
+1996 245 243 3388709825
+1997 245 243 3084357403
+1992 246 243 3567864687
+1993 246 243 3772336166
+1994 246 243 3638336649
+1995 246 243 3532573820
+1996 246 243 3530907699
+1997 246 243 3868886255
+1992 247 243 3664253014
+1993 247 243 3395993043
+1994 247 243 3808136317
+1995 247 243 3376851540
+1996 247 243 3576752229
+1997 247 243 3764291045
+1992 248 243 3318425654
+1993 248 243 3421429957
+1994 248 243 3668213428
+1995 248 243 3259314141
+1996 248 243 3565524173
+1997 248 243 3345127463
+1992 249 243 3391065543
+1993 249 243 3441120364
+1994 249 243 3416192959
+1995 249 243 3491857378
+1996 249 243 3443184270
+1997 249 243 3387204321
+1992 240 244 21527896
+1993 240 244 76568564
+1994 240 244 345029552
+1995 240 244 311174980
+1996 240 244 3897043189
+1997 240 244 3691901675
+1992 241 244 4048361592
+1993 241 244 4045407243
+1994 241 244 4133478697
+1995 241 244 4102644839
+1996 241 244 4294482199
+1997 241 244 3689728411
+1992 242 244 4019009194
+1993 242 244 4167366700
+1994 242 244 3932647762
+1995 242 244 4066082103
+1996 242 244 3618013317
+1997 242 244 3841946517
+1992 243 244 4091475744
+1993 243 244 4124166280
+1994 243 244 3906545451
+1995 243 244 4041964005
+1996 243 244 3807423400
+1997 243 244 4167980222
+1992 244 244 3721427353
+1993 244 244 4262682088
+1994 244 244 3924195988
+1995 244 244 3901204283
+1996 244 244 3877457136
+1997 244 244 3983483905
+1992 245 244 3966028613
+1993 245 244 3577058234
+1994 245 244 3984160470
+1995 245 244 3985080386
+1996 245 244 4013288706
+1997 245 244 3781056651
+1992 246 244 3976507744
+1993 246 244 3995490516
+1994 246 244 3809036159
+1995 246 244 3821762207
+1996 246 244 3961699682
+1997 246 244 4119704499
+1992 247 244 4112067475
+1993 247 244 3717085197
+1994 247 244 4124110253
+1995 247 244 4103653179
+1996 247 244 3917400018
+1997 247 244 4231611344
+1992 248 244 3853050676
+1993 248 244 4229825185
+1994 248 244 4174980998
+1995 248 244 4112972132
+1996 248 244 4062530576
+1997 248 244 182086735
+1992 249 244 3785995527
+1993 249 244 3903694584
+1994 249 244 3835327633
+1995 249 244 3893987915
+1996 249 244 4195247927
+1997 249 244 3809341012
+1992 240 245 3602353830
+1993 240 245 3613092315
+1994 240 245 3429016560
+1995 240 245 3624530080
+1996 240 245 3849897392
+1997 240 245 3524334066
+1992 241 245 3447702704
+1993 241 245 3586205309
+1994 241 245 3496941468
+1995 241 245 3374229372
+1996 241 245 3557924024
+1997 241 245 3129185830
+1992 242 245 3576456419
+1993 242 245 3619251288
+1994 242 245 3807118941
+1995 242 245 3660809859
+1996 242 245 3657298568
+1997 242 245 3381404718
+1992 243 245 3687292048
+1993 243 245 3479302294
+1994 243 245 3501029396
+1995 243 245 3237017220
+1996 243 245 3619020380
+1997 243 245 3684758197
+1992 244 245 3321336043
+1993 244 245 3557500339
+1994 244 245 3357929890
+1995 244 245 3527778579
+1996 244 245 3730591596
+1997 244 245 3460707786
+1992 245 245 3282012738
+1993 245 245 3701036354
+1994 245 245 3326150754
+1995 245 245 3378751119
+1996 245 245 3458787279
+1997 245 245 3579051665
+1992 246 245 3126162252
+1993 246 245 3142466267
+1994 246 245 3216113486
+1995 246 245 3591206553
+1996 246 245 3649938228
+1997 246 245 3372836150
+1992 247 245 3503629233
+1993 247 245 3445594159
+1994 247 245 3488383839
+1995 247 245 3778574716
+1996 247 245 3363623864
+1997 247 245 3869097972
+1992 248 245 3246993022
+1993 248 245 3632963106
+1994 248 245 3696524910
+1995 248 245 3903882972
+1996 248 245 3574738636
+1997 248 245 3608882272
+1992 249 245 3542284972
+1993 249 245 3021588911
+1994 249 245 3168391831
+1995 249 245 3461598344
+1996 249 245 3213750702
+1997 249 245 3304202224
+1992 240 246 3530645206
+1993 240 246 3681444185
+1994 240 246 3559671100
+1995 240 246 4042448176
+1996 240 246 3164983675
+1997 240 246 3384206242
+1992 241 246 3386050808
+1993 241 246 3218248350
+1994 241 246 3527309063
+1995 241 246 3446456000
+1996 241 246 3473457312
+1997 241 246 3152135247
+1992 242 246 3552202394
+1993 242 246 3544940077
+1994 242 246 3589109253
+1995 242 246 3722247720
+1996 242 246 3594208523
+1997 242 246 3064199588
+1992 243 246 3640173153
+1993 243 246 3402056817
+1994 243 246 3462764509
+1995 243 246 2997398614
+1996 243 246 3190625060
+1997 243 246 3198367179
+1992 244 246 3364627380
+1993 244 246 3159355489
+1994 244 246 3580451558
+1995 244 246 3461887493
+1996 244 246 3741890083
+1997 244 246 3403578785
+1992 245 246 3310179639
+1993 245 246 2887614181
+1994 245 246 3490281868
+1995 245 246 3264365382
+1996 245 246 3549783351
+1997 245 246 3481598058
+1992 246 246 3250764551
+1993 246 246 3488799634
+1994 246 246 3809308167
+1995 246 246 3292622276
+1996 246 246 3285747159
+1997 246 246 3477882777
+1992 247 246 3308769096
+1993 247 246 3530698350
+1994 247 246 3592124454
+1995 247 246 3653431530
+1996 247 246 3149345073
+1997 247 246 3320422628
+1992 248 246 3491850570
+1993 248 246 3608664092
+1994 248 246 3351286055
+1995 248 246 3435967194
+1996 248 246 3590589545
+1997 248 246 3302346466
+1992 249 246 3109385335
+1993 249 246 3502269107
+1994 249 246 3413092841
+1995 249 246 3170218894
+1996 249 246 3342088446
+1997 249 246 3293500563
+1992 240 247 4185140983
+1993 240 247 4050366410
+1994 240 247 3663648690
+1995 240 247 4009228757
+1996 240 247 199506471
+1997 240 247 3981550852
+1992 241 247 3874829086
+1993 241 247 4011087651
+1994 241 247 3638958322
+1995 241 247 4006216283
+1996 241 247 3221634731
+1997 241 247 3837703494
+1992 242 247 4061485232
+1993 242 247 3630315585
+1994 242 247 3814677280
+1995 242 247 3700336136
+1996 242 247 3873408052
+1997 242 247 3831420198
+1992 243 247 3904992964
+1993 243 247 3979094321
+1994 243 247 3932392662
+1995 243 247 4238440068
+1996 243 247 3962139160
+1997 243 247 3955363178
+1992 244 247 3727644321
+1993 244 247 3859478161
+1994 244 247 4022611276
+1995 244 247 3393898349
+1996 244 247 3525623640
+1997 244 247 3810727125
+1992 245 247 3762221465
+1993 245 247 3696197303
+1994 245 247 3892544929
+1995 245 247 3637442280
+1996 245 247 3810668785
+1997 245 247 3436666662
+1992 246 247 3729303626
+1993 246 247 3655036334
+1994 246 247 3567556102
+1995 246 247 3761516270
+1996 246 247 3738374689
+1997 246 247 3594759987
+1992 247 247 4195212766
+1993 247 247 3899249299
+1994 247 247 4254186832
+1995 247 247 3912205205
+1996 247 247 3887382739
+1997 247 247 3964596100
+1992 248 247 3547400729
+1993 248 247 3379541711
+1994 248 247 3317847623
+1995 248 247 3925544160
+1996 248 247 3925268119
+1997 248 247 4197909646
+1992 249 247 3902821020
+1993 249 247 3360812266
+1994 249 247 3849939128
+1995 249 247 4075571298
+1996 249 247 3534574281
+1997 249 247 4154428766
+1992 240 248 3805357922
+1993 240 248 3605606244
+1994 240 248 3625671236
+1995 240 248 3751210728
+1996 240 248 3709954395
+1997 240 248 3734340391
+1992 241 248 3403414298
+1993 241 248 3648978555
+1994 241 248 3541439871
+1995 241 248 3930638614
+1996 241 248 3700143755
+1997 241 248 3914088563
+1992 242 248 3746930279
+1993 242 248 3559178023
+1994 242 248 3341648413
+1995 242 248 3638219165
+1996 242 248 3799552986
+1997 242 248 3391516116
+1992 243 248 3359965121
+1993 243 248 3362156317
+1994 243 248 3293374564
+1995 243 248 3718059148
+1996 243 248 3966240759
+1997 243 248 3661656364
+1992 244 248 4107359810
+1993 244 248 3610935284
+1994 244 248 3649958235
+1995 244 248 3661396799
+1996 244 248 3815927182
+1997 244 248 4232178700
+1992 245 248 3376353111
+1993 245 248 3632115123
+1994 245 248 3724697392
+1995 245 248 3342681551
+1996 245 248 3596168289
+1997 245 248 3528071508
+1992 246 248 3374222930
+1993 246 248 3490117163
+1994 246 248 3682669638
+1995 246 248 3723936877
+1996 246 248 3370014482
+1997 246 248 3516421138
+1992 247 248 3546263368
+1993 247 248 3456316334
+1994 247 248 3963528939
+1995 247 248 3716394876
+1996 247 248 3368085091
+1997 247 248 3990573698
+1992 248 248 3893938271
+1993 248 248 3774463561
+1994 248 248 3757038048
+1995 248 248 3837640764
+1996 248 248 3735691728
+1997 248 248 3650232344
+1992 249 248 3436788556
+1993 249 248 3395292332
+1994 249 248 3611687947
+1995 249 248 3752508963
+1996 249 248 3924084142
+1997 249 248 3583224715
+1992 240 249 197152294
+1993 240 249 3947178179
+1994 240 249 4137560684
+1995 240 249 3882177874
+1996 240 249 4096154408
+1997 240 249 3633789375
+1992 241 249 4210866757
+1993 241 249 4054564878
+1994 241 249 4093685227
+1995 241 249 3909815906
+1996 241 249 4290406600
+1997 241 249 3990691582
+1992 242 249 3902908300
+1993 242 249 4156136313
+1994 242 249 3582839503
+1995 242 249 3902924539
+1996 242 249 4068481310
+1997 242 249 3926579414
+1992 243 249 3794830771
+1993 243 249 3917891560
+1994 243 249 3918728353
+1995 243 249 3779697770
+1996 243 249 4004103015
+1997 243 249 3716617091
+1992 244 249 3988842203
+1993 244 249 4157854035
+1994 244 249 4207542680
+1995 244 249 3766588472
+1996 244 249 4184767536
+1997 244 249 3850932453
+1992 245 249 3863112410
+1993 245 249 3678339720
+1994 245 249 3802762782
+1995 245 249 4071302380
+1996 245 249 3726036995
+1997 245 249 3696448729
+1992 246 249 3817009309
+1993 246 249 3747449228
+1994 246 249 3735483219
+1995 246 249 4114842183
+1996 246 249 4008380395
+1997 246 249 3548446975
+1992 247 249 4063327932
+1993 247 249 4044042770
+1994 247 249 4112683630
+1995 247 249 4112833722
+1996 247 249 300345705
+1997 247 249 4210357332
+1992 248 249 4101984458
+1993 248 249 3878494923
+1994 248 249 3853639835
+1995 248 249 3805741411
+1996 248 249 3732682067
+1997 248 249 4150615897
+1992 249 249 3494250657
+1993 249 249 3467090479
+1994 249 249 3981931228
+1995 249 249 3999960928
+1996 249 249 3734876629
+1997 249 249 3919591193
+Res Count: 600
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q32,578.952,0.000,578.952
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q33 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+** LOADED DATA **
+** LOADED DATA TO GPU **
+Result:
+1992 231 231 3774357113
+1993 231 231 4027450860
+1994 231 231 3886720234
+1995 231 231 3692635062
+1996 231 231 3808726187
+1997 231 231 3741686401
+1992 235 231 3607960517
+1993 235 231 3671347508
+1994 235 231 3297620153
+1995 235 231 4054643692
+1996 235 231 3738184006
+1997 235 231 3759416470
+1992 231 235 3920902560
+1993 231 235 3710949044
+1994 231 235 3968066499
+1995 231 235 3759523848
+1996 231 235 4162808270
+1997 231 235 3495824278
+1992 235 235 4232082552
+1993 235 235 3936654848
+1994 235 235 3743971971
+1995 235 235 3732581590
+1996 235 235 4045549106
+1997 235 235 3639667267
+Res Count: 24
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q33,578.650,0.000,578.650
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q34 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+** LOADED DATA **
+** LOADED DATA TO GPU **
+Result:
+1997 231 231 661145968
+1997 235 231 704425721
+1997 231 235 609388939
+1997 235 235 703699829
+Res Count: 4
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q34,583.782,0.000,583.782
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q41 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+** LOADED DATA **
+** LOADED DATA TO GPU **
+Result:
+1992 1 1552998381167
+1993 1 1548836243585
+1994 1 1551703185346
+1995 1 1550268360534
+1996 1 1557211859221
+1997 1 1554119382373
+1998 1 907438441094
+1992 2 1553045683156
+1993 2 1546374141699
+1994 2 1543433882808
+1995 2 1553823642194
+1996 2 1553485055976
+1997 2 1542631399757
+1998 2 905181560735
+1992 3 1553894570104
+1993 3 1550673182584
+1994 3 1550281090584
+1995 3 1550699518413
+1996 3 1551940777380
+1997 3 1548035394420
+1998 3 910410512733
+1992 17 1550179073430
+1993 17 1547025064055
+1994 17 1548772395390
+1995 17 1550255020693
+1996 17 1550869821923
+1997 17 1549271791727
+1998 17 908637840294
+1992 24 1547082582634
+1993 24 1546998779699
+1994 24 1543641370951
+1995 24 1543632905387
+1996 24 1551629367746
+1997 24 1544763020844
+1998 24 910792494339
+Res Count: 35
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q41,858.214,0.000,858.214
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q42 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+** LOADED DATA **
+** LOADED DATA TO GPU **
+Result:
+1997 1 0 153168754002
+1997 1 1 152024618654
+1997 1 2 155066401932
+1997 1 3 154891536995
+1997 1 4 154630529520
+1997 1 5 153955411196
+1997 1 6 152702899346
+1997 1 7 154582611916
+1997 1 8 155079194707
+1997 1 9 153456457281
+1997 2 0 153300501203
+1997 2 1 154430683357
+1997 2 2 157758859695
+1997 2 3 155599865133
+1997 2 4 155815477922
+1997 2 5 152416672819
+1997 2 6 156339857653
+1997 2 7 154034971730
+1997 2 8 156492897505
+1997 2 9 153656105597
+1997 3 0 154969104527
+1997 3 1 154808653497
+1997 3 2 156191814527
+1997 3 3 154836875240
+1997 3 4 155987265852
+1997 3 5 153210201562
+1997 3 6 153062313897
+1997 3 7 157028777691
+1997 3 8 153919870052
+1997 3 9 154429330720
+1997 17 0 156504593317
+1997 17 1 155677420166
+1997 17 2 156991052428
+1997 17 3 155852059807
+1997 17 4 155546803948
+1997 17 5 155578977973
+1997 17 6 154100098316
+1997 17 7 156358194898
+1997 17 8 156957788344
+1997 17 9 154560778612
+1997 24 0 152849392826
+1997 24 1 153512285479
+1997 24 2 155080873476
+1997 24 3 155514575196
+1997 24 4 157139882405
+1997 24 5 151686710464
+1997 24 6 153483291211
+1997 24 7 156464650983
+1997 24 8 154585580615
+1997 24 9 152527462929
+1998 1 0 90364021067
+1998 1 1 90502054912
+1998 1 2 91983039890
+1998 1 3 90494676213
+1998 1 4 91569140720
+1998 1 5 89651262599
+1998 1 6 90352528924
+1998 1 7 90681295970
+1998 1 8 91242170547
+1998 1 9 90868830676
+1998 2 0 89801548813
+1998 2 1 90424501250
+1998 2 2 91834357271
+1998 2 3 90980681168
+1998 2 4 91635611479
+1998 2 5 90733340338
+1998 2 6 91213694969
+1998 2 7 90878238456
+1998 2 8 90755175600
+1998 2 9 89090221474
+1998 3 0 89618204129
+1998 3 1 90547142398
+1998 3 2 92313451981
+1998 3 3 91662089193
+1998 3 4 91617135502
+1998 3 5 89758907901
+1998 3 6 89101697579
+1998 3 7 90315686798
+1998 3 8 91492936844
+1998 3 9 89861326810
+1998 17 0 90843859219
+1998 17 1 89746549173
+1998 17 2 89706120965
+1998 17 3 91933272209
+1998 17 4 90923295852
+1998 17 5 90646313756
+1998 17 6 91142754454
+1998 17 7 92216262785
+1998 17 8 91120981944
+1998 17 9 91154600224
+1998 24 0 90074589054
+1998 24 1 90832256975
+1998 24 2 91290869480
+1998 24 3 91115141852
+1998 24 4 92370244028
+1998 24 5 90705078955
+1998 24 6 89933332816
+1998 24 7 91666091441
+1998 24 8 91920258301
+1998 24 9 91774004241
+Res Count: 100
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q42,857.996,0.000,857.996
+  (cd /work/master_thesis/benchmark/benchmark_runs/20260917_235001_351/00009_crystal_none_run1/source && ./bin/ssb/q43 --t=1)
+Using device 0: NVIDIA H200 NVL (PTX version 900, SM900, 132 SMs, 11967 free / 143157 total MB physmem, 4814.305 GB/s @ 3201000 kHz mem clock, ECC on)
+** LOADED DATA **
+** LOADED DATA TO GPU **
+Result:
+1997 240 120 1941356774
+1997 240 121 2000868954
+1997 240 122 1885294969
+1997 240 123 2033401013
+1997 240 124 2192518056
+1997 240 125 2147459179
+1997 240 126 1966307576
+1997 240 127 2011926241
+1997 240 128 2111378227
+1997 240 129 1979372688
+1997 240 130 1842693596
+1997 240 131 1766216846
+1997 240 132 1910365564
+1997 240 133 2020100909
+1997 240 134 1840753679
+1997 240 135 1946242107
+1997 240 136 2050407331
+1997 240 137 2067001012
+1997 240 138 2162441091
+1997 240 139 1781679691
+1997 240 140 2073461706
+1997 240 141 1907385305
+1997 240 142 2061630470
+1997 240 143 1927737855
+1997 240 144 2019308351
+1997 240 145 1964955305
+1997 240 146 1717615016
+1997 240 147 1968178926
+1997 240 148 1861323213
+1997 240 149 1960438512
+1997 240 150 1972478009
+1997 240 151 2020801304
+1997 240 152 1974418407
+1997 240 153 1955179133
+1997 240 154 2149022736
+1997 240 155 2052231610
+1997 240 156 1767298965
+1997 240 157 2053170243
+1997 240 158 1864437686
+1997 240 159 1959152064
+1997 241 120 2050862567
+1997 241 121 1797040586
+1997 241 122 1805200547
+1997 241 123 1826682773
+1997 241 124 1978326387
+1997 241 125 1859512278
+1997 241 126 1802810137
+1997 241 127 1845944628
+1997 241 128 1740282562
+1997 241 129 1881492574
+1997 241 130 1699549738
+1997 241 131 1832930913
+1997 241 132 2004970568
+1997 241 133 1913930671
+1997 241 134 1749958510
+1997 241 135 2064389111
+1997 241 136 1912237021
+1997 241 137 1996856537
+1997 241 138 2010497670
+1997 241 139 1790808706
+1997 241 140 1740564796
+1997 241 141 1898660294
+1997 241 142 1756273936
+1997 241 143 2109147730
+1997 241 144 1929601011
+1997 241 145 1906097038
+1997 241 146 1768108938
+1997 241 147 1829024957
+1997 241 148 1927775701
+1997 241 149 2114632118
+1997 241 150 1934658724
+1997 241 151 1882294387
+1997 241 152 1729595164
+1997 241 153 2032082667
+1997 241 154 1966402287
+1997 241 155 1736228910
+1997 241 156 1903738787
+1997 241 157 2107803740
+1997 241 158 1811728864
+1997 241 159 1869683524
+1997 242 120 2128514044
+1997 242 121 2059725037
+1997 242 122 1842367883
+1997 242 123 1930816124
+1997 242 124 2080663158
+1997 242 125 1851513395
+1997 242 126 1645881039
+1997 242 127 1968501258
+1997 242 128 1851626082
+1997 242 129 1814826680
+1997 242 130 1975183421
+1997 242 131 1837333433
+1997 242 132 1875239029
+1997 242 133 1997813742
+1997 242 134 1830001021
+1997 242 135 1806654860
+1997 242 136 1993649098
+1997 242 137 1735600446
+1997 242 138 1768504646
+1997 242 139 1735601853
+1997 242 140 1967869653
+1997 242 141 1842236930
+1997 242 142 1821625298
+1997 242 143 1881026653
+1997 242 144 1887941870
+1997 242 145 1867467451
+1997 242 146 1631295408
+1997 242 147 1885803410
+1997 242 148 2013411161
+1997 242 149 1986327405
+1997 242 150 1991303151
+1997 242 151 1909760080
+1997 242 152 1757710636
+1997 242 153 1848084336
+1997 242 154 1954413766
+1997 242 155 1782470016
+1997 242 156 1861173969
+1997 242 157 1932745886
+1997 242 158 1685360733
+1997 242 159 1921734578
+1997 243 120 1893085654
+1997 243 121 1875082667
+1997 243 122 1740147545
+1997 243 123 1917460296
+1997 243 124 1936029921
+1997 243 125 1976832335
+1997 243 126 1689324743
+1997 243 127 1981230422
+1997 243 128 1923375908
+1997 243 129 1857970292
+1997 243 130 1880126038
+1997 243 131 1923355899
+1997 243 132 1714960666
+1997 243 133 1901139484
+1997 243 134 1846338736
+1997 243 135 1706370409
+1997 243 136 1813880931
+1997 243 137 1784438943
+1997 243 138 1826316771
+1997 243 139 1623029941
+1997 243 140 2029952473
+1997 243 141 1939837606
+1997 243 142 1924608564
+1997 243 143 1885944536
+1997 243 144 1756516791
+1997 243 145 1867067118
+1997 243 146 1922129610
+1997 243 147 1759892622
+1997 243 148 1946257994
+1997 243 149 2028068991
+1997 243 150 1903483077
+1997 243 151 2011627140
+1997 243 152 1985373792
+1997 243 153 2058454084
+1997 243 154 1882647960
+1997 243 155 1815013185
+1997 243 156 1947639881
+1997 243 157 1935609191
+1997 243 158 1796641689
+1997 243 159 1816218706
+1997 244 120 2197542808
+1997 244 121 2116457052
+1997 244 122 2083466778
+1997 244 123 2085015358
+1997 244 124 2009012473
+1997 244 125 2295268289
+1997 244 126 1930854314
+1997 244 127 2136465542
+1997 244 128 2074855620
+1997 244 129 1914238453
+1997 244 130 2004789428
+1997 244 131 2018591965
+1997 244 132 1958683899
+1997 244 133 2142430476
+1997 244 134 2165067157
+1997 244 135 1948756753
+1997 244 136 1998604741
+1997 244 137 1839316287
+1997 244 138 2097199708
+1997 244 139 1938733312
+1997 244 140 1976225929
+1997 244 141 2005718073
+1997 244 142 2238137451
+1997 244 143 2201870918
+1997 244 144 2194330602
+1997 244 145 1992195319
+1997 244 146 2121616868
+1997 244 147 1838559702
+1997 244 148 1967646742
+1997 244 149 1966033515
+1997 244 150 2048261166
+1997 244 151 1868054654
+1997 244 152 2045698668
+1997 244 153 2036463232
+1997 244 154 1958601663
+1997 244 155 1964298267
+1997 244 156 2134777056
+1997 244 157 1983491211
+1997 244 158 1992426080
+1997 244 159 1848687186
+1997 245 120 1996562189
+1997 245 121 1889958011
+1997 245 122 1669726447
+1997 245 123 1842966260
+1997 245 124 1960224023
+1997 245 125 1816651657
+1997 245 126 1930211063
+1997 245 127 1887033473
+1997 245 128 2006604446
+1997 245 129 2148853372
+1997 245 130 1887357263
+1997 245 131 1679281389
+1997 245 132 1756004674
+1997 245 133 1950667717
+1997 245 134 1865737313
+1997 245 135 1842812413
+1997 245 136 2136614145
+1997 245 137 1722739285
+1997 245 138 2032703605
+1997 245 139 1809520428
+1997 245 140 1908717707
+1997 245 141 1853792628
+1997 245 142 1925062161
+1997 245 143 2100306791
+1997 245 144 1950660539
+1997 245 145 1971964424
+1997 245 146 1841559048
+1997 245 147 1874278953
+1997 245 148 1909873765
+1997 245 149 1984239742
+1997 245 150 1817151841
+1997 245 151 1825885568
+1997 245 152 1900252657
+1997 245 153 1679802673
+1997 245 154 1852126441
+1997 245 155 1846239773
+1997 245 156 1774701753
+1997 245 157 1854968723
+1997 245 158 1814602262
+1997 245 159 1665290038
+1997 246 120 1981967501
+1997 246 121 1954231204
+1997 246 122 1797678668
+1997 246 123 2046004451
+1997 246 124 1706406065
+1997 246 125 1852920681
+1997 246 126 1822022394
+1997 246 127 1891685738
+1997 246 128 1832607275
+1997 246 129 2105034358
+1997 246 130 1924673934
+1997 246 131 1904605571
+1997 246 132 1894569622
+1997 246 133 1891639721
+1997 246 134 1718915894
+1997 246 135 1985437558
+1997 246 136 1820680580
+1997 246 137 1843533033
+1997 246 138 2011668444
+1997 246 139 1762645217
+1997 246 140 1960401458
+1997 246 141 1866454455
+1997 246 142 1730626274
+1997 246 143 1823589898
+1997 246 144 1822099102
+1997 246 145 1913233347
+1997 246 146 1742368460
+1997 246 147 1809295156
+1997 246 148 1817957734
+1997 246 149 2243205812
+1997 246 150 1849615734
+1997 246 151 1958274024
+1997 246 152 1872314918
+1997 246 153 2038041199
+1997 246 154 1913691942
+1997 246 155 1871036055
+1997 246 156 1969846900
+1997 246 157 2116069041
+1997 246 158 1815672142
+1997 246 159 1900026402
+1997 247 120 2001212283
+1997 247 121 2043357230
+1997 247 122 2033961312
+1997 247 123 1953970076
+1997 247 124 2003754599
+1997 247 125 2046619354
+1997 247 126 1658111480
+1997 247 127 1985858268
+1997 247 128 1976690449
+1997 247 129 1999060382
+1997 247 130 1880919183
+1997 247 131 1939056399
+1997 247 132 1983904579
+1997 247 133 2089231984
+1997 247 134 1980149968
+1997 247 135 1990082967
+1997 247 136 2074728849
+1997 247 137 1743812903
+1997 247 138 1995741439
+1997 247 139 1898768965
+1997 247 140 1964458539
+1997 247 141 1992323438
+1997 247 142 2011486951
+1997 247 143 2026056907
+1997 247 144 2109912999
+1997 247 145 1827348283
+1997 247 146 2016054598
+1997 247 147 2016513824
+1997 247 148 1978826803
+1997 247 149 2211641873
+1997 247 150 1937235300
+1997 247 151 2040611212
+1997 247 152 2002623313
+1997 247 153 2008264929
+1997 247 154 2176986639
+1997 247 155 1857715863
+1997 247 156 1889481643
+1997 247 157 1880913211
+1997 247 158 1929661648
+1997 247 159 1831120503
+1997 248 120 2101148665
+1997 248 121 1993990947
+1997 248 122 1884147812
+1997 248 123 1945760335
+1997 248 124 1967551600
+1997 248 125 1950472351
+1997 248 126 1812479994
+1997 248 127 1979319936
+1997 248 128 1766781994
+1997 248 129 2035592713
+1997 248 130 2046771478
+1997 248 131 1844714850
+1997 248 132 1826202821
+1997 248 133 1929117248
+1997 248 134 1845412792
+1997 248 135 1973977569
+1997 248 136 1944430469
+1997 248 137 1834993558
+1997 248 138 1869140840
+1997 248 139 1703604036
+1997 248 140 1789512803
+1997 248 141 1858396617
+1997 248 142 1984452574
+1997 248 143 2076783189
+1997 248 144 2142525490
+1997 248 145 1882106145
+1997 248 146 1979117727
+1997 248 147 1861900991
+1997 248 148 2073967477
+1997 248 149 2147579880
+1997 248 150 1913702073
+1997 248 151 1863661072
+1997 248 152 2051542707
+1997 248 153 2012063757
+1997 248 154 1968990706
+1997 248 155 1754562321
+1997 248 156 2115994590
+1997 248 157 1697998027
+1997 248 158 1657770821
+1997 248 159 1987604480
+1997 249 120 2084904142
+1997 249 121 2197376842
+1997 249 122 2082604979
+1997 249 123 2069253111
+1997 249 124 2177258054
+1997 249 125 2271632518
+1997 249 126 1902382414
+1997 249 127 1915954267
+1997 249 128 1933813884
+1997 249 129 2016161511
+1997 249 130 1999319192
+1997 249 131 1817672496
+1997 249 132 2023354513
+1997 249 133 2036056253
+1997 249 134 1981561371
+1997 249 135 2073577239
+1997 249 136 1984470806
+1997 249 137 1822200571
+1997 249 138 1880083157
+1997 249 139 2152567824
+1997 249 140 2230574349
+1997 249 141 2025926762
+1997 249 142 2032281622
+1997 249 143 2001644159
+1997 249 144 2085306539
+1997 249 145 2116151101
+1997 249 146 2062641445
+1997 249 147 2100830382
+1997 249 148 1866528917
+1997 249 149 2193842453
+1997 249 150 1977916551
+1997 249 151 2089111881
+1997 249 152 2111334249
+1997 249 153 2024484191
+1997 249 154 2060076750
+1997 249 155 1754865408
+1997 249 156 2090070480
+1997 249 157 2089196865
+1997 249 158 1991251210
+1997 249 159 1976126188
+1998 240 120 1214828576
+1998 240 121 1224792930
+1998 240 122 1136454030
+1998 240 123 1117319353
+1998 240 124 1185060602
+1998 240 125 1201940022
+1998 240 126 1163144916
+1998 240 127 1230732741
+1998 240 128 1223055946
+1998 240 129 1377663200
+1998 240 130 1148819476
+1998 240 131 1135229941
+1998 240 132 1105791109
+1998 240 133 1208738446
+1998 240 134 1181398731
+1998 240 135 1119575294
+1998 240 136 1196148144
+1998 240 137 1073920977
+1998 240 138 1301825158
+1998 240 139 1185344522
+1998 240 140 1190671019
+1998 240 141 905729838
+1998 240 142 1228252095
+1998 240 143 1105441428
+1998 240 144 977569856
+1998 240 145 1240389503
+1998 240 146 1067763230
+1998 240 147 1257727426
+1998 240 148 1237245841
+1998 240 149 1276200252
+1998 240 150 1072499919
+1998 240 151 1229389656
+1998 240 152 1163459698
+1998 240 153 1345272616
+1998 240 154 1271644693
+1998 240 155 905290935
+1998 240 156 1137451512
+1998 240 157 1135907860
+1998 240 158 1081245571
+1998 240 159 1091016241
+1998 241 120 1240308261
+1998 241 121 1301854228
+1998 241 122 994652500
+1998 241 123 1096689407
+1998 241 124 1194377251
+1998 241 125 1126720125
+1998 241 126 994878934
+1998 241 127 1067993624
+1998 241 128 1172553296
+1998 241 129 1086904487
+1998 241 130 1130574904
+1998 241 131 1053970480
+1998 241 132 979779132
+1998 241 133 1089695655
+1998 241 134 1042127866
+1998 241 135 1119168799
+1998 241 136 1107474774
+1998 241 137 1011764472
+1998 241 138 1191400026
+1998 241 139 1176330484
+1998 241 140 1149396161
+1998 241 141 1048457186
+1998 241 142 1044260389
+1998 241 143 1038603757
+1998 241 144 1057648350
+1998 241 145 1032320587
+1998 241 146 1172590772
+1998 241 147 1102060922
+1998 241 148 1013346082
+1998 241 149 1198651092
+1998 241 150 993412149
+1998 241 151 1019005110
+1998 241 152 1076361497
+1998 241 153 1148146184
+1998 241 154 1184798117
+1998 241 155 1125661384
+1998 241 156 1143800185
+1998 241 157 1119357413
+1998 241 158 1114153816
+1998 241 159 997038344
+1998 242 120 1048940255
+1998 242 121 1006365823
+1998 242 122 1012185089
+1998 242 123 1086836608
+1998 242 124 1168023577
+1998 242 125 1216504858
+1998 242 126 1057866949
+1998 242 127 1085949932
+1998 242 128 1099441083
+1998 242 129 985700499
+1998 242 130 1040193401
+1998 242 131 974287416
+1998 242 132 974136224
+1998 242 133 1208948861
+1998 242 134 1035194971
+1998 242 135 1125080442
+1998 242 136 1177061441
+1998 242 137 1006779735
+1998 242 138 1078847911
+1998 242 139 1009165593
+1998 242 140 1052804776
+1998 242 141 1032485508
+1998 242 142 1032779139
+1998 242 143 1150920335
+1998 242 144 1108694505
+1998 242 145 1011308869
+1998 242 146 1134829365
+1998 242 147 1153797034
+1998 242 148 875163174
+1998 242 149 1139569558
+1998 242 150 1102570426
+1998 242 151 1023202584
+1998 242 152 1109047916
+1998 242 153 1178224206
+1998 242 154 1144944387
+1998 242 155 1015457983
+1998 242 156 1033150575
+1998 242 157 988522151
+1998 242 158 1013275661
+1998 242 159 1019816063
+1998 243 120 1122178954
+1998 243 121 1188447558
+1998 243 122 1164348169
+1998 243 123 1126598466
+1998 243 124 1111272458
+1998 243 125 1113025340
+1998 243 126 1246022664
+1998 243 127 1134349691
+1998 243 128 1143137735
+1998 243 129 1083759852
+1998 243 130 1080539005
+1998 243 131 1121242822
+1998 243 132 1115545740
+1998 243 133 1152141397
+1998 243 134 1202808450
+1998 243 135 1116468201
+1998 243 136 1134207236
+1998 243 137 1062690840
+1998 243 138 1168652894
+1998 243 139 1196643663
+1998 243 140 1028024074
+1998 243 141 1061765203
+1998 243 142 1182411266
+1998 243 143 1062664153
+1998 243 144 1162634138
+1998 243 145 1132070103
+1998 243 146 1168475023
+1998 243 147 979389634
+1998 243 148 1014765722
+1998 243 149 1184848344
+1998 243 150 1077095923
+1998 243 151 1081708803
+1998 243 152 1049227176
+1998 243 153 1251489547
+1998 243 154 1094301084
+1998 243 155 1130329207
+1998 243 156 1182870074
+1998 243 157 1109497774
+1998 243 158 1144245831
+1998 243 159 1052772542
+1998 244 120 1112502406
+1998 244 121 1168303410
+1998 244 122 1097620002
+1998 244 123 1104653833
+1998 244 124 1149950264
+1998 244 125 1225850654
+1998 244 126 1171249179
+1998 244 127 1109435547
+1998 244 128 1141000096
+1998 244 129 1289403024
+1998 244 130 1279722121
+1998 244 131 1025931851
+1998 244 132 1140138472
+1998 244 133 1304554122
+1998 244 134 1119260654
+1998 244 135 1181978224
+1998 244 136 1343715697
+1998 244 137 1090193816
+1998 244 138 1259196926
+1998 244 139 1108363910
+1998 244 140 1171761111
+1998 244 141 1234383624
+1998 244 142 1295337558
+1998 244 143 1154067563
+1998 244 144 1187813801
+1998 244 145 1081990938
+1998 244 146 1243471689
+1998 244 147 1160446037
+1998 244 148 1204494481
+1998 244 149 1283156087
+1998 244 150 1149092983
+1998 244 151 1357919766
+1998 244 152 1228610817
+1998 244 153 1167828753
+1998 244 154 1236250868
+1998 244 155 1157178274
+1998 244 156 1205431304
+1998 244 157 1256792276
+1998 244 158 1161592221
+1998 244 159 1105017183
+1998 245 120 1286782421
+1998 245 121 1124319989
+1998 245 122 1024453349
+1998 245 123 1038261141
+1998 245 124 1160299369
+1998 245 125 1122090540
+1998 245 126 987581052
+1998 245 127 1010873095
+1998 245 128 1190022587
+1998 245 129 1021967730
+1998 245 130 1176854722
+1998 245 131 955400206
+1998 245 132 975408717
+1998 245 133 1215280805
+1998 245 134 1283167673
+1998 245 135 937894445
+1998 245 136 1081772311
+1998 245 137 1092297759
+1998 245 138 961807439
+1998 245 139 996784471
+1998 245 140 1282879809
+1998 245 141 1070595948
+1998 245 142 1093137565
+1998 245 143 1091371353
+1998 245 144 1146893241
+1998 245 145 1028080924
+1998 245 146 994522635
+1998 245 147 896894761
+1998 245 148 1185748744
+1998 245 149 1159820513
+1998 245 150 1130986082
+1998 245 151 1254429606
+1998 245 152 1147032550
+1998 245 153 1155964431
+1998 245 154 1232021977
+1998 245 155 1184787236
+1998 245 156 1142159985
+1998 245 157 1273826735
+1998 245 158 1137655160
+1998 245 159 1125893754
+1998 246 120 1231150355
+1998 246 121 1153115391
+1998 246 122 1025568933
+1998 246 123 1116314234
+1998 246 124 1164846969
+1998 246 125 1186275168
+1998 246 126 1049915367
+1998 246 127 1219810083
+1998 246 128 1144581030
+1998 246 129 1124547440
+1998 246 130 1034158646
+1998 246 131 1031166161
+1998 246 132 982481035
+1998 246 133 1295655795
+1998 246 134 1100662213
+1998 246 135 1125773554
+1998 246 136 1216331500
+1998 246 137 999788100
+1998 246 138 1185663831
+1998 246 139 1022533899
+1998 246 140 1097071023
+1998 246 141 1127723301
+1998 246 142 1035352924
+1998 246 143 1120268086
+1998 246 144 1111903102
+1998 246 145 1037737398
+1998 246 146 1165671969
+1998 246 147 1028111857
+1998 246 148 1234301706
+1998 246 149 1068798658
+1998 246 150 1217268204
+1998 246 151 1048283072
+1998 246 152 1059970432
+1998 246 153 1180804401
+1998 246 154 1125183659
+1998 246 155 1158257156
+1998 246 156 1169203071
+1998 246 157 1116852189
+1998 246 158 962819085
+1998 246 159 1039745383
+1998 247 120 1283930881
+1998 247 121 1266093594
+1998 247 122 1152454753
+1998 247 123 1244586363
+1998 247 124 1324420211
+1998 247 125 1161376914
+1998 247 126 1190652988
+1998 247 127 1137093212
+1998 247 128 1197304597
+1998 247 129 1041737933
+1998 247 130 1267190516
+1998 247 131 1027638647
+1998 247 132 1086801103
+1998 247 133 1346921086
+1998 247 134 1170626434
+1998 247 135 939788970
+1998 247 136 1244308487
+1998 247 137 1086889190
+1998 247 138 1132296754
+1998 247 139 1102303428
+1998 247 140 1191483434
+1998 247 141 1152727027
+1998 247 142 1122654043
+1998 247 143 1146819402
+1998 247 144 1204956453
+1998 247 145 1185607209
+1998 247 146 1266964899
+1998 247 147 1120688781
+1998 247 148 1047200024
+1998 247 149 1361446919
+1998 247 150 1078469187
+1998 247 151 1087579509
+1998 247 152 1142419957
+1998 247 153 1120169767
+1998 247 154 1156517633
+1998 247 155 1119333660
+1998 247 156 1176044108
+1998 247 157 1088522995
+1998 247 158 1077749068
+1998 247 159 1007523884
+1998 248 120 1249031828
+1998 248 121 1104939901
+1998 248 122 1125306149
+1998 248 123 1087006358
+1998 248 124 1180002912
+1998 248 125 1189604455
+1998 248 126 1008162048
+1998 248 127 1090532356
+1998 248 128 1228186056
+1998 248 129 1121660512
+1998 248 130 1086194492
+1998 248 131 983392382
+1998 248 132 1099695096
+1998 248 133 1192367713
+1998 248 134 1116763491
+1998 248 135 1183530306
+1998 248 136 1159506968
+1998 248 137 1084765200
+1998 248 138 1215579415
+1998 248 139 1108632012
+1998 248 140 1137505824
+1998 248 141 1161395011
+1998 248 142 1151364374
+1998 248 143 1168370655
+1998 248 144 1008404294
+1998 248 145 1101953068
+1998 248 146 1116332406
+1998 248 147 1011815728
+1998 248 148 1134236142
+1998 248 149 1227435561
+1998 248 150 1156588647
+1998 248 151 1091557962
+1998 248 152 1142117194
+1998 248 153 1129017225
+1998 248 154 1058017894
+1998 248 155 1103156488
+1998 248 156 1100067650
+1998 248 157 1034703560
+1998 248 158 1012066146
+1998 248 159 1038516396
+1998 249 120 1269532260
+1998 249 121 1208440271
+1998 249 122 1063728767
+1998 249 123 1124593296
+1998 249 124 1207921771
+1998 249 125 1330037002
+1998 249 126 1088045157
+1998 249 127 1242699568
+1998 249 128 1156203018
+1998 249 129 1175867446
+1998 249 130 1147346006
+1998 249 131 1158571938
+1998 249 132 1284577085
+1998 249 133 1211317931
+1998 249 134 1274287327
+1998 249 135 1281285007
+1998 249 136 1169500695
+1998 249 137 1170834071
+1998 249 138 1328438347
+1998 249 139 1245391172
+1998 249 140 1266361576
+1998 249 141 1200447430
+1998 249 142 1325129525
+1998 249 143 1209850527
+1998 249 144 1317974265
+1998 249 145 1193417711
+1998 249 146 1132372109
+1998 249 147 1128908694
+1998 249 148 1085886585
+1998 249 149 1308926631
+1998 249 150 1311401674
+1998 249 151 1230877762
+1998 249 152 1138675424
+1998 249 153 1211327393
+1998 249 154 1254363168
+1998 249 155 1096701417
+1998 249 156 1153281752
+1998 249 157 1110943878
+1998 249 158 1121124864
+1998 249 159 1182647912
+Res Count: 800
+query_type,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,optimization_plus_query_runtime_ms
+q43,879.752,0.000,879.752

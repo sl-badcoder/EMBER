@@ -1,0 +1,7 @@
+randomness,accesses_per_page,static_total_ms,old_adaptive_total_ms,adaptive_total_ms,old_winner,winner,winner_code,adaptive_speedup_vs_old,adaptive_runtime_change_pct,htod_mb,dtoh_mb,total_migration_mb,adaptive_data_moved_gb,static_data_moved_gb,migration_basis
+0,32,916.758,292.889,149.107,MIXTE-adaptive,MIXTE-adaptive,1,1.9642873909340273,-49.09095254516216,16724.787,1417.675,18142.462,18.142462,16.0,historical profile; no VAB migration measurements
+0,64,1093.23,597.846,295.987,MIXTE-adaptive,MIXTE-adaptive,1,2.0198387091324954,-50.491096369299115,17467.179,2225.078,19692.257,19.692257,16.0,historical profile; no VAB migration measurements
+0,128,1448.8,1082.94,593.336,MIXTE-adaptive,MIXTE-adaptive,1,1.8251715722625965,-45.21063032116276,19449.274,4108.321,23557.595,23.557595000000003,16.0,historical profile; no VAB migration measurements
+0,256,2173.9,2146.99,1185.91,MIXTE-adaptive,MIXTE-adaptive,1,1.810415630191161,-44.764065039893055,22630.367,7193.231,29823.598,29.823598,16.0,historical profile; no VAB migration measurements
+0,512,3617.95,4194.47,2369.28,MIXTE-static,MIXTE-adaptive,1,1.7703563951917882,-43.51419845653921,29481.763,14034.141,43515.904,43.515904,16.0,historical profile; no VAB migration measurements
+0,1024,6423.65,8221.91,4739.83,MIXTE-static,MIXTE-adaptive,1,1.7346423816887948,-42.35122982372709,41123.054,25681.723,66804.777,66.804777,16.0,historical profile; no VAB migration measurements

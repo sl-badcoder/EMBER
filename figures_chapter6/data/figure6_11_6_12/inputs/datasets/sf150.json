@@ -1,0 +1,12 @@
+{
+  "requested_gib": null,
+  "scale_factor": 150,
+  "lengths": {
+    "LO": 900035136,
+    "P": 1600000,
+    "S": 300000,
+    "C": 4500000,
+    "D": 2556
+  },
+  "columnar_bytes": 75277746328
+}

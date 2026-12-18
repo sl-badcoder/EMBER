@@ -1,0 +1,51 @@
+workload,threshold,repeat,runtime_s,source_log,output_token_throughput
+k-means,16,1,1.9729,00001_kmeans_none_uvm1_run1/uvm/kmeans_none_16GiB_run1.log,
+k-means,16,2,1.88633,00002_kmeans_none_uvm1_run2/uvm/kmeans_none_16GiB_run1.log,
+k-means,16,3,1.9669,00003_kmeans_none_uvm1_run3/uvm/kmeans_none_16GiB_run1.log,
+k-means,32,1,2.02929,00004_kmeans_none_uvm2_run1/uvm/kmeans_none_16GiB_run1.log,
+k-means,32,2,2.02565,00005_kmeans_none_uvm2_run2/uvm/kmeans_none_16GiB_run1.log,
+k-means,32,3,1.86451,00006_kmeans_none_uvm2_run3/uvm/kmeans_none_16GiB_run1.log,
+k-means,64,1,1.94018,00007_kmeans_none_uvm3_run1/uvm/kmeans_none_16GiB_run1.log,
+k-means,64,2,1.99578,00008_kmeans_none_uvm3_run2/uvm/kmeans_none_16GiB_run1.log,
+k-means,64,3,1.96922,00009_kmeans_none_uvm3_run3/uvm/kmeans_none_16GiB_run1.log,
+k-means,128,1,1.87156,00010_kmeans_none_uvm4_run1/uvm/kmeans_none_16GiB_run1.log,
+k-means,128,2,1.85826,00011_kmeans_none_uvm4_run2/uvm/kmeans_none_16GiB_run1.log,
+k-means,128,3,1.7565,00012_kmeans_none_uvm4_run3/uvm/kmeans_none_16GiB_run1.log,
+k-means,256,1,1.8243,00013_kmeans_none_uvm5_run1/uvm/kmeans_none_16GiB_run1.log,
+k-means,256,2,1.82968,00014_kmeans_none_uvm5_run2/uvm/kmeans_none_16GiB_run1.log,
+k-means,256,3,1.86347,00015_kmeans_none_uvm5_run3/uvm/kmeans_none_16GiB_run1.log,
+radix-sort,16,1,3.518918,00001_thrust_sort_none_uvm1_run1/run.log,
+radix-sort,16,2,3.332635,00002_thrust_sort_none_uvm1_run2/run.log,
+radix-sort,16,3,3.357533,00003_thrust_sort_none_uvm1_run3/run.log,
+radix-sort,32,1,3.355594,00004_thrust_sort_none_uvm2_run1/run.log,
+radix-sort,32,2,3.411344,00005_thrust_sort_none_uvm2_run2/run.log,
+radix-sort,32,3,3.363175,00006_thrust_sort_none_uvm2_run3/run.log,
+radix-sort,64,1,3.291336,00007_thrust_sort_none_uvm3_run1/run.log,
+radix-sort,64,2,3.274303,00008_thrust_sort_none_uvm3_run2/run.log,
+radix-sort,64,3,3.370506,00009_thrust_sort_none_uvm3_run3/run.log,
+radix-sort,128,1,3.217092,00010_thrust_sort_none_uvm4_run1/run.log,
+radix-sort,128,2,3.177796,00011_thrust_sort_none_uvm4_run2/run.log,
+radix-sort,128,3,3.158728,00012_thrust_sort_none_uvm4_run3/run.log,
+radix-sort,256,1,3.133467,00013_thrust_sort_none_uvm5_run1/run.log,
+radix-sort,256,2,3.120040,00014_thrust_sort_none_uvm5_run2/run.log,
+radix-sort,256,3,3.102988,00015_thrust_sort_none_uvm5_run3/run.log,
+vLLM,16,1,,User-supplied throughput,189.53386466110518
+vLLM,16,2,,User-supplied throughput,189.090399949563
+vLLM,32,1,,User-supplied throughput,190.03868357616645
+vLLM,32,2,,User-supplied throughput,187.99525953696238
+vLLM,64,1,,User-supplied throughput,189.55944737678217
+vLLM,64,2,,User-supplied throughput,189.49663816933483
+vLLM,128,1,,User-supplied throughput,189.65749425795332
+vLLM,128,2,,User-supplied throughput,187.72303822568804
+vLLM,256,1,,User-supplied throughput,188.85140594293384
+vLLM,256,2,,User-supplied throughput,185.30473269236458
+crystal,16,1,0.26248123076923074,00001_crystal_none_uvm1_run1/run.log,
+crystal,16,2,0.2749223846153846,00002_crystal_none_uvm1_run2/run.log,
+crystal,16,3,0.2599775384615385,00003_crystal_none_uvm1_run3/run.log,
+crystal,32,1,0.2753503846153846,00004_crystal_none_uvm2_run1/run.log,
+crystal,32,3,0.2832353076923077,00006_crystal_none_uvm2_run3/run.log,
+crystal,64,2,0.2719698461538462,00008_crystal_none_uvm3_run2/run.log,
+crystal,128,1,0.2719802307692308,00010_crystal_none_uvm4_run1/run.log,
+crystal,256,1,0.26239807692307693,00013_crystal_none_uvm5_run1/run.log,
+crystal,256,2,0.2684837692307692,00014_crystal_none_uvm5_run2/run.log,
+crystal,256,3,0.26335200000000003,00015_crystal_none_uvm5_run3/run.log,

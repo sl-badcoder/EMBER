@@ -1,0 +1,13 @@
+configuration,repeat,runtime_s,source_file
+uvm,1,2.41775,20261216_103020_7626/00001_kmeans_none_run1/uvm/kmeans_none_12GiB_run1.log
+uvm,2,2.41922,20261216_103020_7626/00002_kmeans_none_run2/uvm/kmeans_none_12GiB_run1.log
+uvm_without_tbn,1,20.5768,20261216_105801_64304/00001_kmeans_none_run1/uvm/kmeans_none_12GiB_run1.log
+uvm_without_tbn,2,20.6442,20261216_105801_64304/00002_kmeans_none_run2/uvm/kmeans_none_12GiB_run1.log
+zero_copy,1,0.98027,00001_kmeans_none_zero_copy_run1/uvm/kmeans_none_12GiB_run1.log
+zero_copy,2,0.975524,00002_kmeans_none_zero_copy_run2/uvm/kmeans_none_12GiB_run1.log
+prefetch,1,0.766458,00003_kmeans_none_prefetch_run1/uvm/kmeans_none_12GiB_run1.log
+prefetch,2,0.783985,00004_kmeans_none_prefetch_run2/uvm/kmeans_none_12GiB_run1.log
+base_eviction,1,0.755075,00005_kmeans_none_base_eviction_run1/uvm/kmeans_none_12GiB_run1.log
+base_eviction,2,0.758579,00006_kmeans_none_base_eviction_run2/uvm/kmeans_none_12GiB_run1.log
+our_eviction,1,0.752274,00007_kmeans_none_our_eviction_run1/uvm/kmeans_none_12GiB_run1.log
+our_eviction,2,0.760384,00008_kmeans_none_our_eviction_run2/uvm/kmeans_none_12GiB_run1.log

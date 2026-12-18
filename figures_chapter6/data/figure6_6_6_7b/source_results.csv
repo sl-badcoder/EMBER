@@ -1,0 +1,91 @@
+device,benchmark,method,runtime_s,speedup,speedup_sem,source
+RTX 5080,pathfinder,uvm,1.802936,1.0,0.0,rtx_22gb_plot_data.csv
+RTX 5080,pathfinder,mapped,2.855248,0.6314463752360565,0.0,rtx_22gb_plot_data.csv
+RTX 5080,pathfinder,prefetch,2.283718,0.789474006860742,0.0,rtx_22gb_plot_data.csv
+RTX 5080,pathfinder,static,2.498477,0.7216140072532187,0.0,rtx_22gb_plot_data.csv
+RTX 5080,pathfinder,adaptive,1.633,1.1040636864666258,0.0,rtx_22gb_plot_data.csv
+RTX 5080,kmeans,uvm,4.33863,1.0,0.0,rtx_22gb_plot_data.csv
+RTX 5080,kmeans,mapped,7.58729,0.5718286766421212,0.0,rtx_22gb_plot_data.csv
+RTX 5080,kmeans,prefetch,3.21815,1.348175193822538,0.0,rtx_22gb_plot_data.csv
+RTX 5080,kmeans,static,1.1348,3.823255199154036,0.0,rtx_22gb_plot_data.csv
+RTX 5080,kmeans,adaptive,1.29233,3.35721526235559,0.0,rtx_22gb_plot_data.csv
+RTX 5080,cnn,uvm,1800.0,1.0,0.0,rtx_22gb_plot_data.csv
+RTX 5080,cnn,mapped,1800.0,1.0,0.0,rtx_22gb_plot_data.csv
+RTX 5080,cnn,prefetch,1800.0,1.0,0.0,rtx_22gb_plot_data.csv
+RTX 5080,cnn,static,233.964629,7.693470622860689,0.0,rtx_22gb_plot_data.csv
+RTX 5080,cnn,adaptive,176.831573,10.179177674339863,0.0,rtx_22gb_plot_data.csv
+RTX 5080,bitonic,uvm,552.44648074,1.0,0.0,rtx_22gb_plot_data.csv
+RTX 5080,bitonic,mapped,209.14763281,2.6414187591684075,0.0,rtx_22gb_plot_data.csv
+RTX 5080,bitonic,prefetch,552.55486613,0.9998038468274486,0.0,rtx_22gb_plot_data.csv
+RTX 5080,bitonic,static,75.60095825,7.307400508246864,0.0,rtx_22gb_plot_data.csv
+RTX 5080,bitonic,adaptive,99.93794307,5.527895249485446,0.0,rtx_22gb_plot_data.csv
+RTX 5080,radix,uvm,1800.0,1.0,0.0,rtx_22gb_plot_data.csv
+RTX 5080,radix,mapped,7.975997,225.67711597684905,0.0,rtx_22gb_plot_data.csv
+RTX 5080,radix,prefetch,1800.0,1.0,0.0,rtx_22gb_plot_data.csv
+RTX 5080,radix,static,9.109737,197.59077567222852,0.0,rtx_22gb_plot_data.csv
+RTX 5080,radix,adaptive,8.012229999999999,224.65655628957236,0.0,rtx_22gb_plot_data.csv
+RTX 5080,bfs,uvm,8.152712402,1.0,0.0,rtx_22gb_plot_data.csv
+RTX 5080,bfs,mapped,1.079177124,7.554563769644917,0.0,rtx_22gb_plot_data.csv
+RTX 5080,bfs,prefetch,8.605449219,0.9473895196545462,0.0,rtx_22gb_plot_data.csv
+RTX 5080,bfs,static,0.7177359010000001,11.35893075801429,0.0,rtx_22gb_plot_data.csv
+RTX 5080,bfs,adaptive,1.288402344,6.327768992323411,0.0,rtx_22gb_plot_data.csv
+A40,kmeans,uvm,6.02652,1.0,0.0,a40_1_5x_vram_plot_data.csv
+A40,cnn,uvm,1800.0,1.0,0.0,a40_1_5x_vram_plot_data.csv
+A40,pathfinder,uvm,2.688156,1.0,0.0,a40_1_5x_vram_plot_data.csv
+A40,kmeans,mapped,13.2977,0.4532001774743,0.0,a40_1_5x_vram_plot_data.csv
+A40,cnn,mapped,1800.0,1.0,0.0,a40_1_5x_vram_plot_data.csv
+A40,pathfinder,mapped,1.279957,2.100192428339389,0.0,a40_1_5x_vram_plot_data.csv
+A40,kmeans,prefetch,6.94371,0.8679106702324837,0.0,a40_1_5x_vram_plot_data.csv
+A40,cnn,prefetch,1800.0,1.0,0.0,a40_1_5x_vram_plot_data.csv
+A40,pathfinder,prefetch,2.827223,0.9508114499634446,0.0,a40_1_5x_vram_plot_data.csv
+A40,kmeans,static,2.28339,2.639286324281003,0.0,a40_1_5x_vram_plot_data.csv
+A40,cnn,static,357.471576,5.035365385246742,0.0,a40_1_5x_vram_plot_data.csv
+A40,pathfinder,static,1.19513,2.249258239689406,0.0,a40_1_5x_vram_plot_data.csv
+A40,bitonic,uvm,714.88436375,1.0,0.0,a40_1_5x_vram_plot_data.csv
+A40,bitonic,prefetch,717.79995777,0.9959381524219396,0.0,a40_1_5x_vram_plot_data.csv
+A40,bitonic,mapped,239.28698261,2.987560610077769,0.0,a40_1_5x_vram_plot_data.csv
+A40,bitonic,static,105.89729621,6.750732920813636,0.0,a40_1_5x_vram_plot_data.csv
+A40,bfs,uvm,10.932708984,1.0,0.0,a40_1_5x_vram_plot_data.csv
+A40,bfs,prefetch,10.972195312,0.9964012372294528,0.0,a40_1_5x_vram_plot_data.csv
+A40,bfs,mapped,1.236385254,8.84247765704912,0.0,a40_1_5x_vram_plot_data.csv
+A40,bfs,static,0.887649292,12.31647350201458,0.0,a40_1_5x_vram_plot_data.csv
+A40,radix,uvm,487.42144,1.0,0.0,a40_1_5x_vram_plot_data.csv
+A40,radix,prefetch,504.008682,0.967089372480294,0.0,a40_1_5x_vram_plot_data.csv
+A40,radix,mapped,14.344238,33.98029508433979,0.0,a40_1_5x_vram_plot_data.csv
+A40,radix,static,11.891332,40.98964186686571,0.0,a40_1_5x_vram_plot_data.csv
+A40,cnn,adaptive,349.71322,5.14707450865026,0.0,a40_1_5x_vram_plot_data.csv
+A40,pathfinder,adaptive,1.302811,2.0633507085832097,0.0,a40_1_5x_vram_plot_data.csv
+A40,kmeans,adaptive,2.88342,2.090059720748278,0.0,a40_1_5x_vram_plot_data.csv
+A40,bfs,adaptive,1.463349487,7.471017061285239,0.0,a40_1_5x_vram_plot_data.csv
+A40,radix,adaptive,15.26451,31.931679431570352,0.0,a40_1_5x_vram_plot_data.csv
+A40,bitonic,adaptive,134.08724085,5.331486867939382,0.0,a40_1_5x_vram_plot_data.csv
+H200,kmeans,uvm,4.35589,1.0,0.0,h200_1_5x_vram_plot_data.csv
+H200,cnn,uvm,1800.0,1.0,0.0,h200_1_5x_vram_plot_data.csv
+H200,pathfinder,uvm,2.2698306666666666,1.0,0.0,h200_1_5x_vram_plot_data.csv
+H200,kmeans,mapped,7.1815533333333335,0.6065386968278914,0.0193342576407488,h200_1_5x_vram_plot_data.csv
+H200,cnn,mapped,1800.0,1.0,0.0,h200_1_5x_vram_plot_data.csv
+H200,pathfinder,mapped,0.8440793333333333,2.6891200590149897,0.008880417501908,h200_1_5x_vram_plot_data.csv
+H200,kmeans,prefetch,5.71769,0.7618268916293117,0.0042673165723702,h200_1_5x_vram_plot_data.csv
+H200,cnn,prefetch,1800.0,1.0,0.0,h200_1_5x_vram_plot_data.csv
+H200,pathfinder,prefetch,2.161616,1.050061928976593,0.003467084149946,h200_1_5x_vram_plot_data.csv
+H200,kmeans,static,1.39074,3.1320663819261685,0.0175440364789071,h200_1_5x_vram_plot_data.csv
+H200,cnn,static,281.910625,6.38500233895051,0.0,h200_1_5x_vram_plot_data.csv
+H200,pathfinder,static,0.7644029999999999,2.969416219803777,0.0098043892709341,h200_1_5x_vram_plot_data.csv
+H200,bitonic,uvm,549.95076271,1.0,0.0,h200_1_5x_vram_plot_data.csv
+H200,bitonic,prefetch,545.94576206,1.007335894750585,0.0,h200_1_5x_vram_plot_data.csv
+H200,bitonic,mapped,156.85812578,3.5060393586579552,0.0,h200_1_5x_vram_plot_data.csv
+H200,bitonic,static,84.56322855,6.503426751082815,0.0,h200_1_5x_vram_plot_data.csv
+H200,bfs,uvm,10.229479492,1.0,0.0,h200_1_5x_vram_plot_data.csv
+H200,bfs,prefetch,10.408475586000002,0.9828028521063392,0.0,h200_1_5x_vram_plot_data.csv
+H200,bfs,mapped,1.210426636,8.45113548211773,0.0,h200_1_5x_vram_plot_data.csv
+H200,bfs,static,0.620835205,16.476964272668784,0.0,h200_1_5x_vram_plot_data.csv
+H200,radix,uvm,1149.527871,1.0,0.0,h200_1_5x_vram_plot_data.csv
+H200,radix,prefetch,1123.607172,1.0230691825808318,0.0,h200_1_5x_vram_plot_data.csv
+H200,radix,mapped,5.323132,215.94953328228567,0.0,h200_1_5x_vram_plot_data.csv
+H200,radix,static,5.094374,225.6465408703797,0.0,h200_1_5x_vram_plot_data.csv
+H200,pathfinder,adaptive,0.906688,2.5034308016281965,0.0082658032000752,h200_1_5x_vram_plot_data.csv
+H200,cnn,adaptive,491.662268,3.661049702516525,0.0,h200_1_5x_vram_plot_data.csv
+H200,kmeans,adaptive,1.19688,3.639370697145913,0.0203856638031176,h200_1_5x_vram_plot_data.csv
+H200,bitonic,adaptive,109.56579061,5.019365621771057,0.0,h200_1_5x_vram_plot_data.csv
+H200,radix,adaptive,5.867962,195.89899713051992,0.0,h200_1_5x_vram_plot_data.csv
+H200,bfs,adaptive,1.270213745,8.05335285676664,0.0,h200_1_5x_vram_plot_data.csv

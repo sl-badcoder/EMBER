@@ -1,0 +1,29 @@
+method,batch_size,effective_prefill_tokens_per_second,output_tokens_per_second,cached_prompt_tokens,prefill_source,output_source
+Naive UVM,1,127967.05617845175,111.46490166446934,327168,kv-uvm-batch-1.json,kv-uvm-batch-1.json
+Naive UVM,2,78240.8489605298,206.32414182934207,327168,kv-uvm-batch-2.json,kv-uvm-batch-2.json
+Naive UVM,4,48765.438142575105,369.8437102937724,327168,kv-uvm-batch-4.json,kv-uvm-batch-4.json
+Naive UVM,8,30214.849363319794,608.1346220887054,327168,kv-uvm-batch-8.json,kv-uvm-batch-8.json
+Naive UVM,16,16522.201099204085,141.68827243213502,327168,kv-uvm-batch-16.json,kv-uvm-batch-16.json
+Naive UVM,24,13019.372095071296,35.59561844294558,327168,kv-uvm-batch-24.json,kv-uvm-batch-24.json
+Naive UVM,32,8205.591886397742,27.03817568082971,327168,kv-uvm-batch-32.json,kv-uvm-batch-32.json
+vLLM (CPU offload),1,14100.93389612153,86.98289505576973,0,kv-offload-batch-1.json,kv-offload-batch-1.json
+vLLM (CPU offload),2,12315.238911976212,133.6476305277652,0,kv-offload-batch-2.json,kv-offload-batch-2.json
+vLLM (CPU offload),4,10833.216013227637,184.88586595662775,0,kv-offload-batch-4.json,kv-offload-batch-4.json
+vLLM (CPU offload),8,9991.037921344814,224.87359262627274,0,kv-offload-batch-8.json,kv-offload-batch-8.json
+vLLM (CPU offload),16,9229.132749783314,246.17876274438842,0,kv-offload-batch-16.json,kv-offload-batch-16.json
+vLLM (CPU offload),24,9268.486569371253,233.62104955294635,0,kv-offload-batch-24.json,kv-offload-batch-24.json
+vLLM (CPU offload),32,9441.591863144467,258.61311904528606,31392,kv-offload-batch-32.json,kv-offload-batch-32.json
+MIXTE-adaptive,1,110073.04701755887,111.11401190901206,327168,kv-mixte-batch-1.json,kv-mixte-batch-1.json
+MIXTE-adaptive,2,53975.75388047212,201.0694695157309,327168,kv-mixte-batch-2.json,kv-mixte-batch-2.json
+MIXTE-adaptive,4,20360.545782447618,332.37091479204986,327168,kv-mixte-batch-4.json,kv-mixte-batch-4.json
+MIXTE-adaptive,8,12427.131816585026,526.3016347703673,327168,kv-mixte-batch-8.json,kv-mixte-batch-8.json
+MIXTE-adaptive,16,6561.740898912233,715.6434885004486,327168,kv-mixte-batch-16.json,kv-mixte-batch-16.json
+MIXTE-adaptive,24,5789.908828991126,273.1792235365899,327168,kv-mixte-batch-24.json,kv-mixte-batch-24.json
+MIXTE-adaptive,32,6152.716849279433,148.4937005730512,327168,kv-mixte-batch-32.json,kv-mixte-batch-32.json
+ARIADNE-like,1,188903.6962297102,112.98969123440253,327168,kv-ariadne-batch-1.json,kv-ariadne-batch-1.json
+ARIADNE-like,2,116049.47559937666,209.6901088345541,327168,kv-ariadne-batch-2.json,kv-ariadne-batch-2.json
+ARIADNE-like,4,68167.38189718673,377.5502084985858,327168,kv-ariadne-batch-4.json,kv-ariadne-batch-4.json
+ARIADNE-like,8,37365.40666484513,618.0162784669214,327168,kv-ariadne-batch-8.json,kv-ariadne-batch-8.json
+ARIADNE-like,16,19650.17162153767,154.35784333090382,327168,kv-ariadne-batch-16.json,kv-ariadne-batch-16.json
+ARIADNE-like,24,15548.118142854957,41.793047474764386,327168,kv-ariadne-batch-24.json,kv-ariadne-batch-24.json
+ARIADNE-like,32,9702.770014735594,32.23407745653823,327168,kv-ariadne-batch-32.json,kv-ariadne-batch-32.json

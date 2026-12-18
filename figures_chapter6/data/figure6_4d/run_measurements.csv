@@ -1,0 +1,13 @@
+configuration,repeat,runtime_s,source_file
+uvm,1,5.6805699999999995,20261216_103020_7626/00005_crystal_none_run1/run.log
+uvm,2,5.691158,20261216_103020_7626/00006_crystal_none_run2/run.log
+uvm_without_tbn,1,34.782217,20261216_105801_64304/00005_crystal_none_run1/run.log
+uvm_without_tbn,2,34.73079799999999,20261216_105801_64304/00006_crystal_none_run2/run.log
+zero_copy,1,2.646408,00017_crystal_none_zero_copy_run1/run.log
+zero_copy,2,2.636335,00018_crystal_none_zero_copy_run2/run.log
+prefetch,1,3.498981,00019_crystal_none_prefetch_run1/run.log
+prefetch,2,3.344834,00020_crystal_none_prefetch_run2/run.log
+base_eviction,1,3.3797449999999998,00021_crystal_none_base_eviction_run1/run.log
+base_eviction,2,3.486964,00022_crystal_none_base_eviction_run2/run.log
+our_eviction,1,3.423394,00023_crystal_none_our_eviction_run1/run.log
+our_eviction,2,3.308006,00024_crystal_none_our_eviction_run2/run.log

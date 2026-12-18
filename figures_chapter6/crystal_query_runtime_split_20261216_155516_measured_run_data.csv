@@ -1,0 +1,369 @@
+device,scale_factor,variant,query,repeat,source_log,input_format,summary_second_column_ms,summary_third_column_ms,query_runtime_including_demand_migration_ms,explicit_prefetch_advise_runtime_ms,data_loading_ms,end_to_end_runtime_ms
+A40,100,mixte_adaptive,q13,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,802.088,0.0,0.0,802.088
+A40,100,mixte_adaptive,q21,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,766.899,0.0,0.0,766.899
+A40,100,mixte_adaptive,q22,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,450.167,0.0,0.0,450.167
+A40,100,mixte_adaptive,q23,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,788.239,0.0,0.0,788.239
+A40,100,mixte_adaptive,q31,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,450.414,0.0,0.0,450.414
+A40,100,mixte_adaptive,q32,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,455.714,0.0,0.0,455.714
+A40,100,mixte_adaptive,q33,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,457.089,0.0,0.0,457.089
+A40,100,mixte_adaptive,q34,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,793.319,0.0,0.0,793.319
+A40,100,mixte_adaptive,q41,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,669.674,0.0,0.0,669.674
+A40,100,mixte_adaptive,q42,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,668.67,0.0,0.0,668.67
+A40,100,mixte_adaptive,q43,1,data/figure6_11_6_12/inputs/logs/a40_sf100_mixte_adaptive_run1.log,labeled_combined,,,684.49,0.0,0.0,684.49
+A40,150,mixte_adaptive,q13,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,1064.245,0.0,0.0,1064.245
+A40,150,mixte_adaptive,q21,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,672.222,0.0,0.0,672.222
+A40,150,mixte_adaptive,q22,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,1134.912,0.0,0.0,1134.912
+A40,150,mixte_adaptive,q23,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,671.007,0.0,0.0,671.007
+A40,150,mixte_adaptive,q31,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,674.136,0.0,0.0,674.136
+A40,150,mixte_adaptive,q32,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,681.028,0.0,0.0,681.028
+A40,150,mixte_adaptive,q33,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,680.943,0.0,0.0,680.943
+A40,150,mixte_adaptive,q34,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,681.486,0.0,0.0,681.486
+A40,150,mixte_adaptive,q41,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,1003.981,0.0,0.0,1003.981
+A40,150,mixte_adaptive,q42,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,1001.516,0.0,0.0,1001.516
+A40,150,mixte_adaptive,q43,1,data/figure6_11_6_12/inputs/logs/a40_sf150_mixte_adaptive_run1.log,labeled_combined,,,1017.709,0.0,0.0,1017.709
+H200,100,memadvise,q13,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,380.348,6577.23,,,162.0,542.348
+H200,100,mixte_adaptive,q13,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,381.01,0.0,0.0,381.01
+H200,100,mixte_static,q13,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,3.38007,10388.9,,,499.0,502.38007
+H200,100,none,q13,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,1045.94,6306.03,,,0.0,1045.94
+H200,100,memadvise,q21,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,381.358,9704.34,,,164.0,545.358
+H200,100,mixte_adaptive,q21,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,382.157,0.0,0.0,382.157
+H200,100,mixte_static,q21,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,8.22165,7130.5,,,492.0,500.22165
+H200,100,none,q21,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,792.952,5905.17,,,0.0,792.952
+H200,100,memadvise,q22,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,386.393,6229.28,,,161.0,547.393
+H200,100,mixte_adaptive,q22,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,381.495,0.0,0.0,381.495
+H200,100,mixte_static,q22,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,7.41845,5851.74,,,497.0,504.41845
+H200,100,none,q22,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,852.02,6711.61,,,0.0,852.02
+H200,100,memadvise,q23,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,380.767,5913.32,,,160.0,540.767
+H200,100,mixte_adaptive,q23,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,381.321,0.0,0.0,381.321
+H200,100,mixte_static,q23,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,8.34434,5899.71,,,500.0,508.34434
+H200,100,none,q23,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,841.291,5777.5,,,0.0,841.291
+H200,100,memadvise,q31,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,382.163,9529.8,,,154.0,536.163
+H200,100,mixte_adaptive,q31,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,382.924,0.0,0.0,382.924
+H200,100,mixte_static,q31,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,10.8415,5824.83,,,497.0,507.8415
+H200,100,none,q31,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,830.83,7842.11,,,0.0,830.83
+H200,100,memadvise,q32,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,387.769,9564.99,,,154.0,541.769
+H200,100,mixte_adaptive,q32,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,388.811,0.0,0.0,388.811
+H200,100,mixte_static,q32,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,12.1061,9326.33,,,510.0,522.1061
+H200,100,none,q32,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,792.124,6187.5,,,0.0,792.124
+H200,100,memadvise,q33,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,387.313,6458.29,,,161.0,548.313
+H200,100,mixte_adaptive,q33,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,387.852,0.0,0.0,387.852
+H200,100,mixte_static,q33,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,11.128,7363.53,,,493.0,504.128
+H200,100,none,q33,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,880.284,5801.92,,,0.0,880.284
+H200,100,memadvise,q34,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,387.271,6736.14,,,161.0,548.271
+H200,100,mixte_adaptive,q34,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,391.056,0.0,0.0,391.056
+H200,100,mixte_static,q34,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,11.0713,6429.18,,,495.0,506.0713
+H200,100,none,q34,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,889.479,6093.48,,,0.0,889.479
+H200,100,memadvise,q41,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,572.016,9346.47,,,244.0,816.016
+H200,100,mixte_adaptive,q41,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,573.28,0.0,0.0,573.28
+H200,100,mixte_static,q41,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,14.0547,10188.1,,,745.0,759.0547
+H200,100,none,q41,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,1302.89,8917.47,,,0.0,1302.89
+H200,100,memadvise,q42,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,571.812,9112.26,,,238.0,809.812
+H200,100,mixte_adaptive,q42,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,572.853,0.0,0.0,572.853
+H200,100,mixte_static,q42,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,8.91971,12488.6,,,735.0,743.91971
+H200,100,none,q42,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,1428.02,9027.38,,,0.0,1428.02
+H200,100,memadvise,q43,1,data/figure6_11_6_12/inputs/logs/h200_sf100_memadvise_run1.log,legacy_compact,596.137,9660.35,,,241.0,837.137
+H200,100,mixte_adaptive,q43,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_adaptive_run1.log,labeled_combined,,,594.11,0.0,0.0,594.11
+H200,100,mixte_static,q43,1,data/figure6_11_6_12/inputs/logs/h200_sf100_mixte_static_run1.log,legacy_compact,28.852,8952.38,,,743.0,771.852
+H200,100,none,q43,1,data/figure6_11_6_12/inputs/logs/h200_sf100_none_run1.log,legacy_compact,1310.61,12340.5,,,0.0,1310.61
+H200,150,memadvise,q13,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,570.078,207.561,207.561,777.639
+H200,150,memadvise,q13,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,570.149,200.102,200.102,770.251
+H200,150,memadvise,q13,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,570.006,207.846,207.846,777.852
+H200,150,mixte_adaptive,q13,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,570.508,0.0,0.0,570.508
+H200,150,mixte_static,q13,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,4.242,736.791,736.791,741.033
+H200,150,mixte_static,q13,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,4.262,749.738,749.738,754.0
+H200,150,mixte_static,q13,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,4.276,742.166,742.166,746.442
+H200,150,none,q13,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,1595.514,0.0,0.0,1595.514
+H200,150,none,q13,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,1615.108,0.0,0.0,1615.108
+H200,150,none,q13,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,1608.42,0.0,0.0,1608.42
+H200,150,memadvise,q21,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,570.912,215.25,215.25,786.162
+H200,150,memadvise,q21,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,570.888,201.011,201.011,771.9
+H200,150,memadvise,q21,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,570.853,201.101,201.101,771.953
+H200,150,mixte_adaptive,q21,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,572.745,0.0,0.0,572.745
+H200,150,mixte_static,q21,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,11.337,743.102,743.102,754.439
+H200,150,mixte_static,q21,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,11.364,746.7,746.7,758.064
+H200,150,mixte_static,q21,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,11.355,743.622,743.622,754.977
+H200,150,none,q21,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,1266.598,0.0,0.0,1266.598
+H200,150,none,q21,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,1295.944,0.0,0.0,1295.944
+H200,150,none,q21,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,1290.198,0.0,0.0,1290.198
+H200,150,memadvise,q22,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,570.92,206.818,206.818,777.738
+H200,150,memadvise,q22,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,570.653,200.285,200.285,770.938
+H200,150,memadvise,q22,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,570.649,205.784,205.784,776.433
+H200,150,mixte_adaptive,q22,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,571.656,0.0,0.0,571.656
+H200,150,mixte_static,q22,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,10.548,743.097,743.097,753.645
+H200,150,mixte_static,q22,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,10.541,753.451,753.451,763.992
+H200,150,mixte_static,q22,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,10.525,744.761,744.761,755.286
+H200,150,none,q22,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,1251.173,0.0,0.0,1251.173
+H200,150,none,q22,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,1241.541,0.0,0.0,1241.541
+H200,150,none,q22,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,1258.174,0.0,0.0,1258.174
+H200,150,memadvise,q23,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,570.565,212.284,212.284,782.849
+H200,150,memadvise,q23,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,570.666,207.814,207.814,778.48
+H200,150,memadvise,q23,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,570.612,200.49,200.49,771.102
+H200,150,mixte_adaptive,q23,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,571.771,0.0,0.0,571.771
+H200,150,mixte_static,q23,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,10.282,741.985,741.985,752.267
+H200,150,mixte_static,q23,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,10.271,748.39,748.39,758.661
+H200,150,mixte_static,q23,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,10.241,750.647,750.647,760.888
+H200,150,none,q23,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,1236.28,0.0,0.0,1236.28
+H200,150,none,q23,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,1315.647,0.0,0.0,1315.647
+H200,150,none,q23,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,1215.696,0.0,0.0,1215.696
+H200,150,memadvise,q31,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,572.325,200.594,200.594,772.919
+H200,150,memadvise,q31,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,572.411,200.858,200.858,773.269
+H200,150,memadvise,q31,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,572.428,201.864,201.864,774.292
+H200,150,mixte_adaptive,q31,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,573.417,0.0,0.0,573.417
+H200,150,mixte_static,q31,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,15.584,748.997,748.997,764.581
+H200,150,mixte_static,q31,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,15.667,744.783,744.783,760.451
+H200,150,mixte_static,q31,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,15.846,769.661,769.661,785.507
+H200,150,none,q31,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,1342.573,0.0,0.0,1342.573
+H200,150,none,q31,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,1310.056,0.0,0.0,1310.056
+H200,150,none,q31,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,1313.922,0.0,0.0,1313.922
+H200,150,memadvise,q32,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,578.055,201.606,201.606,779.661
+H200,150,memadvise,q32,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,577.6,201.092,201.092,778.692
+H200,150,memadvise,q32,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,577.378,201.124,201.124,778.503
+H200,150,mixte_adaptive,q32,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,578.952,0.0,0.0,578.952
+H200,150,mixte_static,q32,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,15.204,761.617,761.617,776.821
+H200,150,mixte_static,q32,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,14.63,743.678,743.678,758.309
+H200,150,mixte_static,q32,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,14.909,762.346,762.346,777.255
+H200,150,none,q32,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,1275.716,0.0,0.0,1275.716
+H200,150,none,q32,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,1266.407,0.0,0.0,1266.407
+H200,150,none,q32,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,1301.946,0.0,0.0,1301.946
+H200,150,memadvise,q33,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,577.643,208.991,208.991,786.634
+H200,150,memadvise,q33,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,576.833,201.678,201.678,778.511
+H200,150,memadvise,q33,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,576.66,199.442,199.442,776.102
+H200,150,mixte_adaptive,q33,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,578.65,0.0,0.0,578.65
+H200,150,mixte_static,q33,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,14.07,743.445,743.445,757.515
+H200,150,mixte_static,q33,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,13.971,747.949,747.949,761.919
+H200,150,mixte_static,q33,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,14.456,749.539,749.539,763.995
+H200,150,none,q33,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,1308.115,0.0,0.0,1308.115
+H200,150,none,q33,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,1303.89,0.0,0.0,1303.89
+H200,150,none,q33,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,1283.211,0.0,0.0,1283.211
+H200,150,memadvise,q34,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,577.247,212.779,212.779,790.027
+H200,150,memadvise,q34,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,577.282,200.268,200.268,777.55
+H200,150,memadvise,q34,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,577.013,200.427,200.427,777.44
+H200,150,mixte_adaptive,q34,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,583.782,0.0,0.0,583.782
+H200,150,mixte_static,q34,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,14.165,743.995,743.995,758.159
+H200,150,mixte_static,q34,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,14.247,738.941,738.941,753.188
+H200,150,mixte_static,q34,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,14.086,742.836,742.836,756.922
+H200,150,none,q34,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,1327.656,0.0,0.0,1327.656
+H200,150,none,q34,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,1319.259,0.0,0.0,1319.259
+H200,150,none,q34,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,1294.007,0.0,0.0,1294.007
+H200,150,memadvise,q41,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,857.444,300.495,300.495,1157.938
+H200,150,memadvise,q41,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,857.5,308.548,308.548,1166.048
+H200,150,memadvise,q41,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,857.426,300.087,300.087,1157.512
+H200,150,mixte_adaptive,q41,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,858.214,0.0,0.0,858.214
+H200,150,mixte_static,q41,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,315.583,934.829,934.829,1250.412
+H200,150,mixte_static,q41,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,315.747,941.559,941.559,1257.306
+H200,150,mixte_static,q41,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,315.295,934.443,934.443,1249.738
+H200,150,none,q41,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,2063.718,0.0,0.0,2063.718
+H200,150,none,q41,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,2239.555,0.0,0.0,2239.555
+H200,150,none,q41,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,2084.388,0.0,0.0,2084.388
+H200,150,memadvise,q42,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,857.08,313.599,313.599,1170.679
+H200,150,memadvise,q42,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,857.126,309.568,309.568,1166.694
+H200,150,memadvise,q42,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,857.361,303.315,303.315,1160.675
+H200,150,mixte_adaptive,q42,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,857.996,0.0,0.0,857.996
+H200,150,mixte_static,q42,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,315.853,932.081,932.081,1247.934
+H200,150,mixte_static,q42,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,316.04,936.981,936.981,1253.021
+H200,150,mixte_static,q42,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,315.383,938.172,938.172,1253.556
+H200,150,none,q42,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,2250.149,0.0,0.0,2250.149
+H200,150,none,q42,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,2206.152,0.0,0.0,2206.152
+H200,150,none,q42,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,2247.306,0.0,0.0,2247.306
+H200,150,memadvise,q43,1,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run1.log,labeled_combined,,,879.127,299.5,299.5,1178.627
+H200,150,memadvise,q43,2,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run2.log,labeled_combined,,,878.191,300.765,300.765,1178.956
+H200,150,memadvise,q43,3,data/figure6_11_6_12/inputs/logs/h200_sf150_memadvise_run3.log,labeled_combined,,,878.916,304.726,304.726,1183.641
+H200,150,mixte_adaptive,q43,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_adaptive_run1.log,labeled_combined,,,879.752,0.0,0.0,879.752
+H200,150,mixte_static,q43,1,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run1.log,labeled_combined,,,339.527,928.741,928.741,1268.267
+H200,150,mixte_static,q43,2,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run2.log,labeled_combined,,,339.558,943.529,943.529,1283.088
+H200,150,mixte_static,q43,3,data/figure6_11_6_12/inputs/logs/h200_sf150_mixte_static_run3.log,labeled_combined,,,341.04,934.976,934.976,1276.016
+H200,150,none,q43,1,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run1.log,labeled_combined,,,2172.341,0.0,0.0,2172.341
+H200,150,none,q43,2,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run2.log,labeled_combined,,,2207.575,0.0,0.0,2207.575
+H200,150,none,q43,3,data/figure6_11_6_12/inputs/logs/h200_sf150_none_run3.log,labeled_combined,,,2201.946,0.0,0.0,2201.946
+RTX 5080,100,memadvise,q13,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run1.log,legacy_compact,358.813,1261.8,,,88.0,446.813
+RTX 5080,100,memadvise,q13,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run2.log,legacy_compact,358.306,1240.1,,,88.0,446.306
+RTX 5080,100,memadvise,q13,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run3.log,legacy_compact,360.84,1245.12,,,88.0,448.84
+RTX 5080,100,mixte_adaptive,q13,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run1.log,legacy_compact,375.358,1131.25,,,0.0,375.358
+RTX 5080,100,mixte_adaptive,q13,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run2.log,legacy_compact,375.162,1132.27,,,0.0,375.162
+RTX 5080,100,mixte_adaptive,q13,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run3.log,legacy_compact,374.508,1135.22,,,0.0,374.508
+RTX 5080,100,mixte_static,q13,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run1.log,legacy_compact,12.5452,1615.51,,,423.0,435.5452
+RTX 5080,100,mixte_static,q13,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run2.log,legacy_compact,12.5302,1622.9,,,422.0,434.5302
+RTX 5080,100,mixte_static,q13,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run3.log,legacy_compact,12.6689,1626.2,,,422.0,434.6689
+RTX 5080,100,none,q13,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run1.log,legacy_compact,709.516,1148.55,,,0.0,709.516
+RTX 5080,100,none,q13,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run2.log,legacy_compact,706.601,1150.53,,,0.0,706.601
+RTX 5080,100,none,q13,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run3.log,legacy_compact,711.92,1153.15,,,0.0,711.92
+RTX 5080,100,memadvise,q21,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run1.log,legacy_compact,360.71,1263.26,,,89.0,449.71
+RTX 5080,100,memadvise,q21,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run2.log,legacy_compact,359.044,1266.08,,,89.0,448.044
+RTX 5080,100,memadvise,q21,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run3.log,legacy_compact,359.123,1269.89,,,88.0,447.123
+RTX 5080,100,mixte_adaptive,q21,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run1.log,legacy_compact,461.847,1185.89,,,0.0,461.847
+RTX 5080,100,mixte_adaptive,q21,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run2.log,legacy_compact,374.42,1168.87,,,0.0,374.42
+RTX 5080,100,mixte_adaptive,q21,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run3.log,legacy_compact,460.246,1169.81,,,0.0,460.246
+RTX 5080,100,mixte_static,q21,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run1.log,legacy_compact,15.1687,1610.93,,,422.0,437.1687
+RTX 5080,100,mixte_static,q21,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run2.log,legacy_compact,12.9613,1621.54,,,421.0,433.9613
+RTX 5080,100,mixte_static,q21,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run3.log,legacy_compact,14.3687,1620.51,,,423.0,437.3687
+RTX 5080,100,none,q21,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run1.log,legacy_compact,608.423,1187.4,,,0.0,608.423
+RTX 5080,100,none,q21,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run2.log,legacy_compact,611.671,1170.43,,,0.0,611.671
+RTX 5080,100,none,q21,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run3.log,legacy_compact,610.538,1184.04,,,0.0,610.538
+RTX 5080,100,memadvise,q22,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run1.log,legacy_compact,360.408,1243.19,,,87.0,447.408
+RTX 5080,100,memadvise,q22,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run2.log,legacy_compact,360.346,1245.81,,,88.0,448.346
+RTX 5080,100,memadvise,q22,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run3.log,legacy_compact,359.143,1238.78,,,84.0,443.143
+RTX 5080,100,mixte_adaptive,q22,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run1.log,legacy_compact,374.061,1131.41,,,0.0,374.061
+RTX 5080,100,mixte_adaptive,q22,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run2.log,legacy_compact,457.24,1134.69,,,0.0,457.24
+RTX 5080,100,mixte_adaptive,q22,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run3.log,legacy_compact,373.892,1135.67,,,0.0,373.892
+RTX 5080,100,mixte_static,q22,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run1.log,legacy_compact,13.3896,1586.23,,,424.0,437.3896
+RTX 5080,100,mixte_static,q22,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run2.log,legacy_compact,13.8499,1579.89,,,422.0,435.8499
+RTX 5080,100,mixte_static,q22,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run3.log,legacy_compact,13.3053,1592.78,,,422.0,435.3053
+RTX 5080,100,none,q22,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run1.log,legacy_compact,606.134,1150.33,,,0.0,606.134
+RTX 5080,100,none,q22,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run2.log,legacy_compact,611.206,1151.93,,,0.0,611.206
+RTX 5080,100,none,q22,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run3.log,legacy_compact,610.003,1150.82,,,0.0,610.003
+RTX 5080,100,memadvise,q23,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run1.log,legacy_compact,360.189,1243.41,,,84.0,444.189
+RTX 5080,100,memadvise,q23,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run2.log,legacy_compact,360.445,1242.17,,,84.0,444.445
+RTX 5080,100,memadvise,q23,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run3.log,legacy_compact,361.086,1240.51,,,88.0,449.086
+RTX 5080,100,mixte_adaptive,q23,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run1.log,legacy_compact,374.881,1129.48,,,0.0,374.881
+RTX 5080,100,mixte_adaptive,q23,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run2.log,legacy_compact,373.962,1136.55,,,0.0,373.962
+RTX 5080,100,mixte_adaptive,q23,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run3.log,legacy_compact,378.505,1135.17,,,0.0,378.505
+RTX 5080,100,mixte_static,q23,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run1.log,legacy_compact,12.9696,1586.94,,,423.0,435.9696
+RTX 5080,100,mixte_static,q23,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run2.log,legacy_compact,12.9294,1577.11,,,421.0,433.9294
+RTX 5080,100,mixte_static,q23,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run3.log,legacy_compact,13.015,1589.12,,,423.0,436.015
+RTX 5080,100,none,q23,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run1.log,legacy_compact,606.017,1151.84,,,0.0,606.017
+RTX 5080,100,none,q23,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run2.log,legacy_compact,608.494,1149.86,,,0.0,608.494
+RTX 5080,100,none,q23,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run3.log,legacy_compact,606.496,1150.55,,,0.0,606.496
+RTX 5080,100,memadvise,q31,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run1.log,legacy_compact,361.305,1256.37,,,88.0,449.305
+RTX 5080,100,memadvise,q31,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run2.log,legacy_compact,361.25,1252.11,,,88.0,449.25
+RTX 5080,100,memadvise,q31,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run3.log,legacy_compact,362.085,1247.55,,,88.0,450.085
+RTX 5080,100,mixte_adaptive,q31,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run1.log,legacy_compact,459.933,1139.93,,,0.0,459.933
+RTX 5080,100,mixte_adaptive,q31,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run2.log,legacy_compact,459.989,1144.83,,,0.0,459.989
+RTX 5080,100,mixte_adaptive,q31,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run3.log,legacy_compact,461.349,1157.57,,,0.0,461.349
+RTX 5080,100,mixte_static,q31,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run1.log,legacy_compact,16.6329,1595.46,,,422.0,438.6329
+RTX 5080,100,mixte_static,q31,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run2.log,legacy_compact,18.1662,1603.2,,,424.0,442.1662
+RTX 5080,100,mixte_static,q31,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run3.log,legacy_compact,18.0038,1584.55,,,425.0,443.0038
+RTX 5080,100,none,q31,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run1.log,legacy_compact,616.682,1173.91,,,0.0,616.682
+RTX 5080,100,none,q31,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run2.log,legacy_compact,612.896,1164.77,,,0.0,612.896
+RTX 5080,100,none,q31,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run3.log,legacy_compact,614.576,1157.84,,,0.0,614.576
+RTX 5080,100,memadvise,q32,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run1.log,legacy_compact,362.438,1244.23,,,85.0,447.438
+RTX 5080,100,memadvise,q32,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run2.log,legacy_compact,362.633,1260.13,,,88.0,450.633
+RTX 5080,100,memadvise,q32,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run3.log,legacy_compact,362.556,1280.66,,,86.0,448.556
+RTX 5080,100,mixte_adaptive,q32,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run1.log,legacy_compact,459.932,1163.38,,,0.0,459.932
+RTX 5080,100,mixte_adaptive,q32,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run2.log,legacy_compact,459.026,1185.19,,,0.0,459.026
+RTX 5080,100,mixte_adaptive,q32,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run3.log,legacy_compact,459.74,1139.11,,,0.0,459.74
+RTX 5080,100,mixte_static,q32,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run1.log,legacy_compact,14.2416,1584.89,,,420.0,434.2416
+RTX 5080,100,mixte_static,q32,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run2.log,legacy_compact,14.3119,1588.54,,,426.0,440.3119
+RTX 5080,100,mixte_static,q32,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run3.log,legacy_compact,14.2955,1585.79,,,420.0,434.2955
+RTX 5080,100,none,q32,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run1.log,legacy_compact,612.797,1186.75,,,0.0,612.797
+RTX 5080,100,none,q32,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run2.log,legacy_compact,610.61,1157.32,,,0.0,610.61
+RTX 5080,100,none,q32,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run3.log,legacy_compact,616.088,1173.3,,,0.0,616.088
+RTX 5080,100,memadvise,q33,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run1.log,legacy_compact,362.687,1244.58,,,88.0,450.687
+RTX 5080,100,memadvise,q33,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run2.log,legacy_compact,361.843,1244.43,,,84.0,445.843
+RTX 5080,100,memadvise,q33,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run3.log,legacy_compact,362.471,1240.89,,,84.0,446.471
+RTX 5080,100,mixte_adaptive,q33,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run1.log,legacy_compact,457.532,1134.31,,,0.0,457.532
+RTX 5080,100,mixte_adaptive,q33,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run2.log,legacy_compact,458.042,1134.58,,,0.0,458.042
+RTX 5080,100,mixte_adaptive,q33,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run3.log,legacy_compact,457.803,1135.9,,,0.0,457.803
+RTX 5080,100,mixte_static,q33,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run1.log,legacy_compact,13.7718,1585.11,,,426.0,439.7718
+RTX 5080,100,mixte_static,q33,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run2.log,legacy_compact,14.425,1578.5,,,420.0,434.425
+RTX 5080,100,mixte_static,q33,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run3.log,legacy_compact,14.4697,1578.05,,,423.0,437.4697
+RTX 5080,100,none,q33,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run1.log,legacy_compact,635.086,1155.82,,,0.0,635.086
+RTX 5080,100,none,q33,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run2.log,legacy_compact,631.688,1153.58,,,0.0,631.688
+RTX 5080,100,none,q33,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run3.log,legacy_compact,633.915,1152.03,,,0.0,633.915
+RTX 5080,100,memadvise,q34,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run1.log,legacy_compact,362.044,1242.04,,,85.0,447.044
+RTX 5080,100,memadvise,q34,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run2.log,legacy_compact,362.668,1244.77,,,85.0,447.668
+RTX 5080,100,memadvise,q34,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_memadvise_run3.log,legacy_compact,362.935,1241.48,,,85.0,447.935
+RTX 5080,100,mixte_adaptive,q34,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run1.log,legacy_compact,369.057,1133.26,,,0.0,369.057
+RTX 5080,100,mixte_adaptive,q34,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run2.log,legacy_compact,457.576,1136.31,,,0.0,457.576
+RTX 5080,100,mixte_adaptive,q34,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_adaptive_run3.log,legacy_compact,370.089,1136.53,,,0.0,370.089
+RTX 5080,100,mixte_static,q34,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run1.log,legacy_compact,13.7827,1580.06,,,421.0,434.7827
+RTX 5080,100,mixte_static,q34,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run2.log,legacy_compact,14.0726,1580.72,,,420.0,434.0726
+RTX 5080,100,mixte_static,q34,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_mixte_static_run3.log,legacy_compact,12.3437,1578.92,,,420.0,432.3437
+RTX 5080,100,none,q34,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run1.log,legacy_compact,630.385,1154.11,,,0.0,630.385
+RTX 5080,100,none,q34,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run2.log,legacy_compact,633.708,1152.24,,,0.0,633.708
+RTX 5080,100,none,q34,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf100_none_run3.log,legacy_compact,633.61,1153.99,,,0.0,633.61
+RTX 5080,150,memadvise,q13,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run1.log,legacy_compact,555.761,15197.4,,,162.0,717.761
+RTX 5080,150,memadvise,q13,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run2.log,legacy_compact,552.829,14611.0,,,143.0,695.829
+RTX 5080,150,memadvise,q13,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run3.log,legacy_compact,548.67,15287.1,,,162.0,710.67
+RTX 5080,150,mixte_adaptive,q13,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run1.log,legacy_compact,593.802,14490.6,,,0.0,593.802
+RTX 5080,150,mixte_adaptive,q13,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run2.log,legacy_compact,585.607,19422.5,,,0.0,585.607
+RTX 5080,150,mixte_adaptive,q13,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run3.log,legacy_compact,592.231,16713.6,,,0.0,592.231
+RTX 5080,150,mixte_static,q13,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run1.log,legacy_compact,24.1885,18335.0,,,859.0,883.1885
+RTX 5080,150,mixte_static,q13,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run2.log,legacy_compact,23.5093,17362.8,,,792.0,815.5093
+RTX 5080,150,mixte_static,q13,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run3.log,legacy_compact,24.0225,15133.1,,,643.0,667.0225
+RTX 5080,150,none,q13,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run1.log,legacy_compact,1110.31,4767.83,,,0.0,1110.31
+RTX 5080,150,none,q13,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run2.log,legacy_compact,1104.63,3985.71,,,0.0,1104.63
+RTX 5080,150,none,q13,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run3.log,legacy_compact,1115.49,10708.8,,,0.0,1115.49
+RTX 5080,150,memadvise,q21,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run1.log,legacy_compact,549.26,10876.0,,,158.0,707.26
+RTX 5080,150,memadvise,q21,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run2.log,legacy_compact,549.25,15805.1,,,158.0,707.25
+RTX 5080,150,memadvise,q21,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run3.log,legacy_compact,547.594,15123.4,,,169.0,716.594
+RTX 5080,150,mixte_adaptive,q21,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run1.log,legacy_compact,560.284,5350.23,,,0.0,560.284
+RTX 5080,150,mixte_adaptive,q21,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run2.log,legacy_compact,575.51,25171.8,,,0.0,575.51
+RTX 5080,150,mixte_adaptive,q21,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run3.log,legacy_compact,569.006,22907.4,,,0.0,569.006
+RTX 5080,150,mixte_static,q21,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run1.log,legacy_compact,24.7475,4330.31,,,648.0,672.7475
+RTX 5080,150,mixte_static,q21,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run2.log,legacy_compact,25.6279,4830.87,,,641.0,666.6279
+RTX 5080,150,mixte_static,q21,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run3.log,legacy_compact,26.5525,4684.38,,,648.0,674.5525
+RTX 5080,150,none,q21,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run1.log,legacy_compact,949.444,5202.18,,,0.0,949.444
+RTX 5080,150,none,q21,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run2.log,legacy_compact,942.307,12996.4,,,0.0,942.307
+RTX 5080,150,none,q21,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run3.log,legacy_compact,956.803,13871.8,,,0.0,956.803
+RTX 5080,150,memadvise,q22,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run1.log,legacy_compact,545.401,5814.43,,,148.0,693.401
+RTX 5080,150,memadvise,q22,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run2.log,legacy_compact,545.978,13581.7,,,148.0,693.978
+RTX 5080,150,memadvise,q22,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run3.log,legacy_compact,551.634,17532.4,,,154.0,705.634
+RTX 5080,150,mixte_adaptive,q22,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run1.log,legacy_compact,569.956,6258.62,,,0.0,569.956
+RTX 5080,150,mixte_adaptive,q22,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run2.log,legacy_compact,566.936,17821.0,,,0.0,566.936
+RTX 5080,150,mixte_adaptive,q22,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run3.log,legacy_compact,567.33,4823.05,,,0.0,567.33
+RTX 5080,150,mixte_static,q22,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run1.log,legacy_compact,21.7177,7494.97,,,647.0,668.7177
+RTX 5080,150,mixte_static,q22,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run2.log,legacy_compact,22.2809,5621.99,,,648.0,670.2809
+RTX 5080,150,mixte_static,q22,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run3.log,legacy_compact,22.9803,14501.0,,,638.0,660.9802999999999
+RTX 5080,150,none,q22,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run1.log,legacy_compact,979.971,4486.16,,,0.0,979.971
+RTX 5080,150,none,q22,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run2.log,legacy_compact,945.019,6577.67,,,0.0,945.019
+RTX 5080,150,none,q22,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run3.log,legacy_compact,940.145,5389.31,,,0.0,940.145
+RTX 5080,150,memadvise,q23,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run1.log,legacy_compact,546.758,4133.32,,,173.0,719.758
+RTX 5080,150,memadvise,q23,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run2.log,legacy_compact,548.234,13369.9,,,141.0,689.234
+RTX 5080,150,memadvise,q23,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run3.log,legacy_compact,546.16,5456.07,,,211.0,757.16
+RTX 5080,150,mixte_adaptive,q23,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run1.log,legacy_compact,569.405,5766.56,,,0.0,569.405
+RTX 5080,150,mixte_adaptive,q23,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run2.log,legacy_compact,569.917,25497.5,,,0.0,569.917
+RTX 5080,150,mixte_adaptive,q23,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run3.log,legacy_compact,569.947,21247.1,,,0.0,569.947
+RTX 5080,150,mixte_static,q23,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run1.log,legacy_compact,24.2949,4633.84,,,643.0,667.2949
+RTX 5080,150,mixte_static,q23,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run2.log,legacy_compact,23.3755,7396.68,,,659.0,682.3755
+RTX 5080,150,mixte_static,q23,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run3.log,legacy_compact,26.3275,11898.4,,,643.0,669.3275
+RTX 5080,150,none,q23,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run1.log,legacy_compact,939.524,4719.19,,,0.0,939.524
+RTX 5080,150,none,q23,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run2.log,legacy_compact,934.157,7070.75,,,0.0,934.157
+RTX 5080,150,none,q23,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run3.log,legacy_compact,937.937,16143.6,,,0.0,937.937
+RTX 5080,150,memadvise,q31,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run1.log,legacy_compact,545.899,3612.23,,,148.0,693.899
+RTX 5080,150,memadvise,q31,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run2.log,legacy_compact,548.504,11709.3,,,156.0,704.504
+RTX 5080,150,memadvise,q31,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run3.log,legacy_compact,556.114,4973.61,,,159.0,715.114
+RTX 5080,150,mixte_adaptive,q31,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run1.log,legacy_compact,604.521,6179.47,,,0.0,604.521
+RTX 5080,150,mixte_adaptive,q31,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run2.log,legacy_compact,718.058,5271.41,,,0.0,718.058
+RTX 5080,150,mixte_adaptive,q31,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run3.log,legacy_compact,598.847,10523.6,,,0.0,598.847
+RTX 5080,150,mixte_static,q31,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run1.log,legacy_compact,31.2712,13740.4,,,649.0,680.2712
+RTX 5080,150,mixte_static,q31,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run2.log,legacy_compact,31.1158,13811.7,,,649.0,680.1158
+RTX 5080,150,mixte_static,q31,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run3.log,legacy_compact,33.6442,13550.0,,,637.0,670.6442
+RTX 5080,150,none,q31,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run1.log,legacy_compact,956.203,4256.36,,,0.0,956.203
+RTX 5080,150,none,q31,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run2.log,legacy_compact,952.502,3885.85,,,0.0,952.502
+RTX 5080,150,none,q31,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run3.log,legacy_compact,989.903,10264.7,,,0.0,989.903
+RTX 5080,150,memadvise,q32,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run1.log,legacy_compact,546.229,16110.4,,,159.0,705.229
+RTX 5080,150,memadvise,q32,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run2.log,legacy_compact,547.606,16007.3,,,139.0,686.606
+RTX 5080,150,memadvise,q32,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run3.log,legacy_compact,547.243,4607.01,,,171.0,718.243
+RTX 5080,150,mixte_adaptive,q32,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run1.log,legacy_compact,705.244,5897.53,,,0.0,705.244
+RTX 5080,150,mixte_adaptive,q32,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run2.log,legacy_compact,736.162,5463.58,,,0.0,736.162
+RTX 5080,150,mixte_adaptive,q32,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run3.log,legacy_compact,562.757,24990.2,,,0.0,562.757
+RTX 5080,150,mixte_static,q32,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run1.log,legacy_compact,30.8554,4461.4,,,645.0,675.8554
+RTX 5080,150,mixte_static,q32,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run2.log,legacy_compact,24.7484,13180.9,,,638.0,662.7484
+RTX 5080,150,mixte_static,q32,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run3.log,legacy_compact,23.8984,14780.4,,,644.0,667.8984
+RTX 5080,150,none,q32,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run1.log,legacy_compact,953.396,7603.61,,,0.0,953.396
+RTX 5080,150,none,q32,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run2.log,legacy_compact,943.905,3781.41,,,0.0,943.905
+RTX 5080,150,none,q32,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run3.log,legacy_compact,952.541,15177.5,,,0.0,952.541
+RTX 5080,150,memadvise,q33,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run1.log,legacy_compact,544.131,5420.85,,,180.0,724.131
+RTX 5080,150,memadvise,q33,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run2.log,legacy_compact,545.319,4288.75,,,187.0,732.319
+RTX 5080,150,memadvise,q33,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run3.log,legacy_compact,545.639,14924.5,,,151.0,696.639
+RTX 5080,150,mixte_adaptive,q33,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run1.log,legacy_compact,569.347,14678.9,,,0.0,569.347
+RTX 5080,150,mixte_adaptive,q33,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run2.log,legacy_compact,564.946,5097.28,,,0.0,564.946
+RTX 5080,150,mixte_adaptive,q33,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run3.log,legacy_compact,577.72,20204.3,,,0.0,577.72
+RTX 5080,150,mixte_static,q33,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run1.log,legacy_compact,69.875,4303.71,,,640.0,709.875
+RTX 5080,150,mixte_static,q33,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run2.log,legacy_compact,25.2946,18087.4,,,861.0,886.2946
+RTX 5080,150,mixte_static,q33,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run3.log,legacy_compact,22.4005,13225.9,,,642.0,664.4005
+RTX 5080,150,none,q33,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run1.log,legacy_compact,988.982,15383.3,,,0.0,988.982
+RTX 5080,150,none,q33,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run2.log,legacy_compact,1009.87,14856.7,,,0.0,1009.87
+RTX 5080,150,none,q33,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run3.log,legacy_compact,976.739,3784.58,,,0.0,976.739
+RTX 5080,150,memadvise,q34,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run1.log,legacy_compact,546.219,13257.8,,,156.0,702.219
+RTX 5080,150,memadvise,q34,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run2.log,legacy_compact,543.851,5375.18,,,184.0,727.851
+RTX 5080,150,memadvise,q34,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_memadvise_run3.log,legacy_compact,546.818,4562.72,,,177.0,723.818
+RTX 5080,150,mixte_adaptive,q34,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run1.log,legacy_compact,572.146,17375.7,,,0.0,572.146
+RTX 5080,150,mixte_adaptive,q34,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run2.log,legacy_compact,570.578,5277.13,,,0.0,570.578
+RTX 5080,150,mixte_adaptive,q34,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_adaptive_run3.log,legacy_compact,569.546,15479.4,,,0.0,569.546
+RTX 5080,150,mixte_static,q34,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run1.log,legacy_compact,24.3001,10730.0,,,780.0,804.3001
+RTX 5080,150,mixte_static,q34,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run2.log,legacy_compact,24.924,13885.7,,,646.0,670.924
+RTX 5080,150,mixte_static,q34,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_mixte_static_run3.log,legacy_compact,23.2998,12966.1,,,641.0,664.2998
+RTX 5080,150,none,q34,1,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run1.log,legacy_compact,977.335,4507.81,,,0.0,977.335
+RTX 5080,150,none,q34,2,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run2.log,legacy_compact,985.057,13595.5,,,0.0,985.057
+RTX 5080,150,none,q34,3,data/figure6_11_6_12/inputs/logs/rtx5080_sf150_none_run3.log,legacy_compact,1066.44,6455.41,,,0.0,1066.44

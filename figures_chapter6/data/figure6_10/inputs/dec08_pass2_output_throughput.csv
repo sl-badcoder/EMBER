@@ -1,0 +1,29 @@
+method,batch_size,pass,output_tokens_per_second,source_file,value_origin
+UVM,1,2,111.46490166446934,kv-uvm-batch-1.json,benchmark pass 2
+UVM,2,2,206.32414182934207,kv-uvm-batch-2.json,benchmark pass 2
+UVM,4,2,369.8437102937724,kv-uvm-batch-4.json,benchmark pass 2
+UVM,8,2,608.1346220887054,kv-uvm-batch-8.json,benchmark pass 2
+UVM,16,2,141.68827243213502,kv-uvm-batch-16.json,benchmark pass 2
+UVM,24,2,35.59561844294558,kv-uvm-batch-24.json,benchmark pass 2
+UVM,32,2,27.03817568082971,kv-uvm-batch-32.json,benchmark pass 2
+vLLM,1,2,86.98289505576973,kv-offload-batch-1.json,benchmark pass 2
+vLLM,2,2,133.6476305277652,kv-offload-batch-2.json,benchmark pass 2
+vLLM,4,2,184.88586595662775,kv-offload-batch-4.json,benchmark pass 2
+vLLM,8,2,224.87359262627274,kv-offload-batch-8.json,benchmark pass 2
+vLLM,16,2,246.17876274438842,kv-offload-batch-16.json,benchmark pass 2
+vLLM,24,2,233.62104955294635,kv-offload-batch-24.json,benchmark pass 2
+vLLM,32,2,258.61311904528606,kv-offload-batch-32.json,benchmark pass 2
+MIXTE,1,2,110.25229054583605,mixte_user_results.json,user-reported result
+MIXTE,2,2,199.3929968863481,mixte_user_results.json,user-reported result
+MIXTE,4,2,293.00907688097357,mixte_user_results.json,user-reported result
+MIXTE,8,2,409.03962800429895,mixte_user_results.json,user-reported result
+MIXTE,16,2,581.2143242846122,mixte_user_results.json,user-reported result
+MIXTE,24,2,269.2604740593603,mixte_user_results.json,user-reported result
+MIXTE,32,2,116.30509983342108,mixte_user_results.json,user-reported result
+ARIADNE-like,1,2,112.7672324765377,ariadne_like_user_results.json,user-reported result
+ARIADNE-like,2,2,209.443115048434,ariadne_like_user_results.json,user-reported result
+ARIADNE-like,4,2,376.81516547751403,ariadne_like_user_results.json,user-reported result
+ARIADNE-like,8,2,616.6064285639525,ariadne_like_user_results.json,user-reported result
+ARIADNE-like,16,2,292.39526135593724,ariadne_like_user_results.json,user-reported result
+ARIADNE-like,24,2,80.94605001675302,ariadne_like_user_results.json,user-reported result
+ARIADNE-like,32,2,31.940553388036246,ariadne_like_user_results.json,user-reported result

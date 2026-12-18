@@ -1,0 +1,57 @@
+nominal_vram_multiple,app_working_set_gib,workload,method,runtime_s,status,source_file
+0.5×,48,pathfinder,UVM,6.382298,source_median,uvmbench_table7.csv
+0.5×,48,pathfinder,Prefetch,1.044136,source_median,uvmbench_table7.csv
+0.5×,48,pathfinder,UVM-mapped,0.750717,source_median,uvmbench_table7.csv
+0.5×,48,pathfinder,MIXTE-static,0.716463,source_median,uvmbench_table7.csv
+1.5×,142,pathfinder,UVM,17.798924,source_median,uvmbench_table7.csv
+1.5×,142,pathfinder,Prefetch,9.027585,source_median,uvmbench_table7.csv
+1.5×,142,pathfinder,UVM-mapped,2.209616,source_median,uvmbench_table7.csv
+1.5×,142,pathfinder,MIXTE-static,4.815769,source_median,uvmbench_table7.csv
+0.5×,48,kmeans,UVM,6.44047,source_median,uvmbench_table7.csv
+0.5×,48,kmeans,Prefetch,0.892172,source_median,uvmbench_table7.csv
+0.5×,48,kmeans,UVM-mapped,4.15097,source_median,uvmbench_table7.csv
+0.5×,48,kmeans,MIXTE-static,0.880377,source_median,uvmbench_table7.csv
+1.5×,142,kmeans,UVM,19.7482,source_median,uvmbench_table7.csv
+1.5×,142,kmeans,Prefetch,14.061,source_median,uvmbench_table7.csv
+1.5×,142,kmeans,UVM-mapped,14.1746,source_median,uvmbench_table7.csv
+1.5×,142,kmeans,MIXTE-static,3.12756,source_median,uvmbench_table7.csv
+0.5×,48,cnn,UVM,874.081923,source_median,uvmbench_table7.csv
+0.5×,48,cnn,Prefetch,846.866063,source_median,uvmbench_table7.csv
+0.5×,48,cnn,UVM-mapped,,missing_runtime,uvmbench_table7.csv
+0.5×,48,cnn,MIXTE-static,805.032684,source_median,uvmbench_table7.csv
+1.5×,142,cnn,UVM,2594.348945,source_capped_timeout,uvmbench_table7.csv
+1.5×,142,cnn,Prefetch,,missing_runtime,uvmbench_table7.csv
+1.5×,142,cnn,UVM-mapped,,missing_runtime,uvmbench_table7.csv
+1.5×,142,cnn,MIXTE-static,,missing_runtime,uvmbench_table7.csv
+0.5×,48,radix,UVM,1.662893,source_median,uvmbench_table7.csv
+0.5×,48,radix,Prefetch,0.452375,source_median,uvmbench_table7.csv
+0.5×,48,radix,UVM-mapped,1.712018,source_median,uvmbench_table7.csv
+0.5×,48,radix,MIXTE-static,0.501366,source_median,uvmbench_table7.csv
+1.5×,142,radix,UVM,5.167993,source_median,uvmbench_table7.csv
+1.5×,142,radix,Prefetch,3.375202,source_median,uvmbench_table7.csv
+1.5×,142,radix,UVM-mapped,2.037577,source_median,uvmbench_table7.csv
+1.5×,142,radix,MIXTE-static,3.305433,source_median,uvmbench_table7.csv
+0.5×,48,bfs,UVM-mapped,0.757299,source_median,bitonic_bfs_table.csv
+0.5×,48,bfs,UVM,3.302786,source_median,bitonic_bfs_table.csv
+0.5×,48,bfs,Prefetch,0.327172,source_median,bitonic_bfs_table.csv
+0.5×,48,bfs,MIXTE-static,0.327655,source_median,bitonic_bfs_table.csv
+1.5×,142,bfs,UVM-mapped,2.209965,source_median,bitonic_bfs_table.csv
+1.5×,142,bfs,UVM,23.124027,source_median,bitonic_bfs_table.csv
+1.5×,142,bfs,Prefetch,9.740586,source_median,bitonic_bfs_table.csv
+1.5×,142,bfs,MIXTE-static,1.485127,source_median,bitonic_bfs_table.csv
+0.5×,48,bitonic,UVM,15.70795328,source_median,bitonic_bfs_table.csv
+1.5×,142,bitonic,UVM,717.48794963,source_median,bitonic_bfs_table.csv
+0.5×,48,bitonic,Prefetch,14.28697494,source_median,bitonic_bfs_table.csv
+1.5×,142,bitonic,Prefetch,708.56976925,source_median,bitonic_bfs_table.csv
+0.5×,48,bitonic,UVM-mapped,23.33134198,source_median,bitonic_bfs_table.csv
+1.5×,142,bitonic,UVM-mapped,860.81239795,source_median,bitonic_bfs_table.csv
+0.5×,48,bitonic,MIXTE-static,14.6691551,source_median,bitonic_bfs_table.csv
+1.5×,142,bitonic,MIXTE-static,867.70508534,source_median,bitonic_bfs_table.csv
+0.5×,,LLM gen.,UVM,3.4889491895607154,measured,q4_42_managed.jsonl
+0.5×,,LLM gen.,Prefetch,3.494271278733488,measured,q4_42_prefetch.jsonl
+0.5×,,LLM gen.,UVM-mapped,74.19919934426458,measured,q4_42_advise.jsonl
+0.5×,,LLM gen.,MIXTE-static,3.5003809945938804,measured,q4_42_all.jsonl
+1.5×,,LLM gen.,UVM,328.13192954392224,measured,f16_141_managed.jsonl
+1.5×,,LLM gen.,Prefetch,326.9735279166422,measured,f16_141_prefetch.jsonl
+1.5×,,LLM gen.,UVM-mapped,211.05986680143718,measured,f16_141_advise.jsonl
+1.5×,,LLM gen.,MIXTE-static,61.41359706634923,measured,f16_141_all.jsonl

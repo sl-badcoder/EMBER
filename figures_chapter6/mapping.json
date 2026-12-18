@@ -1,0 +1,394 @@
+[
+  {
+    "figure": "6.1",
+    "title": "Remote access monitoring and region population",
+    "label": "fig:sensitivity:population",
+    "pdf": "access_counter_threshold_runtime.pdf",
+    "standalone": "access_counter_threshold_runtime_20261215_104344",
+    "script": "figure6_1a.py"
+  },
+  {
+    "figure": "6.1",
+    "title": "Remote access monitoring and region population",
+    "label": "fig:sensitivity:population",
+    "pdf": "kmeans_prefetch_chunk_size_speedup.pdf",
+    "standalone": "kmeans_prefetch_chunk_size_speedup_20261215_130256",
+    "script": "figure6_1b.py"
+  },
+  {
+    "figure": "6.1",
+    "title": "Remote access monitoring and region population",
+    "label": "fig:sensitivity:population",
+    "pdf": "kmeans_speculative_prefetch_limit_speedup.pdf",
+    "standalone": "kmeans_speculative_prefetch_limit_speedup_20261215_130256",
+    "script": "figure6_1c.py"
+  },
+  {
+    "figure": "6.2",
+    "title": "Reclamation batch size and speculative budget",
+    "label": "fig:sensitivity:reclamation",
+    "pdf": "kmeans_eager_eviction_batch_count_speedup.pdf",
+    "standalone": "kmeans_eager_eviction_batch_count_speedup_20261215_130256",
+    "script": "figure6_2a.py"
+  },
+  {
+    "figure": "6.2",
+    "title": "Reclamation batch size and speculative budget",
+    "label": "fig:sensitivity:reclamation",
+    "pdf": "kmeans_prefetch_eviction_interaction_speedup.pdf",
+    "standalone": "kmeans_prefetch_eviction_interaction_speedup_20261215_133418",
+    "script": "figure6_2b.py"
+  },
+  {
+    "figure": "6.3",
+    "title": "VAB sampling and minimum residency",
+    "label": "fig:sensitivity:vab",
+    "pdf": "kmeans_vab_sampling_interval_speedup.pdf",
+    "standalone": "kmeans_vab_sampling_interval_speedup_20261215_130256",
+    "script": "figure6_3a.py"
+  },
+  {
+    "figure": "6.3",
+    "title": "VAB sampling and minimum residency",
+    "label": "fig:sensitivity:vab",
+    "pdf": "kmeans_vab_minimum_residency_speedup.pdf",
+    "standalone": "kmeans_vab_minimum_residency_speedup_20261215_130256",
+    "script": "figure6_3b.py"
+  },
+  {
+    "figure": "6.3",
+    "title": "VAB sampling and minimum residency",
+    "label": "fig:sensitivity:vab",
+    "pdf": "kmeans_vab_residency_interval_interaction_speedup.pdf",
+    "standalone": "kmeans_vab_residency_interval_interaction_speedup_20261215_133418",
+    "script": "figure6_3c.py"
+  },
+  {
+    "figure": "6.4",
+    "title": "Mechanism ablation",
+    "label": "fig:ablation",
+    "pdf": "ablation_shared_legend.pdf",
+    "standalone": "ablation_shared_legend_20261216_110710",
+    "script": "figure6_4_legend.py"
+  },
+  {
+    "figure": "6.4",
+    "title": "Mechanism ablation",
+    "label": "fig:ablation",
+    "pdf": "ablation_kmeans.pdf",
+    "standalone": "ablation_kmeans_20261216_100852",
+    "script": "figure6_4a.py"
+  },
+  {
+    "figure": "6.4",
+    "title": "Mechanism ablation",
+    "label": "fig:ablation",
+    "pdf": "ablation_thrust_sort.pdf",
+    "standalone": "ablation_thrust_sort_20261216_100852",
+    "script": "figure6_4b.py"
+  },
+  {
+    "figure": "6.4",
+    "title": "Mechanism ablation",
+    "label": "fig:ablation",
+    "pdf": "ablation_vllm.pdf",
+    "standalone": "ablation_vllm_20261216_100852",
+    "script": "figure6_4c.py"
+  },
+  {
+    "figure": "6.4",
+    "title": "Mechanism ablation",
+    "label": "fig:ablation",
+    "pdf": "ablation_crystal.pdf",
+    "standalone": "ablation_crystal_20261216_100852",
+    "script": "figure6_4d.py"
+  },
+  {
+    "figure": "6.5",
+    "title": "Hybrid address space under changing access patterns",
+    "label": "fig:sweep",
+    "pdf": "hotcold_shared_legend.pdf",
+    "standalone": "hotcold_footprint_kernel_time_20261216_122826",
+    "script": "figure6_5b.py"
+  },
+  {
+    "figure": "6.5",
+    "title": "Hybrid address space under changing access patterns",
+    "label": "fig:sweep",
+    "pdf": "hotcold_drift_kernel_time.pdf",
+    "standalone": "hotcold_drift_kernel_time_20261216_122826",
+    "script": "figure6_5a.py"
+  },
+  {
+    "figure": "6.5",
+    "title": "Hybrid address space under changing access patterns",
+    "label": "fig:sweep",
+    "pdf": "hotcold_footprint_kernel_time.pdf",
+    "standalone": "hotcold_footprint_kernel_time_20261216_122826",
+    "script": "figure6_5b.py"
+  },
+  {
+    "figure": "6.6",
+    "title": "A40 and H200 application speedup",
+    "label": "fig:data-intensive-old",
+    "pdf": "mixte_adaptive_legend_without_ariadne.pdf",
+    "standalone": "mixte_adaptive_split_speedup_0_5x_vram_20261216_142407",
+    "script": "figure6_6_6_7a.py"
+  },
+  {
+    "figure": "6.6",
+    "title": "A40 and H200 application speedup",
+    "label": "fig:data-intensive-old",
+    "pdf": "a40_h200_mixte_adaptive_speedup_0_5x_vram_20261216_142407.pdf",
+    "standalone": "mixte_adaptive_split_speedup_0_5x_vram_20261216_142407",
+    "script": "figure6_6_6_7a.py"
+  },
+  {
+    "figure": "6.6",
+    "title": "A40 and H200 application speedup",
+    "label": "fig:data-intensive-old",
+    "pdf": "a40_h200_mixte_adaptive_speedup_1_5x_vram_20261216_142407.pdf",
+    "standalone": "mixte_adaptive_split_speedup_1_5x_vram_20261216_142407",
+    "script": "figure6_6_6_7b.py"
+  },
+  {
+    "figure": "6.7",
+    "title": "RTX 5080 application speedup",
+    "label": "fig:data-intensive",
+    "pdf": "mixte_adaptive_shared_legend.pdf",
+    "standalone": "mixte_adaptive_split_speedup_0_5x_vram_20261216_142407",
+    "script": "figure6_6_6_7a.py"
+  },
+  {
+    "figure": "6.7",
+    "title": "RTX 5080 application speedup",
+    "label": "fig:data-intensive",
+    "pdf": "rtx5080_mixte_adaptive_speedup_0_5x_vram_20261216_142407.pdf",
+    "standalone": "mixte_adaptive_split_speedup_0_5x_vram_20261216_142407",
+    "script": "figure6_6_6_7a.py"
+  },
+  {
+    "figure": "6.7",
+    "title": "RTX 5080 application speedup",
+    "label": "fig:data-intensive",
+    "pdf": "rtx5080_mixte_adaptive_speedup_1_5x_vram_20261216_142407.pdf",
+    "standalone": "mixte_adaptive_split_speedup_1_5x_vram_20261216_142407",
+    "script": "figure6_6_6_7b.py"
+  },
+  {
+    "figure": "6.8",
+    "title": "A40 and H200 Llama speedup",
+    "label": "fig:llm:llama:a40h200",
+    "pdf": "llama_phase_shared_legend.pdf",
+    "standalone": "a40_llama_phase_speedup_20261216_150040",
+    "script": "figure6_8_a40.py"
+  },
+  {
+    "figure": "6.8",
+    "title": "A40 and H200 Llama speedup",
+    "label": "fig:llm:llama:a40h200",
+    "pdf": "h200_llama_generation_speedup_20261216_150040.pdf",
+    "standalone": "h200_llama_phase_speedup_20261216_150040",
+    "script": "figure6_8_h200.py"
+  },
+  {
+    "figure": "6.8",
+    "title": "A40 and H200 Llama speedup",
+    "label": "fig:llm:llama:a40h200",
+    "pdf": "h200_llama_prompt_speedup_20261216_150040.pdf",
+    "standalone": "h200_llama_phase_speedup_20261216_150040",
+    "script": "figure6_8_h200.py"
+  },
+  {
+    "figure": "6.8",
+    "title": "A40 and H200 Llama speedup",
+    "label": "fig:llm:llama:a40h200",
+    "pdf": "a40_llama_generation_speedup_20261216_150040.pdf",
+    "standalone": "a40_llama_phase_speedup_20261216_150040",
+    "script": "figure6_8_a40.py"
+  },
+  {
+    "figure": "6.8",
+    "title": "A40 and H200 Llama speedup",
+    "label": "fig:llm:llama:a40h200",
+    "pdf": "a40_llama_prompt_speedup_20261216_150040.pdf",
+    "standalone": "a40_llama_phase_speedup_20261216_150040",
+    "script": "figure6_8_a40.py"
+  },
+  {
+    "figure": "6.9",
+    "title": "RTX 5080 Llama oversubscription",
+    "label": "fig:llm:oversubscription",
+    "pdf": "rtx5080_llama_oversubscription_shared_legend.pdf",
+    "standalone": "rtx5080_llama_oversubscription_phase_throughput_20261217_124451",
+    "script": "figure6_9.py"
+  },
+  {
+    "figure": "6.9",
+    "title": "RTX 5080 Llama oversubscription",
+    "label": "fig:llm:oversubscription",
+    "pdf": "rtx5080_llama_oversubscription_prompt.pdf",
+    "standalone": "rtx5080_llama_oversubscription_phase_throughput_20261217_124451",
+    "script": "figure6_9.py"
+  },
+  {
+    "figure": "6.9",
+    "title": "RTX 5080 Llama oversubscription",
+    "label": "fig:llm:oversubscription",
+    "pdf": "rtx5080_llama_oversubscription_decoding.pdf",
+    "standalone": "rtx5080_llama_oversubscription_phase_throughput_20261217_124451",
+    "script": "figure6_9.py"
+  },
+  {
+    "figure": "6.10",
+    "title": "RTX 5080 vLLM throughput",
+    "label": "fig:llm:vllm",
+    "pdf": "rtx5080_vllm_hot_pass2_throughput_shared_legend.pdf",
+    "standalone": "rtx5080_vllm_pass2_phase_latency_20261217_110210",
+    "script": "figure6_10.py"
+  },
+  {
+    "figure": "6.10",
+    "title": "RTX 5080 vLLM throughput",
+    "label": "fig:llm:vllm",
+    "pdf": "vllm_pass2_prefill_latency.pdf",
+    "standalone": "rtx5080_vllm_pass2_phase_latency_20261217_110210",
+    "script": "figure6_10.py"
+  },
+  {
+    "figure": "6.10",
+    "title": "RTX 5080 vLLM throughput",
+    "label": "fig:llm:vllm",
+    "pdf": "vllm_pass2_generation_latency.pdf",
+    "standalone": "rtx5080_vllm_pass2_phase_latency_20261217_110210",
+    "script": "figure6_10.py"
+  },
+  {
+    "figure": "6.11",
+    "title": "A40 and H200 Crystal query runtime",
+    "label": "fig:db:datacenter",
+    "pdf": "shared_legend_without_ariadne.pdf",
+    "standalone": "crystal_query_runtime_split_20261216_155516",
+    "script": "figure6_11_6_12.py"
+  },
+  {
+    "figure": "6.11",
+    "title": "A40 and H200 Crystal query runtime",
+    "label": "fig:db:datacenter",
+    "pdf": "crystal_a40_sf100_query_runtime_20261216_155516.pdf",
+    "standalone": "crystal_query_runtime_split_20261216_155516",
+    "script": "figure6_11_6_12.py"
+  },
+  {
+    "figure": "6.11",
+    "title": "A40 and H200 Crystal query runtime",
+    "label": "fig:db:datacenter",
+    "pdf": "crystal_h200_sf100_query_runtime_20261216_155516.pdf",
+    "standalone": "crystal_query_runtime_split_20261216_155516",
+    "script": "figure6_11_6_12.py"
+  },
+  {
+    "figure": "6.11",
+    "title": "A40 and H200 Crystal query runtime",
+    "label": "fig:db:datacenter",
+    "pdf": "crystal_a40_sf150_query_runtime_20261216_155516.pdf",
+    "standalone": "crystal_query_runtime_split_20261216_155516",
+    "script": "figure6_11_6_12.py"
+  },
+  {
+    "figure": "6.11",
+    "title": "A40 and H200 Crystal query runtime",
+    "label": "fig:db:datacenter",
+    "pdf": "crystal_h200_sf150_query_runtime_20261216_155516.pdf",
+    "standalone": "crystal_query_runtime_split_20261216_155516",
+    "script": "figure6_11_6_12.py"
+  },
+  {
+    "figure": "6.12",
+    "title": "RTX 5080 Crystal query runtime",
+    "label": "fig:db:rtx",
+    "pdf": "shared_legend.pdf",
+    "standalone": "crystal_query_runtime_split_20261216_155516",
+    "script": "figure6_11_6_12.py"
+  },
+  {
+    "figure": "6.12",
+    "title": "RTX 5080 Crystal query runtime",
+    "label": "fig:db:rtx",
+    "pdf": "crystal_rtx5080_sf25_query_runtime_20261216_155516.pdf",
+    "standalone": "crystal_query_runtime_split_20261216_155516",
+    "script": "figure6_11_6_12.py"
+  },
+  {
+    "figure": "6.12",
+    "title": "RTX 5080 Crystal query runtime",
+    "label": "fig:db:rtx",
+    "pdf": "crystal_rtx5080_sf50_query_runtime_20261216_155516.pdf",
+    "standalone": "crystal_query_runtime_split_20261216_155516",
+    "script": "figure6_11_6_12.py"
+  },
+  {
+    "figure": "6.13",
+    "title": "GH200 workload runtime",
+    "label": "fig:gpus",
+    "pdf": "gh200_workload_runtime.pdf",
+    "standalone": "gh200_workload_runtime_20261216_162023",
+    "script": "figure6_13.py"
+  },
+  {
+    "figure": "6.14",
+    "title": "HELM comparison",
+    "label": "fig:helm",
+    "pdf": "helm_shared_legend.pdf",
+    "standalone": "helm_mixte_runtime_split_20261217_100155",
+    "script": "figure6_14.py"
+  },
+  {
+    "figure": "6.14",
+    "title": "HELM comparison",
+    "label": "fig:helm",
+    "pdf": "helm_end_to_end_breakdown_cg_repeats.pdf",
+    "standalone": "helm_mixte_cg_repeats_20261217_183647",
+    "script": "figure6_14.py"
+  },
+  {
+    "figure": "6.14",
+    "title": "HELM comparison",
+    "label": "fig:helm",
+    "pdf": "helm_kernel_runtime_cg_repeats.pdf",
+    "standalone": "helm_mixte_cg_repeats_20261217_183647",
+    "script": "figure6_14.py"
+  },
+  {
+    "figure": "6.15",
+    "title": "Microbenchmark reuse within sweeps",
+    "label": "fig:placement:within",
+    "pdf": "microbench_130_within_passes_vab_runtime_lines_four_panels.pdf",
+    "standalone": "microbench_130_vab_four_panel_comparison_20261217_164708",
+    "script": "figure6_15_6_16.py"
+  },
+  {
+    "figure": "6.15",
+    "title": "Microbenchmark reuse within sweeps",
+    "label": "fig:placement:within",
+    "pdf": "microbench_130_within_passes_vab_migration_lines_four_panels.pdf",
+    "standalone": "microbench_130_vab_four_panel_comparison_20261217_164708",
+    "script": "figure6_15_6_16.py"
+  },
+  {
+    "figure": "6.16",
+    "title": "Microbenchmark reuse across sweeps",
+    "label": "fig:placement:across",
+    "pdf": "microbench_130_across_passes_vab_runtime_lines_four_panels.pdf",
+    "standalone": "microbench_130_vab_four_panel_comparison_20261217_164708",
+    "script": "figure6_15_6_16.py"
+  },
+  {
+    "figure": "6.16",
+    "title": "Microbenchmark reuse across sweeps",
+    "label": "fig:placement:across",
+    "pdf": "microbench_130_across_passes_vab_migration_lines_four_panels.pdf",
+    "standalone": "microbench_130_vab_four_panel_comparison_20261217_164708",
+    "script": "figure6_15_6_16.py"
+  }
+]

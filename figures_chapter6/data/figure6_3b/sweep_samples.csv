@@ -1,0 +1,38 @@
+workload,setting,repeat,runtime_s,output_token_throughput,source_log
+k-means,25,1,1.1255,,00025_kmeans_none_uvm13_run1/uvm/kmeans_none_12GiB_run1.log
+k-means,25,2,1.06724,,00026_kmeans_none_uvm13_run2/uvm/kmeans_none_12GiB_run1.log
+k-means,50,1,1.04687,,00027_kmeans_none_uvm14_run1/uvm/kmeans_none_12GiB_run1.log
+k-means,50,2,1.1111,,00028_kmeans_none_uvm14_run2/uvm/kmeans_none_12GiB_run1.log
+k-means,100,1,1.10671,,00029_kmeans_none_uvm15_run1/uvm/kmeans_none_12GiB_run1.log
+k-means,100,2,1.07358,,00030_kmeans_none_uvm15_run2/uvm/kmeans_none_12GiB_run1.log
+k-means,200,1,1.00661,,00031_kmeans_none_uvm16_run1/uvm/kmeans_none_12GiB_run1.log
+k-means,200,2,1.04766,,00032_kmeans_none_uvm16_run2/uvm/kmeans_none_12GiB_run1.log
+radix-sort,25,1,3.457639,,00025_thrust_sort_none_uvm13_run1/run.log
+radix-sort,25,2,3.455954,,00026_thrust_sort_none_uvm13_run2/run.log
+radix-sort,50,1,3.463061,,00027_thrust_sort_none_uvm14_run1/run.log
+radix-sort,50,2,3.379604,,00028_thrust_sort_none_uvm14_run2/run.log
+radix-sort,100,1,3.375881,,00029_thrust_sort_none_uvm15_run1/run.log
+radix-sort,100,2,3.408020,,00030_thrust_sort_none_uvm15_run2/run.log
+radix-sort,200,1,3.292326,,00031_thrust_sort_none_uvm16_run1/run.log
+radix-sort,200,2,3.243705,,00032_thrust_sort_none_uvm16_run2/run.log
+vLLM,25,1,,102.16603137477868,00025_vllm_managed_uvm13_run1/result.json
+vLLM,25,2,,102.41764427363444,00026_vllm_managed_uvm13_run2/result.json
+vLLM,50,1,,105.86618437689083,00027_vllm_managed_uvm14_run1/result.json
+vLLM,50,2,,101.45380973761455,00028_vllm_managed_uvm14_run2/result.json
+vLLM,100,1,,104.11470320512348,00029_vllm_managed_uvm15_run1/result.json
+vLLM,100,2,,105.82849898668158,00030_vllm_managed_uvm15_run2/result.json
+vLLM,200,2,,118.29771414583158,User-supplied result for 200 ms
+crystal,25,1,0.25081207692307694,,00025_crystal_none_uvm13_run1/run.log
+crystal,25,2,0.2580913076923077,,00026_crystal_none_uvm13_run2/run.log
+crystal,50,1,0.27116292307692313,,00027_crystal_none_uvm14_run1/run.log
+crystal,50,2,0.2548176923076923,,00028_crystal_none_uvm14_run2/run.log
+crystal,100,2,0.2575121538461539,,00030_crystal_none_uvm15_run2/run.log
+crystal,200,1,0.25023553846153845,,00031_crystal_none_uvm16_run1/run.log
+crystal,200,2,0.25131453846153845,,00032_crystal_none_uvm16_run2/run.log
+vLLM,400,1,,115.30101672164477,User-supplied 400 ms throughput
+vLLM,400,2,,119.4767382194213,User-supplied 400 ms throughput
+radix-sort,400,1,2.961617,,20261215_195723_6233/00007_thrust_sort_none_uvm2_run1/run.log
+radix-sort,400,2,3.047895,,20261215_195723_6233/00008_thrust_sort_none_uvm2_run2/run.log
+crystal,400,1,0.251135,,20261215_195723_6233/00011_crystal_none_uvm2_run1/run.log
+crystal,400,2,0.25517,,20261215_195723_6233/00012_crystal_none_uvm2_run2/run.log
+k-means,400,1,0.85,,User-selected runtime

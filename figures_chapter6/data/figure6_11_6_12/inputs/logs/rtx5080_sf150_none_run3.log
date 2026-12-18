@@ -1,0 +1,1703 @@
+  (cd /home/lemes/lemes_guided/thesis/benchmark && python3 /home/lemes/lemes_guided/thesis/benchmark/scripts/prepare_crystal.py --source /home/lemes/lemes_guided/thesis/benchmark/crystal --cache /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/crystal_data/sf150 --work /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source --scale-factor 150 --variant none --jobs 1)
+{
+  "requested_gib": null,
+  "scale_factor": 150,
+  "lengths": {
+    "LO": 900035136,
+    "P": 1600000,
+    "S": 300000,
+    "C": 4500000,
+    "D": 2556
+  },
+  "columnar_bytes": 75277746328
+}
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && make -j1 NVCC=nvcc bin/ssb/q11 bin/ssb/q12 bin/ssb/q13 bin/ssb/q21 bin/ssb/q22 bin/ssb/q23 bin/ssb/q31 bin/ssb/q32 bin/ssb/q33 bin/ssb/q34 bin/ssb/q41 bin/ssb/q42 bin/ssb/q43)
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q11.cu -o obj/ssb/q11.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.41 (CPU)       0.00 (elapsed)
+Front end time                       0.30 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.31 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z11QueryKernelILj512ELj4EEvPjS0_S0_S0_jPy' for 'sm_90'
+ptxas info    : Function properties for _Z11QueryKernelILj512ELj4EEvPjS0_S0_S0_jPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q11.o -o bin/ssb/q11
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q12.cu -o obj/ssb/q12.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.41 (CPU)       0.00 (elapsed)
+Front end time                       0.29 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.30 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z14DeviceSelectIfILj512ELj4EEvPjS0_S0_S0_jPy' for 'sm_90'
+ptxas info    : Function properties for _Z14DeviceSelectIfILj512ELj4EEvPjS0_S0_S0_jPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q12.o -o bin/ssb/q12
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q13.cu -o obj/ssb/q13.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.40 (CPU)       0.00 (elapsed)
+Front end time                       0.30 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.31 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z14DeviceSelectIfILj512ELj4EEvPjS0_S0_S0_jPy' for 'sm_90'
+ptxas info    : Function properties for _Z14DeviceSelectIfILj512ELj4EEvPjS0_S0_S0_jPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q13.o -o bin/ssb/q13
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q21.cu -o obj/ssb/q21.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.41 (CPU)       0.00 (elapsed)
+src/ssb/q21.cu(147): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.30 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.30 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q21.o -o bin/ssb/q21
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q22.cu -o obj/ssb/q22.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.41 (CPU)       0.00 (elapsed)
+Front end time                       0.30 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.30 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q22.o -o bin/ssb/q22
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q23.cu -o obj/ssb/q23.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.41 (CPU)       0.00 (elapsed)
+src/ssb/q23.cu(147): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.29 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.30 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q23.o -o bin/ssb/q23
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q31.cu -o obj/ssb/q31.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.40 (CPU)       0.00 (elapsed)
+src/ssb/q31.cu(157): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.30 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.30 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q31.o -o bin/ssb/q31
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q32.cu -o obj/ssb/q32.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.40 (CPU)       0.00 (elapsed)
+src/ssb/q32.cu(153): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.30 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.30 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q32.o -o bin/ssb/q32
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q33.cu -o obj/ssb/q33.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.41 (CPU)       0.00 (elapsed)
+src/ssb/q33.cu(156): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.30 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.31 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q33.o -o bin/ssb/q33
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q34.cu -o obj/ssb/q34.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.41 (CPU)       0.00 (elapsed)
+src/ssb/q34.cu(156): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.30 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.31 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_S0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_S0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q34.o -o bin/ssb/q34
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q41.cu -o obj/ssb/q41.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.41 (CPU)       0.00 (elapsed)
+src/ssb/q41.cu(36): warning #177-D: variable "s_nation" was declared but never referenced
+    unsigned s_nation[ITEMS_PER_THREAD];
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.30 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.30 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 31 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 19 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q41.o -o bin/ssb/q41
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q42.cu -o obj/ssb/q42.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.40 (CPU)       0.00 (elapsed)
+src/ssb/q42.cu(188): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.29 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.30 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q42.o -o bin/ssb/q42
+nvcc -lcurand -gencode=arch=compute_90,code=\"sm_90,compute_90\"  --std=c++20 -DSM900 -Xptxas="-dlcm=cg -v" -lineinfo -Xcudafe -#   -Icub/ -Icub/test -I.  -Xcompiler="-fopenmp,-O3,-march=native" -O3 -dc src/ssb/q43.cu -o obj/ssb/q43.o
+Front end time                       0.35 (CPU)       0.00 (elapsed)
+Back end time                        0.06 (CPU)       0.00 (elapsed)
+Total compilation time               0.41 (CPU)       0.00 (elapsed)
+src/ssb/q43.cu(186): warning #177-D: variable "time_query" was declared but never referenced
+    float time_query;
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+Front end time                       0.30 (CPU)       1.00 (elapsed)
+Back end time                        0.00 (CPU)       0.00 (elapsed)
+Total compilation time               0.30 (CPU)       1.00 (elapsed)
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3cub11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+ptxas info    : Compiling entry function '_Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_' for 'sm_90'
+ptxas info    : Function properties for _Z5probeILj512ELj4EEvPjS0_S0_S0_S0_S0_jS0_jS0_jS0_jS0_jS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_dILj512ELj4EEvPjS0_jS0_jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_pILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_cILj512ELj4EEvPjS0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers
+ptxas info    : Compiling entry function '_Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j' for 'sm_90'
+ptxas info    : Function properties for _Z17build_hashtable_sILj512ELj4EEvPjS0_S0_jS0_j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+nvcc -gencode=arch=compute_90,code=\"sm_90,compute_90\"  -lcurand -Xcompiler="-fopenmp" obj/ssb/q43.o -o bin/ssb/q43
+rm obj/ssb/q41.o obj/ssb/q33.o obj/ssb/q43.o obj/ssb/q13.o obj/ssb/q12.o obj/ssb/q42.o obj/ssb/q23.o obj/ssb/q21.o obj/ssb/q22.o obj/ssb/q31.o obj/ssb/q34.o obj/ssb/q11.o obj/ssb/q32.o
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q11 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+** LOADED DATA **
+LO_LEN 900035136
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+** LOADED DATA TO GPU **
+Revenue: 67021206275755
+Time Taken Total: 1112.67
+11,1112.67,
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q12 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+** LOADED DATA **
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+0x74990d6a3010
+0x749836d46010
+0x7497603e9010
+0x749689a8c010
+Revenue: 14463671053716
+12,1105.06,
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q13 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+** LOADED DATA **
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+** LOADED DATA TO GPU **
+Revenue: 3911836197176
+13,1115.49,10708.8
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q21 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+1992 40 97296177217
+1993 40 95759538423
+1994 40 96288094380
+1995 40 97096006726
+1996 40 97034609258
+1997 40 96535540445
+1998 40 56386216356
+1992 41 105081617184
+1993 41 103866933635
+1994 41 103674864313
+1995 41 105389492142
+1996 41 104608240023
+1997 41 104540135684
+1998 41 61966499590
+1992 42 101404036393
+1993 42 101584887396
+1994 42 100193661835
+1995 42 101576986802
+1996 42 101351729914
+1997 42 101068053974
+1998 42 59984398709
+1992 43 102862642844
+1993 43 101719610448
+1994 43 101935794377
+1995 43 103158767556
+1996 43 101765760900
+1997 43 101270022963
+1998 43 59694190132
+1992 44 99433546494
+1993 44 98710893379
+1994 44 99722629124
+1995 44 98345923997
+1996 44 100768838628
+1997 44 99450054998
+1998 44 57420915060
+1992 45 94221159786
+1993 45 94283523300
+1994 45 94196877543
+1995 45 93644139325
+1996 45 93624317058
+1997 45 93602106586
+1998 45 55457506590
+1992 46 97905899426
+1993 46 98970757629
+1994 46 98131007541
+1995 46 97605176729
+1996 46 97885633987
+1997 46 96370700020
+1998 46 56700303741
+1992 47 98778255042
+1993 47 99914932680
+1994 47 97195844051
+1995 47 99311142275
+1996 47 98694064087
+1997 47 99064135729
+1998 47 57672020790
+1992 48 92935670071
+1993 48 92015001003
+1994 48 93684011952
+1995 48 92796937144
+1996 48 91684069018
+1997 48 93189987705
+1998 48 53615494951
+1992 49 97564893688
+1993 49 96151025017
+1994 49 98319244683
+1995 49 96806931364
+1996 49 96002233985
+1997 49 97444174604
+1998 49 56891837854
+1992 50 102910414346
+1993 50 100939804924
+1994 50 100637450749
+1995 50 100231712715
+1996 50 103147854228
+1997 50 101652024794
+1998 50 59376827426
+1992 51 96599411670
+1993 51 96818504862
+1994 51 97489879853
+1995 51 96825064061
+1996 51 96347479743
+1997 51 96845735184
+1998 51 57197873882
+1992 52 101145418683
+1993 52 100148116880
+1994 52 101129892908
+1995 52 101310144097
+1996 52 100627885912
+1997 52 101266057139
+1998 52 58622586434
+1992 53 103716520840
+1993 53 102787976660
+1994 53 103368893604
+1995 53 102235000717
+1996 53 102874713667
+1997 53 104753162661
+1998 53 60419853209
+1992 54 99792380357
+1993 54 98860734422
+1994 54 100572209757
+1995 54 98867790340
+1996 54 100683274570
+1997 54 99901855360
+1998 54 58248726539
+1992 55 103589109981
+1993 55 104201511486
+1994 55 103881562717
+1995 55 102426365950
+1996 55 103981549633
+1997 55 104085674487
+1998 55 61392824954
+1992 56 99834389322
+1993 56 100535915469
+1994 56 100460144921
+1995 56 99710690819
+1996 56 100965707265
+1997 56 100641344714
+1998 56 58263372416
+1992 57 100944196519
+1993 57 101030000536
+1994 57 100736433371
+1995 57 100239903353
+1996 57 101531501572
+1997 57 99497618914
+1998 57 58974225034
+1992 58 97655810478
+1993 58 96581413378
+1994 58 96151159357
+1995 58 95413607308
+1996 58 96560226715
+1997 58 96387906575
+1998 58 56928991893
+1992 59 98239145352
+1993 59 98001196604
+1994 59 97444456092
+1995 59 97910447000
+1996 59 99051582995
+1997 59 98433501135
+1998 59 57436611172
+1992 60 99456827744
+1993 60 98454759890
+1994 60 99538405725
+1995 60 98907159219
+1996 60 98524283517
+1997 60 98347588984
+1998 60 57502882711
+1992 61 98894828332
+1993 61 97720174488
+1994 61 97518683485
+1995 61 99083046095
+1996 61 98420713563
+1997 61 97447762361
+1998 61 56804792425
+1992 62 94378328541
+1993 62 94961114032
+1994 62 95644463694
+1995 62 94227749525
+1996 62 94602452410
+1997 62 95710690036
+1998 62 55246152958
+1992 63 99127983039
+1993 63 99060589820
+1994 63 97331986552
+1995 63 98056209448
+1996 63 99027692935
+1997 63 98177808854
+1998 63 57590310472
+1992 64 97408277940
+1993 64 96631553980
+1994 64 97652876371
+1995 64 96210817457
+1996 64 97222117215
+1997 64 96521887466
+1998 64 57067685874
+1992 65 101701812532
+1993 65 101141637465
+1994 65 99555940087
+1995 65 100082364771
+1996 65 101272793494
+1997 65 101754406267
+1998 65 59623849886
+1992 66 93340266348
+1993 66 94785343325
+1994 66 94241079917
+1995 66 94068742236
+1996 66 94516703256
+1997 66 95839140383
+1998 66 55492626545
+1992 67 100660151567
+1993 67 99755944602
+1994 67 100769158282
+1995 67 101762846598
+1996 67 100550022458
+1997 67 99499187883
+1998 67 58859092536
+1992 68 99875678561
+1993 68 97572618603
+1994 68 98820075643
+1995 68 98057930898
+1996 68 98948353162
+1997 68 98773401544
+1998 68 56942571788
+1992 69 96048335446
+1993 69 95317716484
+1994 69 95598225220
+1995 69 96088504254
+1996 69 96482174642
+1997 69 96083845836
+1998 69 56020062394
+1992 70 101176551005
+1993 70 100181429869
+1994 70 98136766632
+1995 70 99716043439
+1996 70 99995002683
+1997 70 98528107513
+1998 70 59000538924
+1992 71 105566093334
+1993 71 106805476354
+1994 71 106267683370
+1995 71 105935596547
+1996 71 105027149663
+1997 71 105043471951
+1998 71 61944316707
+1992 72 95993865480
+1993 72 95336242154
+1994 72 95354941689
+1995 72 95511698593
+1996 72 95100303783
+1997 72 94854046503
+1998 72 55249127655
+1992 73 100470895032
+1993 73 98730856315
+1994 73 98518296193
+1995 73 99184807165
+1996 73 98404548487
+1997 73 99307753796
+1998 73 57730846307
+1992 74 100739355313
+1993 74 100789828519
+1994 74 100760013715
+1995 74 101237665489
+1996 74 101188775162
+1997 74 100920147840
+1998 74 58810888933
+1992 75 99372568989
+1993 75 97453657773
+1994 75 95487336339
+1995 75 97782245741
+1996 75 98074306363
+1997 75 97272323747
+1998 75 57655586024
+1992 76 99819150678
+1993 76 99889840961
+1994 76 100128772040
+1995 76 100200302546
+1996 76 99137799213
+1997 76 99801574650
+1998 76 60587125428
+1992 77 93682641352
+1993 77 93240186685
+1994 77 92529302023
+1995 77 95717011356
+1996 77 93353251421
+1997 77 94492616286
+1998 77 54752961576
+1992 78 98192762262
+1993 78 96715845508
+1994 78 97905642098
+1995 78 98952543789
+1996 78 98543928872
+1997 78 98503358118
+1998 78 57862749502
+1992 79 102797766885
+1993 79 102391244328
+1994 79 103973990091
+1995 79 103607129950
+1996 79 102797359141
+1997 79 102551965199
+1998 79 60339291815
+Res Count: 280
+21,956.803,13871.8
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q22 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Result:
+1992 260 99353797197
+1993 260 100402863754
+1994 260 98784515777
+1995 260 98348319927
+1996 260 99928421055
+1997 260 99187967389
+1998 260 58068334703
+1992 261 101474911529
+1993 261 101464303198
+1994 261 101467476942
+1995 261 101602145545
+1996 261 101690101957
+1997 261 101125920924
+1998 261 59364647634
+1992 262 99540378958
+1993 262 99127127686
+1994 262 99142182597
+1995 262 100101991869
+1996 262 98608653756
+1997 262 100074038460
+1998 262 58179663782
+1992 263 97390889052
+1993 263 96539883118
+1994 263 95635646443
+1995 263 97502134738
+1996 263 97403159052
+1997 263 97267519137
+1998 263 56989029690
+1992 264 100511690785
+1993 264 101433566113
+1994 264 99254024916
+1995 264 100709109117
+1996 264 99127843959
+1997 264 100955760908
+1998 264 57724399544
+1992 265 100977011129
+1993 265 101215153905
+1994 265 101903098341
+1995 265 101996888723
+1996 265 99850256875
+1997 265 99823204186
+1998 265 59407352203
+1992 266 102740643193
+1993 266 101724803014
+1994 266 103102086308
+1995 266 102649498333
+1996 266 101683501183
+1997 266 102928921884
+1998 266 61163302745
+1992 267 102454031557
+1993 267 102229388729
+1994 267 103064854162
+1995 267 102981245387
+1996 267 102354279549
+1997 267 102796952830
+1998 267 60675351882
+Res Count: 56
+22,940.145,5389.31
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q23 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Result:
+1992 260 98315365142
+1993 260 98651820295
+1994 260 97833749449
+1995 260 98486976966
+1996 260 99632933325
+1997 260 98371990891
+1998 260 57916541122
+Res Count: 7
+23,937.937,16143.6
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q31 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+** LOADED DATA **
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+** LOADED DATA TO GPU **
+Result:
+1992 8 8 799721323459
+1993 8 8 795329793743
+1994 8 8 793656596308
+1995 8 8 795317591863
+1996 8 8 797560437096
+1997 8 8 795713806462
+1992 9 8 795416498945
+1993 9 8 797792148487
+1994 9 8 794637574193
+1995 9 8 793117159542
+1996 9 8 799604967017
+1997 9 8 792982846161
+1992 12 8 790181327617
+1993 12 8 790796626739
+1994 12 8 789877282511
+1995 12 8 786300973838
+1996 12 8 797189439453
+1997 12 8 789814481624
+1992 18 8 793133487075
+1993 18 8 790887570147
+1994 18 8 791253348965
+1995 18 8 788917536653
+1996 18 8 793444231200
+1997 18 8 788212252966
+1992 21 8 794461056470
+1993 21 8 794727165597
+1994 21 8 793235918097
+1995 21 8 789934145286
+1996 21 8 792125212002
+1997 21 8 793219964689
+1992 8 9 789512296127
+1993 8 9 788212682561
+1994 8 9 788610409175
+1995 8 9 788250499554
+1996 8 9 786905995978
+1997 8 9 786072877366
+1992 9 9 793620079829
+1993 9 9 791160005986
+1994 9 9 790701363676
+1995 9 9 790933949572
+1996 9 9 792913831911
+1997 9 9 788765147903
+1992 12 9 787664126358
+1993 12 9 784312159102
+1994 12 9 786122202594
+1995 12 9 782849998303
+1996 12 9 791704056652
+1997 12 9 783700486498
+1992 18 9 789188160465
+1993 18 9 783559266822
+1994 18 9 784529412844
+1995 18 9 786680511915
+1996 18 9 788751712278
+1997 18 9 784326547832
+1992 21 9 788076717847
+1993 21 9 786395482779
+1994 21 9 782688460841
+1995 21 9 784271201379
+1996 21 9 787928103280
+1997 21 9 781973461380
+1992 8 12 800084404854
+1993 8 12 799083364310
+1994 8 12 801589178361
+1995 8 12 799451169930
+1996 8 12 803653395545
+1997 8 12 798538623703
+1992 9 12 800843312249
+1993 9 12 799459565510
+1994 9 12 804472724410
+1995 9 12 804094853401
+1996 9 12 803561660229
+1997 9 12 801323397402
+1992 12 12 796079935145
+1993 12 12 795363765002
+1994 12 12 794633653146
+1995 12 12 796658538976
+1996 12 12 795290020336
+1997 12 12 794105046273
+1992 18 12 802775607970
+1993 18 12 792510594023
+1994 18 12 794527601827
+1995 18 12 796108659896
+1996 18 12 796271000803
+1997 18 12 792730659194
+1992 21 12 801760149355
+1993 21 12 796192230171
+1994 21 12 795324305144
+1995 21 12 797305955312
+1996 21 12 797589624271
+1997 21 12 796513593536
+1992 8 18 809722013794
+1993 8 18 799690842453
+1994 8 18 802093463352
+1995 8 18 803750751196
+1996 8 18 802581633689
+1997 8 18 799500671635
+1992 9 18 806016458393
+1993 9 18 803193066898
+1994 9 18 802879633874
+1995 9 18 799221683075
+1996 9 18 801502177705
+1997 9 18 803367901265
+1992 12 18 798605965248
+1993 12 18 797270816024
+1994 12 18 797005480755
+1995 12 18 795543590352
+1996 12 18 795256529515
+1997 12 18 796481339425
+1992 18 18 798105153598
+1993 18 18 797332614499
+1994 18 18 799706768259
+1995 18 18 797501971585
+1996 18 18 801888499209
+1997 18 18 794998376828
+1992 21 18 800261237157
+1993 21 18 794959284786
+1994 21 18 800252089745
+1995 21 18 799585722232
+1996 21 18 799598168577
+1997 21 18 797035071950
+1992 8 21 801973971255
+1993 8 21 802521126947
+1994 8 21 800095780771
+1995 8 21 803882350914
+1996 8 21 802588147315
+1997 8 21 799490709613
+1992 9 21 803010250624
+1993 9 21 798254173489
+1994 9 21 799171072199
+1995 9 21 803612355469
+1996 9 21 803273032904
+1997 9 21 803442412837
+1992 12 21 796862298369
+1993 12 21 795838018166
+1994 12 21 796709465107
+1995 12 21 791974794300
+1996 12 21 801582741720
+1997 12 21 795467251722
+1992 18 21 800790626722
+1993 18 21 794154478789
+1994 18 21 796403717935
+1995 18 21 796439332681
+1996 18 21 801637937322
+1997 18 21 796704901319
+1992 21 21 802453948148
+1993 21 21 798170157493
+1994 21 21 799568825363
+1995 21 21 798790482437
+1996 21 21 800626442209
+1997 21 21 799986627365
+Res Count: 150
+31,989.903,10264.7
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q32 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+** LOADED DATA **
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+** LOADED DATA TO GPU **
+Result:
+1992 240 240 3887743946
+1993 240 240 3831667080
+1994 240 240 3540132818
+1995 240 240 4146450170
+1996 240 240 3990825701
+1997 240 240 3536869811
+1992 241 240 3960430523
+1993 241 240 4038310305
+1994 241 240 3677153165
+1995 241 240 4144112764
+1996 241 240 3852944086
+1997 241 240 3982583088
+1992 242 240 3762026802
+1993 242 240 3673254598
+1994 242 240 3886551691
+1995 242 240 4015094296
+1996 242 240 3971509448
+1997 242 240 4127160336
+1992 243 240 4035684784
+1993 243 240 4012970103
+1994 243 240 3831865997
+1995 243 240 3905505866
+1996 243 240 3783371413
+1997 243 240 3402567986
+1992 244 240 4119882545
+1993 244 240 3842300564
+1994 244 240 3838634275
+1995 244 240 4075770169
+1996 244 240 4203923251
+1997 244 240 3591797774
+1992 245 240 3546906842
+1993 245 240 3878207956
+1994 245 240 3805860707
+1995 245 240 3704125438
+1996 245 240 3998072510
+1997 245 240 3597035721
+1992 246 240 3839874950
+1993 246 240 3753243024
+1994 246 240 3664840223
+1995 246 240 3918089946
+1996 246 240 3431381208
+1997 246 240 3951001498
+1992 247 240 3750446099
+1993 247 240 3795312235
+1994 247 240 4117230865
+1995 247 240 3834567212
+1996 247 240 3937428734
+1997 247 240 4064787827
+1992 248 240 3913489594
+1993 248 240 3643739850
+1994 248 240 4014925643
+1995 248 240 3692521473
+1996 248 240 3899846187
+1997 248 240 3222521320
+1992 249 240 3768892554
+1993 249 240 4042532346
+1994 249 240 3909974075
+1995 249 240 3883571965
+1996 249 240 3682785247
+1997 249 240 4109993888
+1992 240 241 3546193334
+1993 240 241 3286468922
+1994 240 241 3423842792
+1995 240 241 3498280534
+1996 240 241 3318205642
+1997 240 241 3484639865
+1992 241 241 3151012156
+1993 241 241 3406146851
+1994 241 241 3328644519
+1995 241 241 3536790447
+1996 241 241 3523502548
+1997 241 241 3251566445
+1992 242 241 3413842157
+1993 242 241 3553166755
+1994 242 241 2966739305
+1995 242 241 3780571507
+1996 242 241 3843669871
+1997 242 241 3155448661
+1992 243 241 3439510026
+1993 243 241 3239612150
+1994 243 241 3548212863
+1995 243 241 3295531963
+1996 243 241 3419687874
+1997 243 241 3622805144
+1992 244 241 3281745587
+1993 244 241 3489439065
+1994 244 241 3316099273
+1995 244 241 3136762558
+1996 244 241 3390824790
+1997 244 241 3298494167
+1992 245 241 3210922839
+1993 245 241 3215475750
+1994 245 241 3218113636
+1995 245 241 3270422571
+1996 245 241 3619124712
+1997 245 241 3392703618
+1992 246 241 3300776606
+1993 246 241 3170184418
+1994 246 241 3309666801
+1995 246 241 3274439629
+1996 246 241 3312788347
+1997 246 241 3141306844
+1992 247 241 3706125263
+1993 247 241 3757423312
+1994 247 241 3553478604
+1995 247 241 3168664903
+1996 247 241 3448985944
+1997 247 241 3229340609
+1992 248 241 3484693270
+1993 248 241 3411500805
+1994 248 241 3449895177
+1995 248 241 3063333612
+1996 248 241 3700274746
+1997 248 241 3564885283
+1992 249 241 3244369736
+1993 249 241 3242067225
+1994 249 241 3040688867
+1995 249 241 3625570899
+1996 249 241 3293909473
+1997 249 241 3214407502
+1992 240 242 3806970591
+1993 240 242 3274784743
+1994 240 242 3369623306
+1995 240 242 3351481911
+1996 240 242 3595138195
+1997 240 242 3706679363
+1992 241 242 3279826859
+1993 241 242 3666785668
+1994 241 242 3345350835
+1995 241 242 3338393212
+1996 241 242 3565125027
+1997 241 242 3386930058
+1992 242 242 3253557296
+1993 242 242 3572595979
+1994 242 242 3086678845
+1995 242 242 3478093353
+1996 242 242 3310692454
+1997 242 242 3612379242
+1992 243 242 3467673427
+1993 243 242 3179457532
+1994 243 242 3228187763
+1995 243 242 3194789648
+1996 243 242 3192583443
+1997 243 242 3235120170
+1992 244 242 3590656060
+1993 244 242 3164594001
+1994 244 242 3611473443
+1995 244 242 3287704602
+1996 244 242 3052550220
+1997 244 242 3435509942
+1992 245 242 3137183618
+1993 245 242 3489597387
+1994 245 242 3231128498
+1995 245 242 3176360505
+1996 245 242 3413338931
+1997 245 242 3063379859
+1992 246 242 3443898593
+1993 246 242 3382307401
+1994 246 242 3275806824
+1995 246 242 3473172924
+1996 246 242 3616893315
+1997 246 242 3350064052
+1992 247 242 3598173622
+1993 247 242 3406232172
+1994 247 242 3618160526
+1995 247 242 3318414617
+1996 247 242 3550472677
+1997 247 242 3497734476
+1992 248 242 3303663748
+1993 248 242 3310411606
+1994 248 242 3462032143
+1995 248 242 3605316196
+1996 248 242 3927518918
+1997 248 242 3197880883
+1992 249 242 3171646819
+1993 249 242 3453974365
+1994 249 242 3273530379
+1995 249 242 3130258547
+1996 249 242 3658090408
+1997 249 242 3303612541
+1992 240 243 3157931526
+1993 240 243 3222367181
+1994 240 243 3419647937
+1995 240 243 3652524912
+1996 240 243 3562054406
+1997 240 243 3659052465
+1992 241 243 3597909260
+1993 241 243 3235807039
+1994 241 243 3753963182
+1995 241 243 3723749551
+1996 241 243 3534928459
+1997 241 243 3533372773
+1992 242 243 3502922793
+1993 242 243 3394087084
+1994 242 243 3613930171
+1995 242 243 3339425568
+1996 242 243 3566523450
+1997 242 243 3535953050
+1992 243 243 4056031927
+1993 243 243 3435164306
+1994 243 243 3320549020
+1995 243 243 3571453577
+1996 243 243 3510168483
+1997 243 243 3675034317
+1992 244 243 3918087223
+1993 244 243 3518123087
+1994 244 243 3142381088
+1995 244 243 3798597422
+1996 244 243 3603260572
+1997 244 243 3517848400
+1992 245 243 3641023596
+1993 245 243 3445307408
+1994 245 243 3523173365
+1995 245 243 3433747558
+1996 245 243 3388709825
+1997 245 243 3084357403
+1992 246 243 3567864687
+1993 246 243 3772336166
+1994 246 243 3638336649
+1995 246 243 3532573820
+1996 246 243 3530907699
+1997 246 243 3868886255
+1992 247 243 3664253014
+1993 247 243 3395993043
+1994 247 243 3808136317
+1995 247 243 3376851540
+1996 247 243 3576752229
+1997 247 243 3764291045
+1992 248 243 3318425654
+1993 248 243 3421429957
+1994 248 243 3668213428
+1995 248 243 3259314141
+1996 248 243 3565524173
+1997 248 243 3345127463
+1992 249 243 3391065543
+1993 249 243 3441120364
+1994 249 243 3416192959
+1995 249 243 3491857378
+1996 249 243 3443184270
+1997 249 243 3387204321
+1992 240 244 21527896
+1993 240 244 76568564
+1994 240 244 345029552
+1995 240 244 311174980
+1996 240 244 3897043189
+1997 240 244 3691901675
+1992 241 244 4048361592
+1993 241 244 4045407243
+1994 241 244 4133478697
+1995 241 244 4102644839
+1996 241 244 4294482199
+1997 241 244 3689728411
+1992 242 244 4019009194
+1993 242 244 4167366700
+1994 242 244 3932647762
+1995 242 244 4066082103
+1996 242 244 3618013317
+1997 242 244 3841946517
+1992 243 244 4091475744
+1993 243 244 4124166280
+1994 243 244 3906545451
+1995 243 244 4041964005
+1996 243 244 3807423400
+1997 243 244 4167980222
+1992 244 244 3721427353
+1993 244 244 4262682088
+1994 244 244 3924195988
+1995 244 244 3901204283
+1996 244 244 3877457136
+1997 244 244 3983483905
+1992 245 244 3966028613
+1993 245 244 3577058234
+1994 245 244 3984160470
+1995 245 244 3985080386
+1996 245 244 4013288706
+1997 245 244 3781056651
+1992 246 244 3976507744
+1993 246 244 3995490516
+1994 246 244 3809036159
+1995 246 244 3821762207
+1996 246 244 3961699682
+1997 246 244 4119704499
+1992 247 244 4112067475
+1993 247 244 3717085197
+1994 247 244 4124110253
+1995 247 244 4103653179
+1996 247 244 3917400018
+1997 247 244 4231611344
+1992 248 244 3853050676
+1993 248 244 4229825185
+1994 248 244 4174980998
+1995 248 244 4112972132
+1996 248 244 4062530576
+1997 248 244 182086735
+1992 249 244 3785995527
+1993 249 244 3903694584
+1994 249 244 3835327633
+1995 249 244 3893987915
+1996 249 244 4195247927
+1997 249 244 3809341012
+1992 240 245 3602353830
+1993 240 245 3613092315
+1994 240 245 3429016560
+1995 240 245 3624530080
+1996 240 245 3849897392
+1997 240 245 3524334066
+1992 241 245 3447702704
+1993 241 245 3586205309
+1994 241 245 3496941468
+1995 241 245 3374229372
+1996 241 245 3557924024
+1997 241 245 3129185830
+1992 242 245 3576456419
+1993 242 245 3619251288
+1994 242 245 3807118941
+1995 242 245 3660809859
+1996 242 245 3657298568
+1997 242 245 3381404718
+1992 243 245 3687292048
+1993 243 245 3479302294
+1994 243 245 3501029396
+1995 243 245 3237017220
+1996 243 245 3619020380
+1997 243 245 3684758197
+1992 244 245 3321336043
+1993 244 245 3557500339
+1994 244 245 3357929890
+1995 244 245 3527778579
+1996 244 245 3730591596
+1997 244 245 3460707786
+1992 245 245 3282012738
+1993 245 245 3701036354
+1994 245 245 3326150754
+1995 245 245 3378751119
+1996 245 245 3458787279
+1997 245 245 3579051665
+1992 246 245 3126162252
+1993 246 245 3142466267
+1994 246 245 3216113486
+1995 246 245 3591206553
+1996 246 245 3649938228
+1997 246 245 3372836150
+1992 247 245 3503629233
+1993 247 245 3445594159
+1994 247 245 3488383839
+1995 247 245 3778574716
+1996 247 245 3363623864
+1997 247 245 3869097972
+1992 248 245 3246993022
+1993 248 245 3632963106
+1994 248 245 3696524910
+1995 248 245 3903882972
+1996 248 245 3574738636
+1997 248 245 3608882272
+1992 249 245 3542284972
+1993 249 245 3021588911
+1994 249 245 3168391831
+1995 249 245 3461598344
+1996 249 245 3213750702
+1997 249 245 3304202224
+1992 240 246 3530645206
+1993 240 246 3681444185
+1994 240 246 3559671100
+1995 240 246 4042448176
+1996 240 246 3164983675
+1997 240 246 3384206242
+1992 241 246 3386050808
+1993 241 246 3218248350
+1994 241 246 3527309063
+1995 241 246 3446456000
+1996 241 246 3473457312
+1997 241 246 3152135247
+1992 242 246 3552202394
+1993 242 246 3544940077
+1994 242 246 3589109253
+1995 242 246 3722247720
+1996 242 246 3594208523
+1997 242 246 3064199588
+1992 243 246 3640173153
+1993 243 246 3402056817
+1994 243 246 3462764509
+1995 243 246 2997398614
+1996 243 246 3190625060
+1997 243 246 3198367179
+1992 244 246 3364627380
+1993 244 246 3159355489
+1994 244 246 3580451558
+1995 244 246 3461887493
+1996 244 246 3741890083
+1997 244 246 3403578785
+1992 245 246 3310179639
+1993 245 246 2887614181
+1994 245 246 3490281868
+1995 245 246 3264365382
+1996 245 246 3549783351
+1997 245 246 3481598058
+1992 246 246 3250764551
+1993 246 246 3488799634
+1994 246 246 3809308167
+1995 246 246 3292622276
+1996 246 246 3285747159
+1997 246 246 3477882777
+1992 247 246 3308769096
+1993 247 246 3530698350
+1994 247 246 3592124454
+1995 247 246 3653431530
+1996 247 246 3149345073
+1997 247 246 3320422628
+1992 248 246 3491850570
+1993 248 246 3608664092
+1994 248 246 3351286055
+1995 248 246 3435967194
+1996 248 246 3590589545
+1997 248 246 3302346466
+1992 249 246 3109385335
+1993 249 246 3502269107
+1994 249 246 3413092841
+1995 249 246 3170218894
+1996 249 246 3342088446
+1997 249 246 3293500563
+1992 240 247 4185140983
+1993 240 247 4050366410
+1994 240 247 3663648690
+1995 240 247 4009228757
+1996 240 247 199506471
+1997 240 247 3981550852
+1992 241 247 3874829086
+1993 241 247 4011087651
+1994 241 247 3638958322
+1995 241 247 4006216283
+1996 241 247 3221634731
+1997 241 247 3837703494
+1992 242 247 4061485232
+1993 242 247 3630315585
+1994 242 247 3814677280
+1995 242 247 3700336136
+1996 242 247 3873408052
+1997 242 247 3831420198
+1992 243 247 3904992964
+1993 243 247 3979094321
+1994 243 247 3932392662
+1995 243 247 4238440068
+1996 243 247 3962139160
+1997 243 247 3955363178
+1992 244 247 3727644321
+1993 244 247 3859478161
+1994 244 247 4022611276
+1995 244 247 3393898349
+1996 244 247 3525623640
+1997 244 247 3810727125
+1992 245 247 3762221465
+1993 245 247 3696197303
+1994 245 247 3892544929
+1995 245 247 3637442280
+1996 245 247 3810668785
+1997 245 247 3436666662
+1992 246 247 3729303626
+1993 246 247 3655036334
+1994 246 247 3567556102
+1995 246 247 3761516270
+1996 246 247 3738374689
+1997 246 247 3594759987
+1992 247 247 4195212766
+1993 247 247 3899249299
+1994 247 247 4254186832
+1995 247 247 3912205205
+1996 247 247 3887382739
+1997 247 247 3964596100
+1992 248 247 3547400729
+1993 248 247 3379541711
+1994 248 247 3317847623
+1995 248 247 3925544160
+1996 248 247 3925268119
+1997 248 247 4197909646
+1992 249 247 3902821020
+1993 249 247 3360812266
+1994 249 247 3849939128
+1995 249 247 4075571298
+1996 249 247 3534574281
+1997 249 247 4154428766
+1992 240 248 3805357922
+1993 240 248 3605606244
+1994 240 248 3625671236
+1995 240 248 3751210728
+1996 240 248 3709954395
+1997 240 248 3734340391
+1992 241 248 3403414298
+1993 241 248 3648978555
+1994 241 248 3541439871
+1995 241 248 3930638614
+1996 241 248 3700143755
+1997 241 248 3914088563
+1992 242 248 3746930279
+1993 242 248 3559178023
+1994 242 248 3341648413
+1995 242 248 3638219165
+1996 242 248 3799552986
+1997 242 248 3391516116
+1992 243 248 3359965121
+1993 243 248 3362156317
+1994 243 248 3293374564
+1995 243 248 3718059148
+1996 243 248 3966240759
+1997 243 248 3661656364
+1992 244 248 4107359810
+1993 244 248 3610935284
+1994 244 248 3649958235
+1995 244 248 3661396799
+1996 244 248 3815927182
+1997 244 248 4232178700
+1992 245 248 3376353111
+1993 245 248 3632115123
+1994 245 248 3724697392
+1995 245 248 3342681551
+1996 245 248 3596168289
+1997 245 248 3528071508
+1992 246 248 3374222930
+1993 246 248 3490117163
+1994 246 248 3682669638
+1995 246 248 3723936877
+1996 246 248 3370014482
+1997 246 248 3516421138
+1992 247 248 3546263368
+1993 247 248 3456316334
+1994 247 248 3963528939
+1995 247 248 3716394876
+1996 247 248 3368085091
+1997 247 248 3990573698
+1992 248 248 3893938271
+1993 248 248 3774463561
+1994 248 248 3757038048
+1995 248 248 3837640764
+1996 248 248 3735691728
+1997 248 248 3650232344
+1992 249 248 3436788556
+1993 249 248 3395292332
+1994 249 248 3611687947
+1995 249 248 3752508963
+1996 249 248 3924084142
+1997 249 248 3583224715
+1992 240 249 197152294
+1993 240 249 3947178179
+1994 240 249 4137560684
+1995 240 249 3882177874
+1996 240 249 4096154408
+1997 240 249 3633789375
+1992 241 249 4210866757
+1993 241 249 4054564878
+1994 241 249 4093685227
+1995 241 249 3909815906
+1996 241 249 4290406600
+1997 241 249 3990691582
+1992 242 249 3902908300
+1993 242 249 4156136313
+1994 242 249 3582839503
+1995 242 249 3902924539
+1996 242 249 4068481310
+1997 242 249 3926579414
+1992 243 249 3794830771
+1993 243 249 3917891560
+1994 243 249 3918728353
+1995 243 249 3779697770
+1996 243 249 4004103015
+1997 243 249 3716617091
+1992 244 249 3988842203
+1993 244 249 4157854035
+1994 244 249 4207542680
+1995 244 249 3766588472
+1996 244 249 4184767536
+1997 244 249 3850932453
+1992 245 249 3863112410
+1993 245 249 3678339720
+1994 245 249 3802762782
+1995 245 249 4071302380
+1996 245 249 3726036995
+1997 245 249 3696448729
+1992 246 249 3817009309
+1993 246 249 3747449228
+1994 246 249 3735483219
+1995 246 249 4114842183
+1996 246 249 4008380395
+1997 246 249 3548446975
+1992 247 249 4063327932
+1993 247 249 4044042770
+1994 247 249 4112683630
+1995 247 249 4112833722
+1996 247 249 300345705
+1997 247 249 4210357332
+1992 248 249 4101984458
+1993 248 249 3878494923
+1994 248 249 3853639835
+1995 248 249 3805741411
+1996 248 249 3732682067
+1997 248 249 4150615897
+1992 249 249 3494250657
+1993 249 249 3467090479
+1994 249 249 3981931228
+1995 249 249 3999960928
+1996 249 249 3734876629
+1997 249 249 3919591193
+Res Count: 600
+32,952.541,15177.5
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q33 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+** LOADED DATA **
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+** LOADED DATA TO GPU **
+Result:
+1992 231 231 3774357113
+1993 231 231 4027450860
+1994 231 231 3886720234
+1995 231 231 3692635062
+1996 231 231 3808726187
+1997 231 231 3741686401
+1992 235 231 3607960517
+1993 235 231 3671347508
+1994 235 231 3297620153
+1995 235 231 4054643692
+1996 235 231 3738184006
+1997 235 231 3759416470
+1992 231 235 3920902560
+1993 231 235 3710949044
+1994 231 235 3968066499
+1995 231 235 3759523848
+1996 231 235 4162808270
+1997 231 235 3495824278
+1992 235 235 4232082552
+1993 235 235 3936654848
+1994 235 235 3743971971
+1995 235 235 3732581590
+1996 235 235 4045549106
+1997 235 235 3639667267
+Res Count: 24
+33,976.739,3784.58
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q34 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+** LOADED DATA **
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+** LOADED DATA TO GPU **
+Result:
+1997 231 231 661145968
+1997 235 231 704425721
+1997 231 235 609388939
+1997 235 235 703699829
+Res Count: 4
+34,1066.44,6455.41
+  (cd /home/lemes/lemes_guided/thesis/benchmark/benchmark_runs/20260914_194344_6869/00015_crystal_none_run3/source && ./bin/ssb/q41 --t=1)
+Using device 0: NVIDIA GeForce RTX 5080 (PTX version 900, SM1200, 84 SMs, 15559 free / 15841 total MB physmem, 960.064 GB/s @ 15001000 kHz mem clock, ECC off)
+** LOADED DATA **
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0
+Time [ms] = 0

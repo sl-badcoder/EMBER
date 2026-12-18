@@ -1,0 +1,5 @@
+benchmark,runtime_s
+bfs-worst,46.880807
+sgemm,10.332447
+tealeaf,412.915
+GRAMSCHM,1414.967363

@@ -1,0 +1,13 @@
+benchmark,size_gib,repeat,runtime_s,source_file
+cnn,22,1,175.933179,20261216_191425_334369/00003_cnn_none_run1/uvm/cnn_none_22GiB_run1.log
+cnn,22,2,177.719294,20261216_191425_334369/00004_cnn_none_run2/uvm/cnn_none_22GiB_run1.log
+kmeans,22,1,1.44111,20261216_191425_334369/00007_kmeans_none_run1/uvm/kmeans_none_22GiB_run1.log
+kmeans,22,2,1.49504,20261216_191425_334369/00008_kmeans_none_run2/uvm/kmeans_none_22GiB_run1.log
+pathfinder,22,1,1.536322,20261216_191425_334369/00011_pathfinder_none_run1/uvm/pathfinder_none_59055800_100_20_run1.log
+pathfinder,22,2,1.534139,20261216_191425_334369/00012_pathfinder_none_run2/uvm/pathfinder_none_59055800_100_20_run1.log
+bitonic,22,1,74.77538608,20261216_191425_334369/00015_bitonic_sort_none_run1/run.log
+bitonic,22,2,74.8241012,20261216_191425_334369/00016_bitonic_sort_none_run2/run.log
+bfs,22,1,1.1894053960000002,20261216_191425_334369/00023_emogi_none_run1/run.log
+bfs,22,2,1.3401857910000001,20261216_191425_334369/00024_emogi_none_run2/run.log
+radix,30,1,8.361119,20261216_194631_400230/00001_thrust_sort_none_run1/run.log
+radix,30,2,8.350092,20261216_194631_400230/00002_thrust_sort_none_run2/run.log
