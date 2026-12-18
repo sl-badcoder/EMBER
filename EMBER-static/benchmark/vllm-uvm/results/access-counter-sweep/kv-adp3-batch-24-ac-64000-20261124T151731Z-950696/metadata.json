@@ -1,0 +1,57 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "benchmarks/benchmark_uvm.py",
+    "--model",
+    "Qwen/Qwen2.5-3B-Instruct",
+    "--allocator",
+    "managed",
+    "--kv-cache-gib",
+    "12",
+    "--require-oversubscription",
+    "--num-prompts",
+    "32",
+    "--batch-size",
+    "24",
+    "--input-tokens",
+    "10240",
+    "--output-tokens",
+    "256",
+    "--repeats",
+    "3",
+    "--output",
+    "results/access-counter-sweep/kv-adp3-batch-24-ac-64000-20261124T151731Z-950696/benchmark.json"
+  ],
+  "cwd": "/home/lemes/lemes_guided/thesis/benchmark/vllm-uvm",
+  "gpu": "0",
+  "interval_seconds": 2.0,
+  "host": {
+    "system": "Linux",
+    "node": "gpu0",
+    "release": "6.17.0-41-generic",
+    "version": "#41-Ubuntu SMP PREEMPT_DYNAMIC Sat Jun 20 18:01:40 UTC 2026",
+    "machine": "x86_64",
+    "processor": ""
+  },
+  "cuda_visible_devices": null,
+  "nvidia_smi": {
+    "returncode": 0,
+    "stdout": "Tue Nov 24 16:35:51 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 5080        On  |   00000000:01:00.0 Off |                  N/A |\n| 36%   51C    P1             50W /  360W |    2331MiB /  16303MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            2486      G   /usr/bin/gnome-shell                      4MiB |\n|    0   N/A  N/A          953738      C   .../thesis/uvm-experiment/reserv       2308MiB |\n+-----------------------------------------------------------------------------------------+\n",
+    "stderr": ""
+  },
+  "driver_version": {
+    "returncode": 0,
+    "stdout": "NVRM version: NVIDIA UNIX Open Kernel Module for x86_64  615.71.09  Release Build  (dvs-builder@U22-I3-F05-2-4)  Fri Sep  4 22:33:33 UTC 2026\nGCC version:  gcc version 15.2.0 (Ubuntu 15.2.0-4ubuntu4) \n",
+    "stderr": ""
+  },
+  "monitor_source_commit": {
+    "returncode": 0,
+    "stdout": "21816821784a3673ca9c3b59645a3b7b812afd8b\n",
+    "stderr": ""
+  },
+  "benchmark_source_commit": {
+    "returncode": 0,
+    "stdout": "343fb98a1d8a150c95d3c50f11350bb7691d2a82\n",
+    "stderr": ""
+  }
+}
