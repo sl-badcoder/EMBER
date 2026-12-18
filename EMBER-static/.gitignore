@@ -1,0 +1,18 @@
+# Locally compiled benchmark executables
+/benchmark/UVM_benchmark_Extended/UVM_benchmarks_oversub/Memory_occupy/manual_occ
+/benchmark/UVM_benchmark_Extended/UVM_benchmarks_oversub/rodinia/dwt2d/dwt2d
+/benchmark/UVM_benchmark_Extended/data/bfs/inputGen/graphgen
+/benchmark/crystal/test/ssb/dbgen/qgen
+/benchmark/ember-static-rtx5080/benchmark
+/benchmark/final-project-bitonic-sorting/src/tests/access_paterns/chapter3/l2_cache
+/benchmark/final-project-bitonic-sorting/src/tests/access_paterns/chapter3/placement_benchmark
+/benchmark/final-project-bitonic-sorting/src/tests/memory/unified_memory/fault_latency
+/benchmark/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/*/*/linear
+/benchmark/final-project-bitonic-sorting/src/tests/access_paterns/random_access/*/*/random
+/benchmark/final-project-bitonic-sorting/src/tests/access_paterns/static_adaptive/microbench
+/benchmark/final-project-bitonic-sorting/src/tests/access_paterns/static_adaptive/microbench_across_sweeps_*
+/benchmark/final-project-bitonic-sorting/src/tests/access_paterns/static_adaptive/microbench_in*_sweeps_*
+
+# Raw profiler captures
+/benchmark/vllm-uvm/profiles/*.sqlite
+/benchmark/vllm-uvm/profiles/*.nsys-rep
