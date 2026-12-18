@@ -1,0 +1,7 @@
+rm -f CNN
+/usr/local/cuda-12.8/bin/nvcc -lcuda -lcublas *.cu -o CNN
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+
+Compilation terminated.
+nvcc error   : '"$CICC_PATH/cicc"' died due to signal 2 
+make: *** [Makefile:7: all] Interrupt

@@ -1,0 +1,6 @@
+memory_gib,time_s,occupied_vram,condition
+25769803776,2.218,0.5,Zero-Copy
+51539607552,4.633,1.0,Zero-Copy
+77309411328,7.141,1.5,Zero-Copy
+103079215104,9.501,2.0,Zero-Copy
+128849018880,11.798,2.5,Zero-Copy

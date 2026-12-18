@@ -1,0 +1,5 @@
+variant	status	jsonl	log
+default	OK	bench-results/bartowski__Qwen_Qwen3-14B-GGUF-Q5_K_M/default.jsonl	bench-results/bartowski__Qwen_Qwen3-14B-GGUF-Q5_K_M/default.log
+managed	OK	bench-results/bartowski__Qwen_Qwen3-14B-GGUF-Q5_K_M/managed.jsonl	bench-results/bartowski__Qwen_Qwen3-14B-GGUF-Q5_K_M/managed.log
+prefetch	OK	bench-results/bartowski__Qwen_Qwen3-14B-GGUF-Q5_K_M/prefetch.jsonl	bench-results/bartowski__Qwen_Qwen3-14B-GGUF-Q5_K_M/prefetch.log
+all	OK	bench-results/bartowski__Qwen_Qwen3-14B-GGUF-Q5_K_M/all.jsonl	bench-results/bartowski__Qwen_Qwen3-14B-GGUF-Q5_K_M/all.log

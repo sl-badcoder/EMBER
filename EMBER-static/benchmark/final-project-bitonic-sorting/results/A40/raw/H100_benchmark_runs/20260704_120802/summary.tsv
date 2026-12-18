@@ -1,0 +1,14 @@
+benchmark	size	repeat	status	log
+kmeans	72GiB	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_72GiB_run1.log
+kmeans	72GiB	2	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_72GiB_run2.log
+kmeans	72GiB	3	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_72GiB_run3.log
+kmeans	148GiB	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_148GiB_run1.log
+kmeans	148GiB	2	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_148GiB_run2.log
+kmeans	148GiB	3	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_148GiB_run3.log
+kmeans	220GiB	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_220GiB_run1.log
+kmeans	220GiB	2	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_220GiB_run2.log
+kmeans	220GiB	3	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_220GiB_run3.log
+kmeans	292GiB	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_292GiB_run1.log
+kmeans	292GiB	2	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_292GiB_run2.log
+kmeans	292GiB	3	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/kmeans_292GiB_run3.log
+cnn	72GiB	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_120802/cnn_72GiB_run1.log

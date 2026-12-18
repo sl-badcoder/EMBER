@@ -1,0 +1,4 @@
+benchmark	size	repeat	status	log
+cnn	72GiB	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_135741/cnn_72GiB_run1.log
+cnn	72GiB	2	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_135741/cnn_72GiB_run2.log
+cnn	72GiB	3	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_135741/cnn_72GiB_run3.log

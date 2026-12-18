@@ -1,0 +1,5 @@
+memory_gib,time_s,occupied_vram,condition,memory_bytes,time_ms,device,access_pattern,access_type,dtype,kernel,width,n_elements,source_file,source_line,test_path
+10.0,1.036,0.5,random memAdvise uint32_t,10737418240,1036.0,A40,random,memAdvise,uint32_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,1245,src/tests/access_paterns/random_access/memAdvise/uint32_t/random.cu
+20.0,1.76,1.0,random memAdvise uint32_t,21474836480,1760.0,A40,random,memAdvise,uint32_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,1246,src/tests/access_paterns/random_access/memAdvise/uint32_t/random.cu
+30.0,2.35,1.5,random memAdvise uint32_t,32212254720,2350.0,A40,random,memAdvise,uint32_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,1247,src/tests/access_paterns/random_access/memAdvise/uint32_t/random.cu
+40.0,3.147,2.0,random memAdvise uint32_t,42949672960,3147.0,A40,random,memAdvise,uint32_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,1248,src/tests/access_paterns/random_access/memAdvise/uint32_t/random.cu

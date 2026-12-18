@@ -1,0 +1,4 @@
+memory_gib,time_s,occupied_vram,condition,memory_bytes,time_ms,device,access_pattern,access_type,dtype,kernel,width,n_elements,source_file,source_line,test_path
+5.0,0.575405,0.25,scattered TBN thrust baseline,5368709120,575.4050000000001,A40,scattered,TBN,thrust_baseline,thrust_baseline,,1342177280.0,Oversubscribe_access_pattern_results_20260706_134833.txt,1605,src/tests/access_paterns/scattered_access/TBN/thrust_baseline.cu
+10.0,1.4876,0.5,scattered TBN thrust baseline,10737418240,1487.6000000000001,A40,scattered,TBN,thrust_baseline,thrust_baseline,,2684354560.0,Oversubscribe_access_pattern_results_20260706_134833.txt,1609,src/tests/access_paterns/scattered_access/TBN/thrust_baseline.cu
+15.0,10.8922,0.75,scattered TBN thrust baseline,16106127360,10892.2,A40,scattered,TBN,thrust_baseline,thrust_baseline,,4026531840.0,Oversubscribe_access_pattern_results_20260706_134833.txt,1613,src/tests/access_paterns/scattered_access/TBN/thrust_baseline.cu

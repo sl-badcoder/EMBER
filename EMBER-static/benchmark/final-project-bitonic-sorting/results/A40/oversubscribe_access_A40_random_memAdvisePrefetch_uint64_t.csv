@@ -1,0 +1,5 @@
+memory_gib,time_s,occupied_vram,condition,memory_bytes,time_ms,device,access_pattern,access_type,dtype,kernel,width,n_elements,source_file,source_line,test_path
+10.0,0.443,0.5,random memAdvisePrefetch uint64_t,10737418240,443.0,A40,random,memAdvisePrefetch,uint64_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,1440,src/tests/access_paterns/random_access/memAdvisePrefetch/uint64_t/random.cu
+20.0,1.754,1.0,random memAdvisePrefetch uint64_t,21474836480,1754.0,A40,random,memAdvisePrefetch,uint64_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,1441,src/tests/access_paterns/random_access/memAdvisePrefetch/uint64_t/random.cu
+30.0,2.671,1.5,random memAdvisePrefetch uint64_t,32212254720,2671.0,A40,random,memAdvisePrefetch,uint64_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,1442,src/tests/access_paterns/random_access/memAdvisePrefetch/uint64_t/random.cu
+40.0,3.664,2.0,random memAdvisePrefetch uint64_t,42949672960,3664.0,A40,random,memAdvisePrefetch,uint64_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,1443,src/tests/access_paterns/random_access/memAdvisePrefetch/uint64_t/random.cu

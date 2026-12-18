@@ -1,0 +1,6 @@
+title,device,benchmark,dtype,memory_bytes,condition,time_s,source_file,line_number,memory_gib,occupied_vram
+Random Access,A40,naive UVM,uint64_t,25769803776,naive UVM,2.902,results_A40_TBN_uint64_t.txt,1,24.0,0.5
+Random Access,A40,naive UVM,uint64_t,51539607552,naive UVM,17.534,results_A40_TBN_uint64_t.txt,2,48.0,1
+Random Access,A40,naive UVM,uint64_t,77309411328,naive UVM,56.319,results_A40_TBN_uint64_t.txt,3,72.0,1.5
+Random Access,A40,naive UVM,uint64_t,103079215104,naive UVM,88.534,results_A40_TBN_uint64_t.txt,4,96.0,2.0
+Random Access,A40,naive UVM,uint64_t,128849018880,naive UVM,119.341,results_A40_TBN_uint64_t.txt,5,120.0,2.5

@@ -1,0 +1,1300 @@
+==============================================================================
+GPU Unified Memory Benchmark
+==============================================================================
+Started:                 Mon Sep  7 18:17:58 CEST 2026
+Host:                    c20f803274a4
+Sizes [GiB]:             24
+Runs per configuration:  1
+Timeout per run:         30m
+Kill-after:              10s
+Build jobs:              64
+
+GCC:
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+
+NVCC:
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Jan_15_19:20:09_PST_2025
+Cuda compilation tools, release 12.8, V12.8.61
+Build cuda_12.8.r12.8/compiler.35404655_0
+
+GPU:
+NVIDIA A40, 595.71.05, 46068 MiB
+
+==============================================================================
+
+==============================================================================
+CONFIGURATION: NONE
+==============================================================================
+
+[BUILD]
+Configuration: NONE
+Make arguments: (none)
+rm -rf build sort
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic.c -o build/cpu/bitonic.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic_cellsort.c -o build/cpu/bitonic_cellsort.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic_simd_merge.c -o build/cpu/bitonic_simd_merge.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/core/cache.c -o build/core/cache.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/core/helper.c -o build/core/helper.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/main.c -o build/main.o
+nvcc -O3 -std=c++14 --expt-extended-lambda -DTS=512 -DLOCAL_SIZE=256 -Xcompiler "-fopenmp -pthread" -Iinclude -I/usr/local/cuda/include -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_89,code=sm_89 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_90,code=compute_90 -MMD -MP -c src/gpu/bitonic_sort.cu -o build/gpu/bitonic_sort.o
+nvcc -O3 -std=c++14 --expt-extended-lambda -DTS=512 -DLOCAL_SIZE=256 -Xcompiler "-fopenmp -pthread" -Iinclude -I/usr/local/cuda/include -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_89,code=sm_89 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_90,code=compute_90 -MMD -MP -c src/gpu/hybrid_gpu.cu -o build/gpu/hybrid_gpu.o
+src/main.c: In function ‘main’:
+src/main.c:84:12: warning: ‘m’ may be used uninitialized [-Wmaybe-uninitialized]
+   84 |         if(strcmp(m, "unified_huge") == 0){
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+src/main.c:46:11: note: ‘m’ was declared here
+   46 |     char* m;
+      |           ^
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/cpu/bitonic_simd_merge.c: In function ‘sort16_epi32’:
+src/cpu/bitonic_simd_merge.c:79:21: warning: unused variable ‘m8’ [-Wunused-variable]
+   79 |     const __mmask16 m8  = 0xFF00;
+      |                     ^~
+src/cpu/bitonic_simd_merge.c: In function ‘simd_mergesort_uint32_k’:
+src/cpu/bitonic_simd_merge.c:250:5: warning: ignoring return value of ‘posix_memalign’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  250 |     posix_memalign((void **) &tmp, 64, n * 4);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/cpu/bitonic_simd_merge.c: At top level:
+src/cpu/bitonic_simd_merge.c:14:12: warning: ‘cmp_uint32’ defined but not used [-Wunused-function]
+   14 | static int cmp_uint32(const void *a, const void *b) {
+      |            ^~~~~~~~~~
+src/core/helper.c: In function ‘create_random_data_u32_pinned’:
+src/core/helper.c:37:42: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 2 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+   37 |     printf("[ALLOCATE] ARRAY OF SIZE: %lld MiB\n", tmp);
+      |                                       ~~~^         ~~~
+      |                                          |         |
+      |                                          |         size_t {aka long unsigned int}
+      |                                          long long int
+      |                                       %ld
+src/core/helper.c:40:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   40 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘create_random_data_u32_mapped’:
+src/core/helper.c:55:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   55 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘create_random_data_u32_unified’:
+src/core/helper.c:71:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   71 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘reverse_block_u32_avx512’:
+src/core/helper.c:141:23: warning: unused variable ‘idx’ [-Wunused-variable]
+  141 |         const __m512i idx = _mm512_set_epi32(
+      |                       ^~~
+src/core/helper.c:130:19: warning: unused variable ‘idx_rev’ [-Wunused-variable]
+  130 |     const __m512i idx_rev = _mm512_set_epi32(
+      |                   ^~~~~~~
+src/core/helper.c: In function ‘warmup_cache’:
+src/core/helper.c:192:18: warning: comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+  192 |     for(int i=0;i<L3CACHE;i++){
+      |                  ^
+src/core/helper.c: In function ‘create_random_data_u32’:
+src/core/helper.c:20:5: warning: ignoring return value of ‘posix_memalign’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   20 |     posix_memalign((void **) &data, 64, N * sizeof(uint32_t));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/core/helper.c:21:8: warning: ‘data’ may be used uninitialized [-Wmaybe-uninitialized]
+   21 |     if (!data) {
+      |        ^
+src/core/helper.c:19:15: note: ‘data’ was declared here
+   19 |     uint32_t* data;
+      |               ^~~~
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/cpu/bitonic_simd_merge.c: In function ‘simd_mergesort_uint32_k’:
+src/cpu/bitonic_simd_merge.c:253:5: warning: ‘tmp’ may be used uninitialized [-Wmaybe-uninitialized]
+  253 |     free(tmp);
+      |     ^~~~~~~~~
+src/cpu/bitonic_simd_merge.c:249:15: note: ‘tmp’ was declared here
+  249 |     uint32_t *tmp;
+      |               ^~~
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(47): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(47): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(47): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(47): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+nvcc -o sort build/cpu/bitonic.o build/cpu/bitonic_cellsort.o build/cpu/bitonic_simd_merge.o build/core/cache.o build/core/helper.o build/main.o build/gpu/bitonic_sort.o build/gpu/hybrid_gpu.o -L/usr/local/cuda/targets/x86_64-linux/lib -lgomp -lcufft_static -lculibos -cudart static
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+
+------------------------------------------------------------------------------
+CONFIG=NONE SIZE=24GiB RUN=1
+------------------------------------------------------------------------------
+[INPUT_SIZE]: 24576 MiB
+[INPUT]: unified
+[START] UNIFIED TESTCASE...
+[ALLOCATE] ARRAY OF SIZE: 24576 MiB
+[IN]: 6442450944 
+[STARTING] CUDA KERNELS
+[NUMBER] OF ELEMENTS: 6442450944
+GPU Sort in 714.88436375 -> 0.00000011 per elem!
+STATUS=SUCCESS CONFIG=NONE SIZE=24GiB RUN=1 WALL=831s
+
+==============================================================================
+CONFIGURATION: PREF
+==============================================================================
+
+[BUILD]
+Configuration: PREF
+Make arguments: PREF=1
+rm -rf build sort
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic.c -o build/cpu/bitonic.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic_simd_merge.c -o build/cpu/bitonic_simd_merge.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic_cellsort.c -o build/cpu/bitonic_cellsort.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/main.c -o build/main.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/core/cache.c -o build/core/cache.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/core/helper.c -o build/core/helper.o
+nvcc -O3 -std=c++14 --expt-extended-lambda -DTS=512 -DLOCAL_SIZE=256 -DPREF -Xcompiler "-fopenmp -pthread" -Iinclude -I/usr/local/cuda/include -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_89,code=sm_89 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_90,code=compute_90 -MMD -MP -c src/gpu/bitonic_sort.cu -o build/gpu/bitonic_sort.o
+nvcc -O3 -std=c++14 --expt-extended-lambda -DTS=512 -DLOCAL_SIZE=256 -DPREF -Xcompiler "-fopenmp -pthread" -Iinclude -I/usr/local/cuda/include -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_89,code=sm_89 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_90,code=compute_90 -MMD -MP -c src/gpu/hybrid_gpu.cu -o build/gpu/hybrid_gpu.o
+src/main.c: In function ‘main’:
+src/main.c:84:12: warning: ‘m’ may be used uninitialized [-Wmaybe-uninitialized]
+   84 |         if(strcmp(m, "unified_huge") == 0){
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+src/main.c:46:11: note: ‘m’ was declared here
+   46 |     char* m;
+      |           ^
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/cpu/bitonic_simd_merge.c: In function ‘sort16_epi32’:
+src/cpu/bitonic_simd_merge.c:79:21: warning: unused variable ‘m8’ [-Wunused-variable]
+   79 |     const __mmask16 m8  = 0xFF00;
+      |                     ^~
+src/cpu/bitonic_simd_merge.c: In function ‘simd_mergesort_uint32_k’:
+src/cpu/bitonic_simd_merge.c:250:5: warning: ignoring return value of ‘posix_memalign’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  250 |     posix_memalign((void **) &tmp, 64, n * 4);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/cpu/bitonic_simd_merge.c: At top level:
+src/cpu/bitonic_simd_merge.c:14:12: warning: ‘cmp_uint32’ defined but not used [-Wunused-function]
+   14 | static int cmp_uint32(const void *a, const void *b) {
+      |            ^~~~~~~~~~
+src/core/helper.c: In function ‘create_random_data_u32_pinned’:
+src/core/helper.c:37:42: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 2 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+   37 |     printf("[ALLOCATE] ARRAY OF SIZE: %lld MiB\n", tmp);
+      |                                       ~~~^         ~~~
+      |                                          |         |
+      |                                          |         size_t {aka long unsigned int}
+      |                                          long long int
+      |                                       %ld
+src/core/helper.c:40:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   40 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘create_random_data_u32_mapped’:
+src/core/helper.c:55:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   55 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘create_random_data_u32_unified’:
+src/core/helper.c:71:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   71 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘reverse_block_u32_avx512’:
+src/core/helper.c:141:23: warning: unused variable ‘idx’ [-Wunused-variable]
+  141 |         const __m512i idx = _mm512_set_epi32(
+      |                       ^~~
+src/core/helper.c:130:19: warning: unused variable ‘idx_rev’ [-Wunused-variable]
+  130 |     const __m512i idx_rev = _mm512_set_epi32(
+      |                   ^~~~~~~
+src/core/helper.c: In function ‘warmup_cache’:
+src/core/helper.c:192:18: warning: comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+  192 |     for(int i=0;i<L3CACHE;i++){
+      |                  ^
+src/core/helper.c: In function ‘create_random_data_u32’:
+src/core/helper.c:20:5: warning: ignoring return value of ‘posix_memalign’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   20 |     posix_memalign((void **) &data, 64, N * sizeof(uint32_t));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/core/helper.c:21:8: warning: ‘data’ may be used uninitialized [-Wmaybe-uninitialized]
+   21 |     if (!data) {
+      |        ^
+src/core/helper.c:19:15: note: ‘data’ was declared here
+   19 |     uint32_t* data;
+      |               ^~~~
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/cpu/bitonic_simd_merge.c: In function ‘simd_mergesort_uint32_k’:
+src/cpu/bitonic_simd_merge.c:253:5: warning: ‘tmp’ may be used uninitialized [-Wmaybe-uninitialized]
+  253 |     free(tmp);
+      |     ^~~~~~~~~
+src/cpu/bitonic_simd_merge.c:249:15: note: ‘tmp’ was declared here
+  249 |     uint32_t *tmp;
+      |               ^~~
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+nvcc -o sort build/cpu/bitonic.o build/cpu/bitonic_cellsort.o build/cpu/bitonic_simd_merge.o build/core/cache.o build/core/helper.o build/main.o build/gpu/bitonic_sort.o build/gpu/hybrid_gpu.o -L/usr/local/cuda/targets/x86_64-linux/lib -lgomp -lcufft_static -lculibos -cudart static
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+
+------------------------------------------------------------------------------
+CONFIG=PREF SIZE=24GiB RUN=1
+------------------------------------------------------------------------------
+[INPUT_SIZE]: 24576 MiB
+[INPUT]: unified
+[START] UNIFIED TESTCASE...
+[ALLOCATE] ARRAY OF SIZE: 24576 MiB
+[IN]: 6442450944 
+[STARTING] CUDA KERNELS
+[NUMBER] OF ELEMENTS: 6442450944
+GPU Sort in 717.79995777 -> 0.00000011 per elem!
+STATUS=SUCCESS CONFIG=PREF SIZE=24GiB RUN=1 WALL=835s
+
+==============================================================================
+CONFIGURATION: ADVISE
+==============================================================================
+
+[BUILD]
+Configuration: ADVISE
+Make arguments: ADVISE=1
+rm -rf build sort
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic.c -o build/cpu/bitonic.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic_simd_merge.c -o build/cpu/bitonic_simd_merge.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic_cellsort.c -o build/cpu/bitonic_cellsort.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/core/cache.c -o build/core/cache.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/core/helper.c -o build/core/helper.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/main.c -o build/main.o
+nvcc -O3 -std=c++14 --expt-extended-lambda -DTS=512 -DLOCAL_SIZE=256 -DADVISE -Xcompiler "-fopenmp -pthread" -Iinclude -I/usr/local/cuda/include -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_89,code=sm_89 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_90,code=compute_90 -MMD -MP -c src/gpu/bitonic_sort.cu -o build/gpu/bitonic_sort.o
+nvcc -O3 -std=c++14 --expt-extended-lambda -DTS=512 -DLOCAL_SIZE=256 -DADVISE -Xcompiler "-fopenmp -pthread" -Iinclude -I/usr/local/cuda/include -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_89,code=sm_89 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_90,code=compute_90 -MMD -MP -c src/gpu/hybrid_gpu.cu -o build/gpu/hybrid_gpu.o
+src/main.c: In function ‘main’:
+src/main.c:84:12: warning: ‘m’ may be used uninitialized [-Wmaybe-uninitialized]
+   84 |         if(strcmp(m, "unified_huge") == 0){
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+src/main.c:46:11: note: ‘m’ was declared here
+   46 |     char* m;
+      |           ^
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/cpu/bitonic_simd_merge.c: In function ‘sort16_epi32’:
+src/cpu/bitonic_simd_merge.c:79:21: warning: unused variable ‘m8’ [-Wunused-variable]
+   79 |     const __mmask16 m8  = 0xFF00;
+      |                     ^~
+src/cpu/bitonic_simd_merge.c: In function ‘simd_mergesort_uint32_k’:
+src/cpu/bitonic_simd_merge.c:250:5: warning: ignoring return value of ‘posix_memalign’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  250 |     posix_memalign((void **) &tmp, 64, n * 4);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/cpu/bitonic_simd_merge.c: At top level:
+src/cpu/bitonic_simd_merge.c:14:12: warning: ‘cmp_uint32’ defined but not used [-Wunused-function]
+   14 | static int cmp_uint32(const void *a, const void *b) {
+      |            ^~~~~~~~~~
+src/core/helper.c: In function ‘create_random_data_u32_pinned’:
+src/core/helper.c:37:42: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 2 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+   37 |     printf("[ALLOCATE] ARRAY OF SIZE: %lld MiB\n", tmp);
+      |                                       ~~~^         ~~~
+      |                                          |         |
+      |                                          |         size_t {aka long unsigned int}
+      |                                          long long int
+      |                                       %ld
+src/core/helper.c:40:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   40 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘create_random_data_u32_mapped’:
+src/core/helper.c:55:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   55 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘create_random_data_u32_unified’:
+src/core/helper.c:71:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   71 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘reverse_block_u32_avx512’:
+src/core/helper.c:141:23: warning: unused variable ‘idx’ [-Wunused-variable]
+  141 |         const __m512i idx = _mm512_set_epi32(
+      |                       ^~~
+src/core/helper.c:130:19: warning: unused variable ‘idx_rev’ [-Wunused-variable]
+  130 |     const __m512i idx_rev = _mm512_set_epi32(
+      |                   ^~~~~~~
+src/core/helper.c: In function ‘warmup_cache’:
+src/core/helper.c:192:18: warning: comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+  192 |     for(int i=0;i<L3CACHE;i++){
+      |                  ^
+src/core/helper.c: In function ‘create_random_data_u32’:
+src/core/helper.c:20:5: warning: ignoring return value of ‘posix_memalign’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   20 |     posix_memalign((void **) &data, 64, N * sizeof(uint32_t));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/core/helper.c:21:8: warning: ‘data’ may be used uninitialized [-Wmaybe-uninitialized]
+   21 |     if (!data) {
+      |        ^
+src/core/helper.c:19:15: note: ‘data’ was declared here
+   19 |     uint32_t* data;
+      |               ^~~~
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/cpu/bitonic_simd_merge.c: In function ‘simd_mergesort_uint32_k’:
+src/cpu/bitonic_simd_merge.c:253:5: warning: ‘tmp’ may be used uninitialized [-Wmaybe-uninitialized]
+  253 |     free(tmp);
+      |     ^~~~~~~~~
+src/cpu/bitonic_simd_merge.c:249:15: note: ‘tmp’ was declared here
+  249 |     uint32_t *tmp;
+      |               ^~~
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(47): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(47): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(47): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(47): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+nvcc -o sort build/cpu/bitonic.o build/cpu/bitonic_cellsort.o build/cpu/bitonic_simd_merge.o build/core/cache.o build/core/helper.o build/main.o build/gpu/bitonic_sort.o build/gpu/hybrid_gpu.o -L/usr/local/cuda/targets/x86_64-linux/lib -lgomp -lcufft_static -lculibos -cudart static
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+
+------------------------------------------------------------------------------
+CONFIG=ADVISE SIZE=24GiB RUN=1
+------------------------------------------------------------------------------
+[INPUT_SIZE]: 24576 MiB
+[INPUT]: unified
+[START] UNIFIED TESTCASE...
+[ALLOCATE] ARRAY OF SIZE: 24576 MiB
+[IN]: 6442450944 
+[STARTING] CUDA KERNELS
+[NUMBER] OF ELEMENTS: 6442450944
+GPU Sort in 239.28698261 -> 0.00000004 per elem!
+STATUS=SUCCESS CONFIG=ADVISE SIZE=24GiB RUN=1 WALL=353s
+
+==============================================================================
+CONFIGURATION: PREF_ADVISE
+==============================================================================
+
+[BUILD]
+Configuration: PREF_ADVISE
+Make arguments: PREF=1 ADVISE=1
+rm -rf build sort
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic.c -o build/cpu/bitonic.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic_simd_merge.c -o build/cpu/bitonic_simd_merge.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/cpu/bitonic_cellsort.c -o build/cpu/bitonic_cellsort.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/core/helper.c -o build/core/helper.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/main.c -o build/main.o
+gcc -O3 -DTS=512 -DLOCAL_SIZE=256 -DPREF -DADVISE -march=native -mavx512f -mavx512bw -mavx512vl -Wall -Wextra -fopenmp -pthread -Iinclude -I/usr/local/cuda/include -MMD -MP -c src/core/cache.c -o build/core/cache.o
+nvcc -O3 -std=c++14 --expt-extended-lambda -DTS=512 -DLOCAL_SIZE=256 -DPREF -DADVISE -Xcompiler "-fopenmp -pthread" -Iinclude -I/usr/local/cuda/include -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_89,code=sm_89 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_90,code=compute_90 -MMD -MP -c src/gpu/bitonic_sort.cu -o build/gpu/bitonic_sort.o
+nvcc -O3 -std=c++14 --expt-extended-lambda -DTS=512 -DLOCAL_SIZE=256 -DPREF -DADVISE -Xcompiler "-fopenmp -pthread" -Iinclude -I/usr/local/cuda/include -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_89,code=sm_89 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_90,code=compute_90 -MMD -MP -c src/gpu/hybrid_gpu.cu -o build/gpu/hybrid_gpu.o
+src/main.c: In function ‘main’:
+src/main.c:84:12: warning: ‘m’ may be used uninitialized [-Wmaybe-uninitialized]
+   84 |         if(strcmp(m, "unified_huge") == 0){
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~
+src/main.c:46:11: note: ‘m’ was declared here
+   46 |     char* m;
+      |           ^
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/cpu/bitonic_simd_merge.c: In function ‘sort16_epi32’:
+src/cpu/bitonic_simd_merge.c:79:21: warning: unused variable ‘m8’ [-Wunused-variable]
+   79 |     const __mmask16 m8  = 0xFF00;
+      |                     ^~
+src/core/helper.c: In function ‘create_random_data_u32_pinned’:
+src/core/helper.c:37:42: warning: format ‘%lld’ expects argument of type ‘long long int’, but argument 2 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+   37 |     printf("[ALLOCATE] ARRAY OF SIZE: %lld MiB\n", tmp);
+      |                                       ~~~^         ~~~
+      |                                          |         |
+      |                                          |         size_t {aka long unsigned int}
+      |                                          long long int
+      |                                       %ld
+src/core/helper.c:40:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   40 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘create_random_data_u32_mapped’:
+src/core/helper.c:55:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   55 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘create_random_data_u32_unified’:
+src/core/helper.c:71:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘long long int’ [-Wsign-compare]
+   71 |     for (size_t i = 0; i < N; ++i) {
+      |                          ^
+src/core/helper.c: In function ‘reverse_block_u32_avx512’:
+src/core/helper.c:141:23: warning: unused variable ‘idx’ [-Wunused-variable]
+  141 |         const __m512i idx = _mm512_set_epi32(
+      |                       ^~~
+src/core/helper.c:130:19: warning: unused variable ‘idx_rev’ [-Wunused-variable]
+  130 |     const __m512i idx_rev = _mm512_set_epi32(
+      |                   ^~~~~~~
+src/core/helper.c: In function ‘warmup_cache’:
+src/core/helper.c:192:18: warning: comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+  192 |     for(int i=0;i<L3CACHE;i++){
+      |                  ^
+src/core/helper.c: In function ‘create_random_data_u32’:
+src/core/helper.c:20:5: warning: ignoring return value of ‘posix_memalign’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   20 |     posix_memalign((void **) &data, 64, N * sizeof(uint32_t));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/cpu/bitonic_simd_merge.c: In function ‘simd_mergesort_uint32_k’:
+src/cpu/bitonic_simd_merge.c:250:5: warning: ignoring return value of ‘posix_memalign’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  250 |     posix_memalign((void **) &tmp, 64, n * 4);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+src/cpu/bitonic_simd_merge.c: At top level:
+src/cpu/bitonic_simd_merge.c:14:12: warning: ‘cmp_uint32’ defined but not used [-Wunused-function]
+   14 | static int cmp_uint32(const void *a, const void *b) {
+      |            ^~~~~~~~~~
+src/core/helper.c:21:8: warning: ‘data’ may be used uninitialized [-Wmaybe-uninitialized]
+   21 |     if (!data) {
+      |        ^
+src/core/helper.c:19:15: note: ‘data’ was declared here
+   19 |     uint32_t* data;
+      |               ^~~~
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/cpu/bitonic_simd_merge.c: In function ‘simd_mergesort_uint32_k’:
+src/cpu/bitonic_simd_merge.c:253:5: warning: ‘tmp’ may be used uninitialized [-Wmaybe-uninitialized]
+  253 |     free(tmp);
+      |     ^~~~~~~~~
+src/cpu/bitonic_simd_merge.c:249:15: note: ‘tmp’ was declared here
+  249 |     uint32_t *tmp;
+      |               ^~~
+src/gpu/bitonic_sort.cu:13: warning: "_POSIX_C_SOURCE" redefined
+   13 | #define _POSIX_C_SOURCE 199309L
+      | 
+In file included from /usr/local/cuda/include/crt/host_config.h:218,
+                 from /usr/local/cuda/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:292: note: this is the location of the previous definition
+  292 | # define _POSIX_C_SOURCE        200809L
+      | 
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/hybrid_gpu.cu(96): warning #177-D: variable "right_size" was declared but never referenced
+          size_t right_size = left_size;
+                 ^
+
+src/gpu/hybrid_gpu.cu(120): warning #2464-D: conversion from a string literal to "char *" is deprecated
+      }else hybrid_sort(arr, N, K_CPU_MAX, "unified");
+                                           ^
+
+src/gpu/bitonic_sort.cu(208): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+src/gpu/bitonic_sort.cu(263): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(264): warning #177-D: variable "shmem_block" was declared but never referenced
+      size_t shmem_block = (TILE + TILE/32) * sizeof(uint32_t);
+             ^
+
+src/gpu/bitonic_sort.cu(266): warning #177-D: variable "grid_b" was declared but never referenced
+      size_t grid_b = (N + TILE - 1)/ TILE;
+             ^
+
+src/gpu/bitonic_sort.cu(302): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+src/gpu/bitonic_sort.cu(333): warning #177-D: variable "block" was declared but never referenced
+      dim3 block(BLOCK);
+           ^
+
+nvcc -o sort build/cpu/bitonic.o build/cpu/bitonic_cellsort.o build/cpu/bitonic_simd_merge.o build/core/cache.o build/core/helper.o build/main.o build/gpu/bitonic_sort.o build/gpu/hybrid_gpu.o -L/usr/local/cuda/targets/x86_64-linux/lib -lgomp -lcufft_static -lculibos -cudart static
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+
+------------------------------------------------------------------------------
+CONFIG=PREF_ADVISE SIZE=24GiB RUN=1
+------------------------------------------------------------------------------
+[INPUT_SIZE]: 24576 MiB
+[INPUT]: unified
+[START] UNIFIED TESTCASE...
+[ALLOCATE] ARRAY OF SIZE: 24576 MiB
+[IN]: 6442450944 
+[STARTING] CUDA KERNELS
+[NUMBER] OF ELEMENTS: 6442450944
+GPU Sort in 105.89729621 -> 0.00000002 per elem!
+STATUS=SUCCESS CONFIG=PREF_ADVISE SIZE=24GiB RUN=1 WALL=223s
+
+==============================================================================
+Benchmark finished
+==============================================================================
+Finished: Mon Sep  7 18:55:32 CEST 2026
+Results:  gpu_unified_memory_20260907_181758.txt
+==============================================================================

@@ -1,0 +1,5 @@
+memory_gib,time_s,occupied_vram,condition,memory_bytes,time_ms,device,access_pattern,access_type,dtype,kernel,width,n_elements,source_file,source_line,test_path
+10.0,1.221,0.5,linear TBN uint8_t,10737418240,1221.0,A40,linear,TBN,uint8_t,linear,,,Oversubscribe_access_pattern_results_20260706_134833.txt,444,src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu
+20.0,2.759,1.0,linear TBN uint8_t,21474836480,2759.0,A40,linear,TBN,uint8_t,linear,,,Oversubscribe_access_pattern_results_20260706_134833.txt,445,src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu
+30.0,4.463,1.5,linear TBN uint8_t,32212254720,4463.0,A40,linear,TBN,uint8_t,linear,,,Oversubscribe_access_pattern_results_20260706_134833.txt,446,src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu
+40.0,5.977,2.0,linear TBN uint8_t,42949672960,5977.0,A40,linear,TBN,uint8_t,linear,,,Oversubscribe_access_pattern_results_20260706_134833.txt,447,src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu

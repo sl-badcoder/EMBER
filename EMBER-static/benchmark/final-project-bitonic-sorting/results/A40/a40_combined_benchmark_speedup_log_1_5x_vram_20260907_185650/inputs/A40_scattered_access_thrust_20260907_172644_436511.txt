@@ -1,0 +1,103 @@
+Scattered-access Thrust test run
+Run ID: 20260907_172644_436511
+Started: 2026-09-07 17:26:44 +0200
+Sizes GiB: 24
+Timeout per option: 30m
+Options: TBN Prefetch memAdvise memAdvisePrefetch
+NVCC: nvcc
+
+================================================================
+SIZE GIB: 24
+COMPILE OPTION: TBN
+SOURCE: /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/TBN/thrust_baseline.cu
+BINARY: /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/build/thrust_baseline_TBN
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/TBN/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+COMPILE STATUS: OK
+RUN OPTION: TBN
+COMMAND: /usr/bin/timeout 30m /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/build/thrust_baseline_TBN 24
+RESULT FORMAT: allocated_bytes,elapsed_microseconds
+12884901888,487421440
+RUN STATUS: OK
+
+================================================================
+SIZE GIB: 24
+COMPILE OPTION: Prefetch
+SOURCE: /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu
+BINARY: /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/build/thrust_baseline_Prefetch
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+COMPILE STATUS: OK
+RUN OPTION: Prefetch
+COMMAND: /usr/bin/timeout 30m /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/build/thrust_baseline_Prefetch 24
+RESULT FORMAT: allocated_bytes,elapsed_microseconds
+12884901888,504008682
+RUN STATUS: OK
+
+================================================================
+SIZE GIB: 24
+COMPILE OPTION: memAdvise
+SOURCE: /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvise/thrust_baseline.cu
+BINARY: /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/build/thrust_baseline_memAdvise
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvise/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+COMPILE STATUS: OK
+RUN OPTION: memAdvise
+COMMAND: /usr/bin/timeout 30m /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/build/thrust_baseline_memAdvise 24
+RESULT FORMAT: allocated_bytes,elapsed_microseconds
+12884901888,14344238
+RUN STATUS: OK
+
+================================================================
+SIZE GIB: 24
+COMPILE OPTION: memAdvisePrefetch
+SOURCE: /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvisePrefetch/thrust_baseline.cu
+BINARY: /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/build/thrust_baseline_memAdvisePrefetch
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvisePrefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+COMPILE STATUS: OK
+RUN OPTION: memAdvisePrefetch
+COMMAND: /usr/bin/timeout 30m /work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/build/thrust_baseline_memAdvisePrefetch 24
+RESULT FORMAT: allocated_bytes,elapsed_microseconds
+12884901888,11891332
+RUN STATUS: OK
+
+================================================================
+Finished: 2026-09-07 17:45:28 +0200
+OVERALL STATUS: OK

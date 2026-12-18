@@ -1,0 +1,3 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 45490 MiB):
+  Device 0: NVIDIA A40, compute capability 8.6, VMM: yes, VRAM: 45490 MiB
+llama_bench: error: failed to load model '/root/.cache/huggingface/hub/models--bartowski--Meta-Llama-3-70B-Instruct-GGUF/snapshots/60662f1eb60bb4843d98e2bac32f9d5b407084db/Meta-Llama-3-70B-Instruct-Q4_K_M.gguf'

@@ -1,0 +1,7 @@
+benchmark	size	repeat	status	log
+cnn	148GiB	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_164635/cnn_148GiB_run1.log
+cnn	220GiB	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_164635/cnn_220GiB_run1.log
+cnn	292GiB	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_164635/cnn_292GiB_run1.log
+pathfinder	397284474:100:20	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_164635/pathfinder_397284474_100_20_run1.log
+pathfinder	590558003:100:20	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_164635/pathfinder_590558003_100_20_run1.log
+pathfinder	783831531:100:20	1	ok	/work/UVM_benchmark_Extended/benchmark_runs/20260704_164635/pathfinder_783831531_100_20_run1.log

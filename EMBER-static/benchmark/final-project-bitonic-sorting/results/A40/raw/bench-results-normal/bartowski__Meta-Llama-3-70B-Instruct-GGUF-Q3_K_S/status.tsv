@@ -1,0 +1,5 @@
+variant	status	jsonl	log
+default	OK	bench-results-normal/bartowski__Meta-Llama-3-70B-Instruct-GGUF-Q3_K_S/default.jsonl	bench-results-normal/bartowski__Meta-Llama-3-70B-Instruct-GGUF-Q3_K_S/default.log
+managed	OK	bench-results-normal/bartowski__Meta-Llama-3-70B-Instruct-GGUF-Q3_K_S/managed.jsonl	bench-results-normal/bartowski__Meta-Llama-3-70B-Instruct-GGUF-Q3_K_S/managed.log
+prefetch	OK	bench-results-normal/bartowski__Meta-Llama-3-70B-Instruct-GGUF-Q3_K_S/prefetch.jsonl	bench-results-normal/bartowski__Meta-Llama-3-70B-Instruct-GGUF-Q3_K_S/prefetch.log
+all	OK	bench-results-normal/bartowski__Meta-Llama-3-70B-Instruct-GGUF-Q3_K_S/all.jsonl	bench-results-normal/bartowski__Meta-Llama-3-70B-Instruct-GGUF-Q3_K_S/all.log

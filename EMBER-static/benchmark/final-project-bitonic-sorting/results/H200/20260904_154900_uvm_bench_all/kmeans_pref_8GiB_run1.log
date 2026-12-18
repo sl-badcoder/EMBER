@@ -1,0 +1,26 @@
+rm -f kmeans_cuda kmeans_standard
+/usr/local/cuda-12.8/bin/nvcc -std=c++11 standard_kmeans.cu -o kmeans_standard
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+
+============================================================
+Benchmark execution
+============================================================
+benchmark=kmeans
+config=pref
+size=8GiB
+repeat=1
+start_time=2026-09-04 15:49:01
+max_runtime_seconds=1800
+timeout_enabled=1
+============================================================
+
+Plan A (scalable) k-means took: 1.03153 s for N=1073741824 points (x+y ~ 8 GiB), k=32, iters=2, tile_gib=8
+
+============================================================
+Benchmark finished
+============================================================
+end_time=2026-09-04 15:49:11
+elapsed_seconds=10
+exit_code=0
+status=ok
+============================================================

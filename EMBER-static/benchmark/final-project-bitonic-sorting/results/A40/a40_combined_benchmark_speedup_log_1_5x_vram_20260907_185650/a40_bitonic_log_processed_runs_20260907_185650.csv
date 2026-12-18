@@ -1,0 +1,5 @@
+benchmark,method,size_gib,repeat,runtime_s,measured_runtime_s,status,substituted_timeout,source_log,allocated_bytes
+bitonic,none,24,1,714.88436375,714.88436375,ok,False,inputs/A40_gpu_unified_memory_20260907_181758.txt,
+bitonic,pref,24,1,717.79995777,717.79995777,ok,False,inputs/A40_gpu_unified_memory_20260907_181758.txt,
+bitonic,memadvise,24,1,239.28698261,239.28698261,ok,False,inputs/A40_gpu_unified_memory_20260907_181758.txt,
+bitonic,both,24,1,105.89729621,105.89729621,ok,False,inputs/A40_gpu_unified_memory_20260907_181758.txt,

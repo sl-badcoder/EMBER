@@ -1,0 +1,5 @@
+memory_gib,time_s,occupied_vram,condition,memory_bytes,time_ms,device,access_pattern,access_type,dtype,kernel,width,n_elements,source_file,source_line,test_path
+10.0,0.446,0.5,random Prefetch uint8_t,10737418240,446.0,A40,random,Prefetch,uint8_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,936,src/tests/access_paterns/random_access/Prefetch/uint8_t/random.cu
+20.0,17.181,1.0,random Prefetch uint8_t,21474836480,17181.0,A40,random,Prefetch,uint8_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,937,src/tests/access_paterns/random_access/Prefetch/uint8_t/random.cu
+30.0,184.671,1.5,random Prefetch uint8_t,32212254720,184671.0,A40,random,Prefetch,uint8_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,938,src/tests/access_paterns/random_access/Prefetch/uint8_t/random.cu
+40.0,289.794,2.0,random Prefetch uint8_t,42949672960,289794.0,A40,random,Prefetch,uint8_t,random,,,Oversubscribe_access_pattern_results_20260706_134833.txt,939,src/tests/access_paterns/random_access/Prefetch/uint8_t/random.cu

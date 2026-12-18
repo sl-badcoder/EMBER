@@ -1,0 +1,5 @@
+memory_gib,time_s,occupied_vram,condition,memory_bytes,time_ms,device,access_pattern,access_type,dtype,kernel,width,n_elements,source_file,source_line,test_path
+10.0,0.483,0.5,linear Prefetch uint64_t,10737418240,483.0,A40,linear,Prefetch,uint64_t,linear,,,Explicit-access_pattern_results_20260706_150619.txt,169,src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu
+20.0,0.967,1.0,linear Prefetch uint64_t,21474836480,967.0,A40,linear,Prefetch,uint64_t,linear,,,Explicit-access_pattern_results_20260706_150619.txt,170,src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu
+30.0,1.45,1.5,linear Prefetch uint64_t,32212254720,1450.0,A40,linear,Prefetch,uint64_t,linear,,,Explicit-access_pattern_results_20260706_150619.txt,171,src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu
+40.0,2.881,2.0,linear Prefetch uint64_t,42949672960,2881.0,A40,linear,Prefetch,uint64_t,linear,,,Explicit-access_pattern_results_20260706_150619.txt,172,src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu

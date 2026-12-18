@@ -1,0 +1,5 @@
+benchmark,method,size_gib,repeat,runtime_s,measured_runtime_s,status,substituted_timeout,source_log,allocated_bytes
+bfs,none,24,1,10.932708984000001,10.932708984000001,ok,False,inputs/A40_bfs_results_20260907_172219.txt,
+bfs,pref,24,1,10.972195312,10.972195312,ok,False,inputs/A40_bfs_results_20260907_172219.txt,
+bfs,memadvise,24,1,1.236385254,1.236385254,ok,False,inputs/A40_bfs_results_20260907_172219.txt,
+bfs,both,24,1,0.887649292,0.887649292,ok,False,inputs/A40_bfs_results_20260907_172219.txt,

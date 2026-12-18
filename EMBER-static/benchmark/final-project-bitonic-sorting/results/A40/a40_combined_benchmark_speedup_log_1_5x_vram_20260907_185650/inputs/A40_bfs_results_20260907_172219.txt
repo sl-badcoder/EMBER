@@ -1,0 +1,55 @@
+Results will be saved to: bfs_results_20260907_172219.txt
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+=== 24 GiB: 189483851 nodes, 3031741616 edges ===
+
+===== Graph Workload Summary =====
+Nodes           : 189483851
+Edges           : 3031741616
+Average Degree  : 16
+
+File Sizes
+.col size       : 1445.65 MB
+.dst size       : 23130.4 MB
+
+Total Data Written : 24576 MB
+==================================
+
+Step 1: Calculating offsets for 189483851 nodes...
+Finished /work/EMOGI/emogi-wC9VUV0Z/graph.bel.col
+Step 2: Streaming 3031741616 random edges...
+Finished /work/EMOGI/emogi-wC9VUV0Z/graph.bel.dst
+Graph Generation Complete!
+=== 24 GiB / none / UVM_DIRECT ===
+/work/EMOGI/emogi-wC9VUV0Z/graph.bel
+Vertex: 189483851, Edge: 3031741616
+Allocation finished
+Initialization done
+run   0: src            0, iteration  10, time 10932.708984 ms
+Average run time 10932.708984 ms
+=== 24 GiB / pref / UVM_DIRECT ===
+/work/EMOGI/emogi-wC9VUV0Z/graph.bel
+Vertex: 189483851, Edge: 3031741616
+Allocation finished
+Initialization done
+run   0: src            0, iteration  10, time 10972.195312 ms
+Average run time 10972.195312 ms
+=== 24 GiB / advise / UVM_DIRECT ===
+/work/EMOGI/emogi-wC9VUV0Z/graph.bel
+Vertex: 189483851, Edge: 3031741616
+Allocation finished
+Initialization done
+run   0: src            0, iteration  10, time  1236.385254 ms
+Average run time 1236.385254 ms
+=== 24 GiB / pref_advise / UVM_DIRECT ===
+/work/EMOGI/emogi-wC9VUV0Z/graph.bel
+Vertex: 189483851, Edge: 3031741616
+Allocation finished
+Initialization done
+run   0: src            0, iteration  10, time   887.649292 ms
+Average run time 887.649292 ms
+Deleted graph for 24 GiB
+=== Run complete ===
+Results saved to: bfs_results_20260907_172219.txt

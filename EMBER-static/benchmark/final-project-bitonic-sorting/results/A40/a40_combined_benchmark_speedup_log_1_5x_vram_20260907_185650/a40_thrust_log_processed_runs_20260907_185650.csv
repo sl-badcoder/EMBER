@@ -1,0 +1,5 @@
+benchmark,method,size_gib,repeat,runtime_s,measured_runtime_s,status,substituted_timeout,source_log,allocated_bytes
+thrust,none,24,1,487.42143999999996,487.42143999999996,ok,False,inputs/A40_scattered_access_thrust_20260907_172644_436511.txt,12884901888.0
+thrust,pref,24,1,504.00868199999996,504.00868199999996,ok,False,inputs/A40_scattered_access_thrust_20260907_172644_436511.txt,12884901888.0
+thrust,memadvise,24,1,14.344237999999999,14.344237999999999,ok,False,inputs/A40_scattered_access_thrust_20260907_172644_436511.txt,12884901888.0
+thrust,both,24,1,11.891332,11.891332,ok,False,inputs/A40_scattered_access_thrust_20260907_172644_436511.txt,12884901888.0

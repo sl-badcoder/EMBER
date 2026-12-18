@@ -1,0 +1,6 @@
+memory_gib,time_s,condition,occupied_vram
+25769803776,1.070,naive UVM + Prefetch,0.5
+51539607552,19.115,naive UVM + Prefetch,1.0
+77309411328,59.458,naive UVM + Prefetch,1.5
+103079215104,93.170,naive UVM + Prefetch,2.0
+128849018880,125.516,naive UVM + Prefetch,2.5

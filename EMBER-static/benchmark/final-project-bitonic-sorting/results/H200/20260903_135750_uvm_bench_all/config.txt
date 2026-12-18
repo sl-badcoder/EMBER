@@ -1,0 +1,26 @@
+timestamp=2026-09-03 13:57:50
+hostname=809b69226c9c
+root_dir=/work/UVM_benchmark_Extended
+bench_root=/work/UVM_benchmark_Extended/UVM_benchmarks
+out_dir=/work/UVM_benchmark_Extended/benchmark_runs/20260903_135750
+
+repeats=3
+benchmarks=kmeans,cnn,pathfinder,gramschm
+feature_configs=all
+gb_sizes=8,16,24,32,40
+
+kmeans_sizes=1000000
+cnn_sizes=0
+pathfinder_sizes=100000:100:20
+gramschm_sizes=2048:2048
+
+kmeans_k=32
+kmeans_iters=2
+kmeans_tile_gib=1
+pathfinder_rows=100
+pathfinder_pyramid=20
+
+keep_going=1
+max_runtime_seconds=1800
+timeout_enabled=1
+timeout_binary=/usr/bin/timeout

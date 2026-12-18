@@ -1,0 +1,16 @@
+model,model_size_gb,vram_gb,method,slowdown,pp_frac
+0.25x VRAM,4.5,16.0,Naive UVM,1.3,0.10
+0.5x VRAM,8.0,16.0,Naive UVM,1.24,0.10
+1x VRAM,18.0,16.0,Naive UVM,1.21,0.10
+1.25x VRAM,20.0,16.0,Naive UVM,3.2,0.03
+1.5x VRAM,25.0,16.0,Naive UVM,2.98,0.03
+0.25x VRAM,4.5,16.0,Our (Baseline),1.0,0.08
+0.5x VRAM,8.0,16.0,Our (Baseline),1.0,0.09
+1x VRAM,18.0,16.0,Our (Baseline),1.0,0.11
+1.25x VRAM,20.0,16.0,Our (Baseline),1.0,0.027
+1.5x VRAM,25.0,16.0,Our (Baseline),1.0,0.029
+0.25x VRAM,4.5,16.0,Explicit data movement,0.96,0.09
+0.5x VRAM,8.0,16.0,Explicit data movement,0.94,0.10
+1x VRAM,18.0,16.0,Explicit data movement,,
+1.25x VRAM,20.0,16.0,Explicit data movement,,
+1.5x VRAM,25.0,16.0,Explicit data movement,,

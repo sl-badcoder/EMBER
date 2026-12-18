@@ -1,0 +1,7 @@
+model=bartowski/Qwen2.5-14B-Instruct-1M-GGUF:Q4_K_M
+bench_bin=./build/bin/llama-bench
+ngl=999
+p=512
+n=128
+r=5
+mmp=1

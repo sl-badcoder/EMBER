@@ -1,0 +1,6 @@
+memory_gib,time_s,occupied_vram,condition
+25769803776,2.143,0.5,memAdvise + LCP (Ours)
+51539607552,6.585,1.0,memAdvise + LCP (Ours)
+77309411328,13.699,1.5,memAdvise + LCP (Ours)
+103079215104,20.457,2.0,memAdvise + LCP (Ours)
+128849018880,31.452,2.5,memAdvise + LCP (Ours)

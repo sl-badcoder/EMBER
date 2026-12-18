@@ -1,0 +1,575 @@
+Access pattern test run
+Timestamp: 20260706_150619
+Root: /work/final-project-bitonic-sorting
+NVCC: nvcc
+Sizes GiB: 10 20 30 40
+Repeats: 1
+Access patterns: all
+Access types: Prefetch
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint16_t_linear
+COMPILE START: 2026-07-06 15:06:19
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 15:06:22
+----------------------------------------------------------------
+REPEAT: 1/1
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint16_t_linear 10 20 30 40
+10737418240,485
+21474836480,970
+32212254720,1456
+42949672960,2645
+RUN OK: repeat 1/1
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint32_t_linear
+COMPILE START: 2026-07-06 15:06:57
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 15:07:01
+----------------------------------------------------------------
+REPEAT: 1/1
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint32_t_linear 10 20 30 40
+2684354560,484
+5368709120,969
+8053063680,1453
+10737418240,2846
+RUN OK: repeat 1/1
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint64_t_linear
+COMPILE START: 2026-07-06 15:07:35
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 15:07:38
+----------------------------------------------------------------
+REPEAT: 1/1
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint64_t_linear 10 20 30 40
+Memory: 10737418240 Time taken without memAdvise: 483 ms
+Memory: 21474836480 Time taken without memAdvise: 967 ms
+Memory: 32212254720 Time taken without memAdvise: 1450 ms
+Memory: 42949672960 Time taken without memAdvise: 2881 ms
+RUN OK: repeat 1/1
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint8_t_linear
+COMPILE START: 2026-07-06 15:08:10
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 15:08:13
+----------------------------------------------------------------
+REPEAT: 1/1
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint8_t_linear 10 20 30 40
+10737418240,491
+21474836480,984
+32212254720,1476
+42949672960,2581
+RUN OK: repeat 1/1
+
+================================================================
+TEST: src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint16_t_random
+COMPILE START: 2026-07-06 15:08:48
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 15:08:52
+----------------------------------------------------------------
+REPEAT: 1/1
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint16_t_random 10 20 30 40
+10737418240,445
+21474836480,891
+32212254720,1336
+42949672960,2301
+RUN OK: repeat 1/1
+
+================================================================
+TEST: src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint32_t_random
+COMPILE START: 2026-07-06 15:09:26
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 15:09:30
+----------------------------------------------------------------
+REPEAT: 1/1
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint32_t_random 10 20 30 40
+2684354560,445
+5368709120,890
+8053063680,1334
+10737418240,2285
+RUN OK: repeat 1/1
+
+================================================================
+TEST: src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint64_t_random
+COMPILE START: 2026-07-06 15:10:02
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 15:10:06
+----------------------------------------------------------------
+REPEAT: 1/1
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint64_t_random 10 20 30 40
+Memory: 10737418240 Time taken without memAdvise: 445 ms
+Memory: 21474836480 Time taken without memAdvise: 889 ms
+Memory: 32212254720 Time taken without memAdvise: 1334 ms
+Memory: 42949672960 Time taken without memAdvise: 2274 ms
+RUN OK: repeat 1/1
+
+================================================================
+TEST: src/tests/access_paterns/random_access/Prefetch/uint8_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint8_t_random
+COMPILE START: 2026-07-06 15:10:36
+COMPILE OK
+RUN START: 2026-07-06 15:10:39
+----------------------------------------------------------------
+REPEAT: 1/1
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint8_t_random 10 20 30 40
+10737418240,446
+21474836480,892
+32212254720,1338
+42949672960,2280
+RUN OK: repeat 1/1
+
+================================================================
+TEST: src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_Prefetch_thrust_baseline
+COMPILE START: 2026-07-06 15:11:12
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 15:11:35
+----------------------------------------------------------------
+REPEAT: 1/1
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_Prefetch_thrust_baseline 10 20 30 40
+[NUMBER OF ELEMENTS:]1342177280
+5368709120
+size: 1342177280
+Sort time: 0.32369 s
+[NUMBER OF ELEMENTS:]2684354560
+10737418240
+size: 2684354560
+Sort time: 0.644913 s
+[NUMBER OF ELEMENTS:]4026531840
+16106127360
+size: 4026531840
+Sort time: 0.975673 s
+[NUMBER OF ELEMENTS:]5368709120
+21474836480
+size: 5368709120
+Sort time: 1.28976 s
+RUN OK: repeat 1/1
+
+================================================================
+TEST: src/tests/access_paterns/wide_range_access/Prefetch/range.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_Prefetch_range
+COMPILE START: 2026-07-06 15:12:48
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+COMPILE OK
+RUN START: 2026-07-06 15:12:52
+----------------------------------------------------------------
+REPEAT: 1/1
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_Prefetch_range 10 20 30 40
+sizes: 10737418240 width: 32
+Time taken Chunkp: 484 ms
+sizes: 21474836480 width: 32
+Time taken Chunkp: 971 ms
+sizes: 32212254720 width: 32
+Time taken Chunkp: 1461 ms
+sizes: 42949672960 width: 32
+Time taken Chunkp: 2431 ms
+sizes: 10737418240 width: 128
+Time taken Chunkp: 487 ms
+sizes: 21474836480 width: 128
+Time taken Chunkp: 989 ms
+sizes: 32212254720 width: 128
+Time taken Chunkp: 1493 ms
+sizes: 42949672960 width: 128
+Time taken Chunkp: 2364 ms
+sizes: 10737418240 width: 1024
+Time taken Chunkp: 486 ms
+sizes: 21474836480 width: 1024
+Time taken Chunkp: 980 ms
+sizes: 32212254720 width: 1024
+Time taken Chunkp: 1477 ms
+sizes: 42949672960 width: 1024
+Time taken Chunkp: 2413 ms
+sizes: 10737418240 width: 1048576
+Time taken Chunkp: 501 ms
+sizes: 21474836480 width: 1048576
+Time taken Chunkp: 1005 ms
+sizes: 32212254720 width: 1048576
+Time taken Chunkp: 1507 ms
+sizes: 42949672960 width: 1048576
+Time taken Chunkp: 2393 ms
+RUN OK: repeat 1/1
+

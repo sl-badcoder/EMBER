@@ -1,0 +1,17 @@
+benchmark	config	size	repeat	status	max_runtime_s	exit_code	log
+kmeans	none	24GiB	1	ok	1800	0	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/kmeans_none_24GiB_run1.log
+cnn	none	24GiB	1	timeout	1800	124	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/cnn_none_24GiB_run1.log
+pathfinder	none	64424509:100:20	1	ok	1800	0	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/pathfinder_none_64424509_100_20_run1.log
+gramschm	none	46340:46340	1	timeout	1800	124	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/gramschm_none_46340_46340_run1.log
+kmeans	memadvise	24GiB	1	ok	1800	0	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/kmeans_memadvise_24GiB_run1.log
+cnn	memadvise	24GiB	1	timeout	1800	124	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/cnn_memadvise_24GiB_run1.log
+pathfinder	memadvise	64424509:100:20	1	ok	1800	0	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/pathfinder_memadvise_64424509_100_20_run1.log
+gramschm	memadvise	46340:46340	1	timeout	1800	124	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/gramschm_memadvise_46340_46340_run1.log
+kmeans	pref	24GiB	1	ok	1800	0	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/kmeans_pref_24GiB_run1.log
+cnn	pref	24GiB	1	timeout	1800	124	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/cnn_pref_24GiB_run1.log
+pathfinder	pref	64424509:100:20	1	ok	1800	0	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/pathfinder_pref_64424509_100_20_run1.log
+gramschm	pref	46340:46340	1	timeout	1800	124	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/gramschm_pref_46340_46340_run1.log
+kmeans	both	24GiB	1	ok	1800	0	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/kmeans_both_24GiB_run1.log
+cnn	both	24GiB	1	ok	1800	0	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/cnn_both_24GiB_run1.log
+pathfinder	both	64424509:100:20	1	ok	1800	0	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/pathfinder_both_64424509_100_20_run1.log
+gramschm	both	46340:46340	1	timeout	1800	124	/work/UVM_benchmark_Extended/benchmark_runs/20260907_131032/gramschm_both_46340_46340_run1.log

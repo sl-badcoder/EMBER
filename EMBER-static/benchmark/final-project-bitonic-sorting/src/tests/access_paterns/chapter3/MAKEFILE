@@ -1,0 +1,19 @@
+
+NVCC ?= nvcc
+ARCH ?= native
+
+TARGET = l2_cache
+SOURCE = l2_cache.cu
+
+NVCCFLAGS = -O3 -std=c++17 -arch=$(ARCH) -lineinfo
+
+.PHONY: all clean
+
+all: $(TARGET)
+
+$(TARGET): $(SOURCE)
+	$(NVCC) $(NVCCFLAGS) $< -o $@
+
+clean:
+	rm -f $(TARGET)
+

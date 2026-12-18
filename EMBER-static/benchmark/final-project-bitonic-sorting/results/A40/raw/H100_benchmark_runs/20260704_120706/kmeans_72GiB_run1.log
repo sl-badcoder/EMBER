@@ -1,0 +1,5 @@
+rm -f kmeans_cuda kmeans_standard
+/usr/local/cuda-12.8/bin/nvcc -std=c++11 kmeans_cuda.cu -o kmeans_cuda
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+/usr/local/cuda-12.8/bin/nvcc -std=c++11 standard_kmeans.cu -o kmeans_standard
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).

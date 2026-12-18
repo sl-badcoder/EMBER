@@ -1,0 +1,37 @@
+rm -f *~ *.exe
+nvcc -O3 gramschmidt.cu  -o gramschmidt.exe 
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+gramschmidt.cu(226): warning #177-D: variable "t_start" was declared but never referenced
+   double t_start, t_end;
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+gramschmidt.cu(226): warning #177-D: variable "t_end" was declared but never referenced
+   double t_start, t_end;
+                   ^
+
+
+============================================================
+Benchmark execution
+============================================================
+benchmark=gramschm
+config=none
+size=26754:26754
+repeat=2
+start_time=2026-09-03 22:03:19
+max_runtime_seconds=1800
+timeout_enabled=1
+============================================================
+
+setting device 0 with name NVIDIA H200 NVL
+GPU Runtime: 670.116590s
+
+============================================================
+Benchmark finished
+============================================================
+end_time=2026-09-03 22:14:32
+elapsed_seconds=673
+exit_code=0
+status=ok
+============================================================

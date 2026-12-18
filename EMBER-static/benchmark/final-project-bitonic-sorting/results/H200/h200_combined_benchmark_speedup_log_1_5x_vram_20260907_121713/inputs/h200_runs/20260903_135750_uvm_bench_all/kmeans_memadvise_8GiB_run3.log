@@ -1,0 +1,48 @@
+rm -f kmeans_cuda kmeans_standard
+/usr/local/cuda-12.8/bin/nvcc -std=c++11 standard_kmeans.cu -o kmeans_standard
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+standard_kmeans.cu(358): warning #177-D: variable "free_m1" was declared but never referenced
+    size_t free_m1, total_m, free_m2, free_m3, free_m4;
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+standard_kmeans.cu(358): warning #177-D: variable "total_m" was declared but never referenced
+    size_t free_m1, total_m, free_m2, free_m3, free_m4;
+                    ^
+
+standard_kmeans.cu(358): warning #177-D: variable "free_m2" was declared but never referenced
+    size_t free_m1, total_m, free_m2, free_m3, free_m4;
+                             ^
+
+standard_kmeans.cu(358): warning #177-D: variable "free_m3" was declared but never referenced
+    size_t free_m1, total_m, free_m2, free_m3, free_m4;
+                                      ^
+
+standard_kmeans.cu(358): warning #177-D: variable "free_m4" was declared but never referenced
+    size_t free_m1, total_m, free_m2, free_m3, free_m4;
+                                               ^
+
+
+============================================================
+Benchmark execution
+============================================================
+benchmark=kmeans
+config=memadvise
+size=8GiB
+repeat=3
+start_time=2026-09-04 04:26:34
+max_runtime_seconds=1800
+timeout_enabled=1
+============================================================
+
+Plan A (scalable) k-means took: 3.0311 s for N=1073741824 points (x+y ~ 8 GiB), k=32, iters=2, tile_gib=8
+
+============================================================
+Benchmark finished
+============================================================
+end_time=2026-09-04 04:26:45
+elapsed_seconds=11
+exit_code=0
+status=ok
+============================================================

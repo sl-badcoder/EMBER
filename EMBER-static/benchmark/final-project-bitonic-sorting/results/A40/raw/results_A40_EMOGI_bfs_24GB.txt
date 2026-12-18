@@ -1,0 +1,40 @@
+Run 1
+../EMOGI/graph_24gb
+Vertex: 500000000, Edge: 2721225472
+Allocation finished
+Initialization done
+run   0: src            5, iteration  18, time   750.082520 ms
+Average run time 750.082520 ms
+
+Run 2
+../EMOGI/graph_24gb
+Vertex: 500000000, Edge: 2721225472
+Allocation finished
+Initialization done
+run   0: src            5, iteration  18, time   751.724365 ms
+Average run time 751.724365 ms
+
+Run 3
+../EMOGI/graph_24gb
+Vertex: 500000000, Edge: 2721225472
+Allocation finished
+Initialization done
+run   0: src            5, iteration  18, time   750.259888 ms
+Average run time 750.259888 ms
+
+Run 4
+../EMOGI/graph_24gb
+Vertex: 500000000, Edge: 2721225472
+Allocation finished
+Initialization done
+run   0: src            5, iteration  18, time   750.424316 ms
+Average run time 750.424316 ms
+
+Run 5
+../EMOGI/graph_24gb
+Vertex: 500000000, Edge: 2721225472
+Allocation finished
+Initialization done
+run   0: src            5, iteration  18, time   750.358093 ms
+Average run time 750.358093 ms
+

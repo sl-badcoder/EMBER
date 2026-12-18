@@ -1,0 +1,5 @@
+memory_gib,time_s,occupied_vram,condition,memory_bytes,time_ms,device,access_pattern,access_type,dtype,kernel,width,n_elements,source_file,source_line,test_path
+10.0,0.895,0.5,linear memAdvisePrefetch uint32_t,10737418240,895.0,A40,linear,memAdvisePrefetch,uint32_t,linear,,,Oversubscribe_access_pattern_results_20260706_134833.txt,678,src/tests/access_paterns/linear_access/memAdvisePrefetch/uint32_t/linear.cu
+20.0,2.308,1.0,linear memAdvisePrefetch uint32_t,21474836480,2308.0,A40,linear,memAdvisePrefetch,uint32_t,linear,,,Oversubscribe_access_pattern_results_20260706_134833.txt,679,src/tests/access_paterns/linear_access/memAdvisePrefetch/uint32_t/linear.cu
+30.0,5.712,1.5,linear memAdvisePrefetch uint32_t,32212254720,5712.0,A40,linear,memAdvisePrefetch,uint32_t,linear,,,Oversubscribe_access_pattern_results_20260706_134833.txt,680,src/tests/access_paterns/linear_access/memAdvisePrefetch/uint32_t/linear.cu
+40.0,9.634,2.0,linear memAdvisePrefetch uint32_t,42949672960,9634.0,A40,linear,memAdvisePrefetch,uint32_t,linear,,,Oversubscribe_access_pattern_results_20260706_134833.txt,681,src/tests/access_paterns/linear_access/memAdvisePrefetch/uint32_t/linear.cu

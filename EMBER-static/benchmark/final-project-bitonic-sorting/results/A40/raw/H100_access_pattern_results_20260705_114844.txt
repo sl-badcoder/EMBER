@@ -1,0 +1,3129 @@
+Access pattern test run
+Timestamp: 20260705_114844
+Root: /work/final-project-bitonic-sorting
+NVCC: nvcc
+Sizes GiB: 72 148 220 292
+Repeats: 3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint16_t_linear
+COMPILE START: 2026-07-05 11:48:44
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 11:48:47
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint16_t_linear 72 148 220 292
+77309411328,3080
+158913789952,12026
+236223201280,29180
+313532612608,39588
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint16_t_linear 72 148 220 292
+77309411328,3083
+158913789952,12164
+236223201280,27999
+313532612608,37914
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint16_t_linear 72 148 220 292
+77309411328,3080
+158913789952,11613
+236223201280,27148
+313532612608,39755
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint32_t_linear
+COMPILE START: 2026-07-05 12:07:20
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 12:07:22
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint32_t_linear 72 148 220 292
+19327352832,3057
+39728447488,10798
+59055800320,28161
+78383153152,38237
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint32_t_linear 72 148 220 292
+19327352832,3056
+39728447488,9980
+59055800320,28163
+78383153152,38810
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint32_t_linear 72 148 220 292
+19327352832,3052
+39728447488,10197
+59055800320,28054
+78383153152,37721
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint64_t_linear
+COMPILE START: 2026-07-05 12:24:43
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 12:24:46
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint64_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 3038 ms
+Memory: 158913789952 Time taken without memAdvise: 9363 ms
+Memory: 236223201280 Time taken without memAdvise: 23996 ms
+Memory: 313532612608 Time taken without memAdvise: 35990 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint64_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 3037 ms
+Memory: 158913789952 Time taken without memAdvise: 9459 ms
+Memory: 236223201280 Time taken without memAdvise: 24038 ms
+Memory: 313532612608 Time taken without memAdvise: 35632 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint64_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 3032 ms
+Memory: 158913789952 Time taken without memAdvise: 9442 ms
+Memory: 236223201280 Time taken without memAdvise: 23194 ms
+Memory: 313532612608 Time taken without memAdvise: 34546 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint8_t_linear
+COMPILE START: 2026-07-05 12:40:20
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/Prefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 12:40:23
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint8_t_linear 72 148 220 292
+77309411328,3132
+158913789952,11399
+236223201280,28544
+313532612608,38446
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint8_t_linear 72 148 220 292
+77309411328,3137
+158913789952,11580
+236223201280,30636
+313532612608,39730
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_Prefetch_uint8_t_linear 72 148 220 292
+77309411328,3134
+158913789952,11156
+236223201280,28146
+313532612608,38908
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/TBN/uint16_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint16_t_linear
+COMPILE START: 2026-07-05 12:58:44
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint16_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 12:58:46
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint16_t_linear 72 148 220 292
+77309411328,10320
+158913789952,18490
+236223201280,25421
+313532612608,33591
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint16_t_linear 72 148 220 292
+77309411328,10435
+158913789952,17260
+236223201280,25433
+313532612608,33451
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint16_t_linear 72 148 220 292
+77309411328,10302
+158913789952,18636
+236223201280,27326
+313532612608,35334
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/TBN/uint32_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint32_t_linear
+COMPILE START: 2026-07-05 13:17:49
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint32_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 13:17:52
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint32_t_linear 72 148 220 292
+77309411328,9574
+158913789952,17536
+236223201280,26970
+313532612608,33027
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint32_t_linear 72 148 220 292
+77309411328,9644
+158913789952,18020
+236223201280,26923
+313532612608,33084
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint32_t_linear 72 148 220 292
+77309411328,9664
+158913789952,17158
+236223201280,25193
+313532612608,33367
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/TBN/uint64_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint64_t_linear
+COMPILE START: 2026-07-05 13:36:02
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint64_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 13:36:05
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint64_t_linear 72 148 220 292
+77309411328,8284
+158913789952,13717
+236223201280,22985
+313532612608,31418
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint64_t_linear 72 148 220 292
+77309411328,7085
+158913789952,13312
+236223201280,22845
+313532612608,31290
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint64_t_linear 72 148 220 292
+77309411328,8256
+158913789952,15065
+236223201280,23469
+313532612608,31277
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint8_t_linear
+COMPILE START: 2026-07-05 13:51:52
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu(60): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/TBN/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 13:51:54
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint8_t_linear 72 148 220 292
+77309411328,10409
+158913789952,17884
+236223201280,27980
+313532612608,34685
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint8_t_linear 72 148 220 292
+77309411328,10426
+158913789952,18952
+236223201280,25754
+313532612608,34238
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_TBN_uint8_t_linear 72 148 220 292
+77309411328,10522
+158913789952,19076
+236223201280,27331
+313532612608,35385
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/memAdvise/uint16_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint16_t_linear
+COMPILE START: 2026-07-05 14:10:51
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-05 14:10:54
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint16_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 8735 ms
+Memory: 158913789952 Time taken without memAdvise: 17731 ms
+Memory: 236223201280 Time taken without memAdvise: 26594 ms
+Memory: 313532612608 Time taken without memAdvise: 35321 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint16_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 8751 ms
+Memory: 158913789952 Time taken without memAdvise: 17710 ms
+Memory: 236223201280 Time taken without memAdvise: 26534 ms
+Memory: 313532612608 Time taken without memAdvise: 35788 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint16_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 8759 ms
+Memory: 158913789952 Time taken without memAdvise: 17748 ms
+Memory: 236223201280 Time taken without memAdvise: 26630 ms
+Memory: 313532612608 Time taken without memAdvise: 35886 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/memAdvise/uint32_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint32_t_linear
+COMPILE START: 2026-07-05 14:29:11
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-05 14:29:14
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint32_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 6232 ms
+Memory: 158913789952 Time taken without memAdvise: 11954 ms
+Memory: 236223201280 Time taken without memAdvise: 17754 ms
+Memory: 313532612608 Time taken without memAdvise: 23691 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint32_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 6259 ms
+Memory: 158913789952 Time taken without memAdvise: 12026 ms
+Memory: 236223201280 Time taken without memAdvise: 17611 ms
+Memory: 313532612608 Time taken without memAdvise: 23238 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint32_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 6228 ms
+Memory: 158913789952 Time taken without memAdvise: 12134 ms
+Memory: 236223201280 Time taken without memAdvise: 17726 ms
+Memory: 313532612608 Time taken without memAdvise: 23540 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/memAdvise/uint64_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint64_t_linear
+COMPILE START: 2026-07-05 14:45:33
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-05 14:45:36
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint64_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 7020 ms
+Memory: 158913789952 Time taken without memAdvise: 12588 ms
+Memory: 236223201280 Time taken without memAdvise: 18024 ms
+Memory: 313532612608 Time taken without memAdvise: 23577 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint64_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 7056 ms
+Memory: 158913789952 Time taken without memAdvise: 12564 ms
+Memory: 236223201280 Time taken without memAdvise: 18039 ms
+Memory: 313532612608 Time taken without memAdvise: 23519 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint64_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 7021 ms
+Memory: 158913789952 Time taken without memAdvise: 12527 ms
+Memory: 236223201280 Time taken without memAdvise: 17886 ms
+Memory: 313532612608 Time taken without memAdvise: 23598 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/memAdvise/uint8_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint8_t_linear
+COMPILE START: 2026-07-05 15:00:02
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvise/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-05 15:00:05
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint8_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 15129 ms
+Memory: 158913789952 Time taken without memAdvise: 31446 ms
+Memory: 236223201280 Time taken without memAdvise: 47525 ms
+Memory: 313532612608 Time taken without memAdvise: 63659 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint8_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 15177 ms
+Memory: 158913789952 Time taken without memAdvise: 31470 ms
+Memory: 236223201280 Time taken without memAdvise: 47601 ms
+Memory: 313532612608 Time taken without memAdvise: 63670 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvise_uint8_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 15167 ms
+Memory: 158913789952 Time taken without memAdvise: 31473 ms
+Memory: 236223201280 Time taken without memAdvise: 47532 ms
+Memory: 313532612608 Time taken without memAdvise: 63760 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/memAdvisePrefetch/uint16_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint16_t_linear
+COMPILE START: 2026-07-05 15:21:43
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint16_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-05 15:21:46
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint16_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5275 ms
+Memory: 158913789952 Time taken without memAdvise: 11886 ms
+Memory: 236223201280 Time taken without memAdvise: 20497 ms
+Memory: 313532612608 Time taken without memAdvise: 29051 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint16_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5286 ms
+Memory: 158913789952 Time taken without memAdvise: 11928 ms
+Memory: 236223201280 Time taken without memAdvise: 20535 ms
+Memory: 313532612608 Time taken without memAdvise: 29132 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint16_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5280 ms
+Memory: 158913789952 Time taken without memAdvise: 11902 ms
+Memory: 236223201280 Time taken without memAdvise: 20543 ms
+Memory: 313532612608 Time taken without memAdvise: 29119 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/memAdvisePrefetch/uint32_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint32_t_linear
+COMPILE START: 2026-07-05 15:39:23
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint32_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-05 15:39:26
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint32_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5485 ms
+Memory: 158913789952 Time taken without memAdvise: 11525 ms
+Memory: 236223201280 Time taken without memAdvise: 17570 ms
+Memory: 313532612608 Time taken without memAdvise: 23364 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint32_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5460 ms
+Memory: 158913789952 Time taken without memAdvise: 11512 ms
+Memory: 236223201280 Time taken without memAdvise: 17530 ms
+Memory: 313532612608 Time taken without memAdvise: 23474 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint32_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5436 ms
+Memory: 158913789952 Time taken without memAdvise: 11542 ms
+Memory: 236223201280 Time taken without memAdvise: 17529 ms
+Memory: 313532612608 Time taken without memAdvise: 23264 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/memAdvisePrefetch/uint64_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint64_t_linear
+COMPILE START: 2026-07-05 15:55:43
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint64_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-05 15:55:46
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint64_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5451 ms
+Memory: 158913789952 Time taken without memAdvise: 11923 ms
+Memory: 236223201280 Time taken without memAdvise: 18265 ms
+Memory: 313532612608 Time taken without memAdvise: 23941 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint64_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5455 ms
+Memory: 158913789952 Time taken without memAdvise: 11958 ms
+Memory: 236223201280 Time taken without memAdvise: 18381 ms
+Memory: 313532612608 Time taken without memAdvise: 23947 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint64_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5424 ms
+Memory: 158913789952 Time taken without memAdvise: 11917 ms
+Memory: 236223201280 Time taken without memAdvise: 18301 ms
+Memory: 313532612608 Time taken without memAdvise: 23882 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/linear_access/memAdvisePrefetch/uint8_t/linear.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint8_t_linear
+COMPILE START: 2026-07-05 16:10:23
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/linear_access/memAdvisePrefetch/uint8_t/linear.cu(43): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-05 16:10:25
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint8_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5567 ms
+Memory: 158913789952 Time taken without memAdvise: 16316 ms
+Memory: 236223201280 Time taken without memAdvise: 34128 ms
+Memory: 313532612608 Time taken without memAdvise: 51989 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint8_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5566 ms
+Memory: 158913789952 Time taken without memAdvise: 16315 ms
+Memory: 236223201280 Time taken without memAdvise: 34144 ms
+Memory: 313532612608 Time taken without memAdvise: 52913 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_linear_access_memAdvisePrefetch_uint8_t_linear 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5645 ms
+Memory: 158913789952 Time taken without memAdvise: 17270 ms
+Memory: 236223201280 Time taken without memAdvise: 34142 ms
+Memory: 313532612608 Time taken without memAdvise: 52028 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint16_t_random
+COMPILE START: 2026-07-05 16:31:02
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 16:31:05
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint16_t_random 72 148 220 292
+77309411328,3073
+158913789952,360343
+236223201280,1380240
+313532612608,2602093
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint16_t_random 72 148 220 292
+77309411328,3075
+158913789952,328609
+236223201280,1311814
+313532612608,2480449
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint16_t_random 72 148 220 292
+77309411328,3068
+158913789952,310847
+236223201280,1259770
+313532612608,2477198
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint32_t_random
+COMPILE START: 2026-07-05 20:14:00
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 20:14:03
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint32_t_random 72 148 220 292
+19327352832,3063
+39728447488,157861
+59055800320,594830
+78383153152,1139961
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint32_t_random 72 148 220 292
+19327352832,3065
+39728447488,157065
+59055800320,592237
+78383153152,1132522
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint32_t_random 72 148 220 292
+19327352832,3068
+39728447488,156427
+59055800320,589617
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint32_t/random.cu:92: an illegal memory access was encountered
+RUN FAILED: repeat 3/3 exit code 1
+
+================================================================
+TEST: src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint64_t_random
+COMPILE START: 2026-07-05 21:47:35
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-05 21:47:38
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint64_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 3081 ms
+Memory: 158913789952 Time taken without memAdvise: 88235 ms
+Memory: 236223201280 Time taken without memAdvise: 329336 ms
+Memory: 313532612608 Time taken without memAdvise: 572075 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint64_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 3074 ms
+Memory: 158913789952 Time taken without memAdvise: 89185 ms
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu:92: an illegal memory access was encountered
+RUN FAILED: repeat 2/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint64_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 3075 ms
+Memory: 158913789952 Time taken without memAdvise: 90590 ms
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint64_t/random.cu:92: an illegal memory access was encountered
+RUN FAILED: repeat 3/3 exit code 1
+
+================================================================
+TEST: src/tests/access_paterns/random_access/Prefetch/uint8_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint8_t_random
+COMPILE START: 2026-07-05 22:16:10
+COMPILE OK
+RUN START: 2026-07-05 22:16:13
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint8_t_random 72 148 220 292
+77309411328,3077
+158913789952,669832
+236223201280,2867377
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint8_t/random.cu:88: an illegal memory access was encountered
+RUN FAILED: repeat 1/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint8_t_random 72 148 220 292
+77309411328,3102
+158913789952,703932
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint8_t/random.cu:88: an illegal memory access was encountered
+RUN FAILED: repeat 2/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_Prefetch_uint8_t_random 72 148 220 292
+77309411328,3097
+158913789952,714223
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/Prefetch/uint8_t/random.cu:88: an illegal memory access was encountered
+RUN FAILED: repeat 3/3 exit code 1
+
+================================================================
+TEST: src/tests/access_paterns/random_access/TBN/uint16_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint16_t_random
+COMPILE START: 2026-07-06 00:14:58
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint16_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 00:15:01
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint16_t_random 72 148 220 292
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint16_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 1/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint16_t_random 72 148 220 292
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint16_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 2/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint16_t_random 72 148 220 292
+77309411328,13584
+158913789952,385185
+236223201280,1505580
+313532612608,2601441
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/random_access/TBN/uint32_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint32_t_random
+COMPILE START: 2026-07-06 01:43:11
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 01:43:14
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint32_t_random 72 148 220 292
+77309411328,14300
+158913789952,210352
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 1/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint32_t_random 72 148 220 292
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 2/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint32_t_random 72 148 220 292
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint32_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 3/3 exit code 1
+
+================================================================
+TEST: src/tests/access_paterns/random_access/TBN/uint64_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint64_t_random
+COMPILE START: 2026-07-06 01:57:18
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 01:57:20
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint64_t_random 72 148 220 292
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 1/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint64_t_random 72 148 220 292
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 2/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint64_t_random 72 148 220 292
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint64_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 3/3 exit code 1
+
+================================================================
+TEST: src/tests/access_paterns/random_access/TBN/uint8_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint8_t_random
+COMPILE START: 2026-07-06 01:58:48
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu(80): warning #550-D: variable "loc" was set but never used
+          cudaMemLocation loc{};
+                          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 01:58:51
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint8_t_random 72 148 220 292
+77309411328,13991
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 1/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint8_t_random 72 148 220 292
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 2/3 exit code 1
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_TBN_uint8_t_random 72 148 220 292
+CUDA error /work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/TBN/uint8_t/random.cu:89: an illegal memory access was encountered
+RUN FAILED: repeat 3/3 exit code 1
+
+================================================================
+TEST: src/tests/access_paterns/random_access/memAdvise/uint16_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint16_t_random
+COMPILE START: 2026-07-06 02:01:49
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-06 02:01:52
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint16_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2607 ms
+Memory: 158913789952 Time taken without memAdvise: 5306 ms
+Memory: 236223201280 Time taken without memAdvise: 7823 ms
+Memory: 313532612608 Time taken without memAdvise: 10371 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint16_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2611 ms
+Memory: 158913789952 Time taken without memAdvise: 5324 ms
+Memory: 236223201280 Time taken without memAdvise: 7832 ms
+Memory: 313532612608 Time taken without memAdvise: 10405 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint16_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2431 ms
+Memory: 158913789952 Time taken without memAdvise: 4968 ms
+Memory: 236223201280 Time taken without memAdvise: 7266 ms
+Memory: 313532612608 Time taken without memAdvise: 9641 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/random_access/memAdvise/uint32_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint32_t_random
+COMPILE START: 2026-07-06 02:17:04
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-06 02:17:07
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint32_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2403 ms
+Memory: 158913789952 Time taken without memAdvise: 4850 ms
+Memory: 236223201280 Time taken without memAdvise: 7164 ms
+Memory: 313532612608 Time taken without memAdvise: 9403 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint32_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2367 ms
+Memory: 158913789952 Time taken without memAdvise: 4786 ms
+Memory: 236223201280 Time taken without memAdvise: 7141 ms
+Memory: 313532612608 Time taken without memAdvise: 9445 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint32_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2385 ms
+Memory: 158913789952 Time taken without memAdvise: 4818 ms
+Memory: 236223201280 Time taken without memAdvise: 7177 ms
+Memory: 313532612608 Time taken without memAdvise: 9509 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/random_access/memAdvise/uint64_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint64_t_random
+COMPILE START: 2026-07-06 02:33:05
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-06 02:33:08
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint64_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2354 ms
+Memory: 158913789952 Time taken without memAdvise: 4788 ms
+Memory: 236223201280 Time taken without memAdvise: 7067 ms
+Memory: 313532612608 Time taken without memAdvise: 9488 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint64_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2358 ms
+Memory: 158913789952 Time taken without memAdvise: 4814 ms
+Memory: 236223201280 Time taken without memAdvise: 7086 ms
+Memory: 313532612608 Time taken without memAdvise: 9442 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint64_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2385 ms
+Memory: 158913789952 Time taken without memAdvise: 4877 ms
+Memory: 236223201280 Time taken without memAdvise: 7244 ms
+Memory: 313532612608 Time taken without memAdvise: 9475 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/random_access/memAdvise/uint8_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint8_t_random
+COMPILE START: 2026-07-06 02:53:40
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvise/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-06 02:53:43
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint8_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2404 ms
+Memory: 158913789952 Time taken without memAdvise: 4872 ms
+Memory: 236223201280 Time taken without memAdvise: 7341 ms
+Memory: 313532612608 Time taken without memAdvise: 11329 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint8_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2597 ms
+Memory: 158913789952 Time taken without memAdvise: 5608 ms
+Memory: 236223201280 Time taken without memAdvise: 8227 ms
+Memory: 313532612608 Time taken without memAdvise: 11705 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvise_uint8_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 2337 ms
+Memory: 158913789952 Time taken without memAdvise: 4804 ms
+Memory: 236223201280 Time taken without memAdvise: 7185 ms
+Memory: 313532612608 Time taken without memAdvise: 9697 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/random_access/memAdvisePrefetch/uint16_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint16_t_random
+COMPILE START: 2026-07-06 06:41:17
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint16_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-06 06:41:21
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint16_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5395 ms
+Memory: 158913789952 Time taken without memAdvise: 9571 ms
+Memory: 236223201280 Time taken without memAdvise: 12049 ms
+Memory: 313532612608 Time taken without memAdvise: 13928 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint16_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5200 ms
+Memory: 158913789952 Time taken without memAdvise: 9203 ms
+Memory: 236223201280 Time taken without memAdvise: 11456 ms
+Memory: 313532612608 Time taken without memAdvise: 15501 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint16_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5528 ms
+Memory: 158913789952 Time taken without memAdvise: 10276 ms
+Memory: 236223201280 Time taken without memAdvise: 12325 ms
+Memory: 313532612608 Time taken without memAdvise: 15270 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/random_access/memAdvisePrefetch/uint32_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint32_t_random
+COMPILE START: 2026-07-06 07:00:47
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint32_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-06 07:00:51
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint32_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5729 ms
+Memory: 158913789952 Time taken without memAdvise: 9563 ms
+Memory: 236223201280 Time taken without memAdvise: 12168 ms
+Memory: 313532612608 Time taken without memAdvise: 14922 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint32_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5669 ms
+Memory: 158913789952 Time taken without memAdvise: 10071 ms
+Memory: 236223201280 Time taken without memAdvise: 12630 ms
+Memory: 313532612608 Time taken without memAdvise: 15135 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint32_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5358 ms
+Memory: 158913789952 Time taken without memAdvise: 9634 ms
+Memory: 236223201280 Time taken without memAdvise: 11973 ms
+Memory: 313532612608 Time taken without memAdvise: 15148 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/random_access/memAdvisePrefetch/uint64_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint64_t_random
+COMPILE START: 2026-07-06 07:23:19
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint64_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-06 07:23:23
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint64_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5689 ms
+Memory: 158913789952 Time taken without memAdvise: 10016 ms
+Memory: 236223201280 Time taken without memAdvise: 12570 ms
+Memory: 313532612608 Time taken without memAdvise: 14687 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint64_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5600 ms
+Memory: 158913789952 Time taken without memAdvise: 10054 ms
+Memory: 236223201280 Time taken without memAdvise: 12467 ms
+Memory: 313532612608 Time taken without memAdvise: 15245 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint64_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5601 ms
+Memory: 158913789952 Time taken without memAdvise: 10050 ms
+Memory: 236223201280 Time taken without memAdvise: 12671 ms
+Memory: 313532612608 Time taken without memAdvise: 15204 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/random_access/memAdvisePrefetch/uint8_t/random.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint8_t_random
+COMPILE START: 2026-07-06 07:40:47
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/random_access/memAdvisePrefetch/uint8_t/random.cu(63): warning #177-D: variable "size" was declared but never referenced
+      size_t size = 2 * Gib;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+COMPILE OK
+RUN START: 2026-07-06 07:40:50
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint8_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5673 ms
+Memory: 158913789952 Time taken without memAdvise: 9648 ms
+Memory: 236223201280 Time taken without memAdvise: 12023 ms
+Memory: 313532612608 Time taken without memAdvise: 14578 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint8_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5480 ms
+Memory: 158913789952 Time taken without memAdvise: 9917 ms
+Memory: 236223201280 Time taken without memAdvise: 11709 ms
+Memory: 313532612608 Time taken without memAdvise: 15304 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_random_access_memAdvisePrefetch_uint8_t_random 72 148 220 292
+Memory: 77309411328 Time taken without memAdvise: 5473 ms
+Memory: 158913789952 Time taken without memAdvise: 9728 ms
+Memory: 236223201280 Time taken without memAdvise: 11913 ms
+Memory: 313532612608 Time taken without memAdvise: 14547 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_Prefetch_thrust_baseline
+COMPILE START: 2026-07-06 07:59:44
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/Prefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 08:00:05
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_Prefetch_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 1.73605 s
+[NUMBER OF ELEMENTS:]19864223744
+79456894976
+size: 19864223744
+Sort time: 29.165 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 138.823 s
+[NUMBER OF ELEMENTS:]39191576576
+147695665152
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 1/3 exit code 134
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_Prefetch_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 1.77583 s
+[NUMBER OF ELEMENTS:]19864223744
+77126893568
+size: 19864223744
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 2/3 exit code 134
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_Prefetch_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 19.2666 s
+[NUMBER OF ELEMENTS:]19864223744
+74539008000
+size: 19864223744
+Sort time: 50.8319 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 86.5567 s
+[NUMBER OF ELEMENTS:]39191576576
+145107714048
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 3/3 exit code 134
+
+================================================================
+TEST: src/tests/access_paterns/scattered_access/TBN/thrust_baseline.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_TBN_thrust_baseline
+COMPILE START: 2026-07-06 08:25:05
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/TBN/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/TBN/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/TBN/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/TBN/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 08:25:25
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_TBN_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 8.89044 s
+[NUMBER OF ELEMENTS:]19864223744
+79456894976
+size: 19864223744
+Sort time: 60.1771 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 116.418 s
+[NUMBER OF ELEMENTS:]39191576576
+138006757376
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 1/3 exit code 134
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_TBN_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 9.10458 s
+[NUMBER OF ELEMENTS:]19864223744
+79456894976
+size: 19864223744
+Sort time: 86.8194 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 192.678 s
+[NUMBER OF ELEMENTS:]39191576576
+147693568000
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 2/3 exit code 134
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_TBN_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 4.55101 s
+[NUMBER OF ELEMENTS:]19864223744
+79456894976
+size: 19864223744
+Sort time: 49.4412 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 174.488 s
+[NUMBER OF ELEMENTS:]39191576576
+145109811200
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 3/3 exit code 134
+
+================================================================
+TEST: src/tests/access_paterns/scattered_access/explicitMovement/thrust_baseline.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_explicitMovement_thrust_baseline
+COMPILE START: 2026-07-06 09:02:27
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/explicitMovement/thrust_baseline.cu(63): warning #177-D: variable "device" was declared but never referenced
+          int device = 0;
+              ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/explicitMovement/thrust_baseline.cu(33): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/explicitMovement/thrust_baseline.cu(63): warning #177-D: variable "device" was declared but never referenced
+          int device = 0;
+              ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/explicitMovement/thrust_baseline.cu(33): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/explicitMovement/thrust_baseline.cu(63): warning #177-D: variable "device" was declared but never referenced
+          int device = 0;
+              ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/explicitMovement/thrust_baseline.cu(33): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/explicitMovement/thrust_baseline.cu(63): warning #177-D: variable "device" was declared but never referenced
+          int device = 0;
+              ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/explicitMovement/thrust_baseline.cu(33): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 09:02:47
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_explicitMovement_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+size: 9663676416
+Sort time: 1.63072 s
+[NUMBER OF ELEMENTS:]19864223744
+size: 19864223744
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 1/3 exit code 134
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_explicitMovement_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+size: 9663676416
+Sort time: 1.88231 s
+[NUMBER OF ELEMENTS:]19864223744
+size: 19864223744
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 2/3 exit code 134
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_explicitMovement_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+size: 9663676416
+Sort time: 1.62877 s
+[NUMBER OF ELEMENTS:]19864223744
+size: 19864223744
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 3/3 exit code 134
+
+================================================================
+TEST: src/tests/access_paterns/scattered_access/memAdvise/thrust_baseline.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_memAdvise_thrust_baseline
+COMPILE START: 2026-07-06 09:18:36
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvise/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvise/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvise/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvise/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 09:18:57
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_memAdvise_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 9.47969 s
+[NUMBER OF ELEMENTS:]19864223744
+79456894976
+size: 19864223744
+Sort time: 18.6889 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 26.7924 s
+[NUMBER OF ELEMENTS:]39191576576
+138006757376
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 1/3 exit code 134
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_memAdvise_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 11.4496 s
+[NUMBER OF ELEMENTS:]19864223744
+79456894976
+size: 19864223744
+Sort time: 23.5971 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 38.0069 s
+[NUMBER OF ELEMENTS:]39191576576
+138006757376
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 2/3 exit code 134
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_memAdvise_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 19.2556 s
+[NUMBER OF ELEMENTS:]19864223744
+79456894976
+size: 19864223744
+Sort time: 37.8528 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 69.6945 s
+[NUMBER OF ELEMENTS:]39191576576
+138006757376
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 3/3 exit code 134
+
+================================================================
+TEST: src/tests/access_paterns/scattered_access/memAdvisePrefetch/thrust_baseline.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_memAdvisePrefetch_thrust_baseline
+COMPILE START: 2026-07-06 09:48:46
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvisePrefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvisePrefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvisePrefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/scattered_access/memAdvisePrefetch/thrust_baseline.cu(42): warning #177-D: variable "Gib" was declared but never referenced
+      size_t Gib = 1024 * 1024 * 1024;
+             ^
+
+COMPILE OK
+RUN START: 2026-07-06 09:49:10
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_memAdvisePrefetch_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 1.71129 s
+[NUMBER OF ELEMENTS:]19864223744
+79456894976
+size: 19864223744
+Sort time: 14.3232 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 29.8387 s
+[NUMBER OF ELEMENTS:]39191576576
+138006757376
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 1/3 exit code 134
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_memAdvisePrefetch_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 1.75084 s
+[NUMBER OF ELEMENTS:]19864223744
+79456894976
+size: 19864223744
+Sort time: 18.3309 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 39.7377 s
+[NUMBER OF ELEMENTS:]39191576576
+138006757376
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 2/3 exit code 134
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_scattered_access_memAdvisePrefetch_thrust_baseline 72 148 220 292
+[NUMBER OF ELEMENTS:]9663676416
+38654705664
+size: 9663676416
+Sort time: 1.76156 s
+[NUMBER OF ELEMENTS:]19864223744
+79456894976
+size: 19864223744
+Sort time: 17.1058 s
+[NUMBER OF ELEMENTS:]29527900160
+118111600640
+size: 29527900160
+Sort time: 36.7471 s
+[NUMBER OF ELEMENTS:]39191576576
+138006757376
+size: 39191576576
+terminate called after throwing an instance of 'thrust::THRUST_200700_800_860_890_900_NS::system::detail::bad_alloc'
+  what():  std::bad_alloc: cudaErrorMemoryAllocation: out of memory
+RUN FAILED: repeat 3/3 exit code 134
+
+================================================================
+TEST: src/tests/access_paterns/wide_range_access/Prefetch/range.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_Prefetch_range
+COMPILE START: 2026-07-06 10:19:33
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/Prefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+COMPILE OK
+RUN START: 2026-07-06 10:19:36
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_Prefetch_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken Chunkp: 3176 ms
+sizes: 158913789952 width: 32
+Time taken Chunkp: 12068 ms
+sizes: 236223201280 width: 32
+Time taken Chunkp: 31839 ms
+sizes: 313532612608 width: 32
+Time taken Chunkp: 40325 ms
+sizes: 77309411328 width: 128
+Time taken Chunkp: 3075 ms
+sizes: 158913789952 width: 128
+Time taken Chunkp: 11775 ms
+sizes: 236223201280 width: 128
+Time taken Chunkp: 31269 ms
+sizes: 313532612608 width: 128
+Time taken Chunkp: 41225 ms
+sizes: 77309411328 width: 1024
+Time taken Chunkp: 3107 ms
+sizes: 158913789952 width: 1024
+Time taken Chunkp: 11924 ms
+sizes: 236223201280 width: 1024
+Time taken Chunkp: 33858 ms
+sizes: 313532612608 width: 1024
+Time taken Chunkp: 44505 ms
+sizes: 77309411328 width: 1048576
+Time taken Chunkp: 3179 ms
+sizes: 158913789952 width: 1048576
+Time taken Chunkp: 10938 ms
+sizes: 236223201280 width: 1048576
+Time taken Chunkp: 36397 ms
+sizes: 313532612608 width: 1048576
+Time taken Chunkp: 47834 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_Prefetch_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken Chunkp: 3179 ms
+sizes: 158913789952 width: 32
+Time taken Chunkp: 10810 ms
+sizes: 236223201280 width: 32
+Time taken Chunkp: 30970 ms
+sizes: 313532612608 width: 32
+Time taken Chunkp: 44740 ms
+sizes: 77309411328 width: 128
+Time taken Chunkp: 3200 ms
+sizes: 158913789952 width: 128
+Time taken Chunkp: 11113 ms
+sizes: 236223201280 width: 128
+Time taken Chunkp: 31910 ms
+sizes: 313532612608 width: 128
+Time taken Chunkp: 72748 ms
+sizes: 77309411328 width: 1024
+Time taken Chunkp: 3166 ms
+sizes: 158913789952 width: 1024
+Time taken Chunkp: 27728 ms
+sizes: 236223201280 width: 1024
+Time taken Chunkp: 34322 ms
+sizes: 313532612608 width: 1024
+Time taken Chunkp: 48569 ms
+sizes: 77309411328 width: 1048576
+Time taken Chunkp: 3199 ms
+sizes: 158913789952 width: 1048576
+Time taken Chunkp: 10424 ms
+sizes: 236223201280 width: 1048576
+Time taken Chunkp: 31666 ms
+sizes: 313532612608 width: 1048576
+Time taken Chunkp: 45449 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_Prefetch_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken Chunkp: 3176 ms
+sizes: 158913789952 width: 32
+Time taken Chunkp: 11143 ms
+sizes: 236223201280 width: 32
+Time taken Chunkp: 30406 ms
+sizes: 313532612608 width: 32
+Time taken Chunkp: 41863 ms
+sizes: 77309411328 width: 128
+Time taken Chunkp: 3144 ms
+sizes: 158913789952 width: 128
+Time taken Chunkp: 11013 ms
+sizes: 236223201280 width: 128
+Time taken Chunkp: 30509 ms
+sizes: 313532612608 width: 128
+Time taken Chunkp: 42196 ms
+sizes: 77309411328 width: 1024
+Time taken Chunkp: 3115 ms
+sizes: 158913789952 width: 1024
+Time taken Chunkp: 11056 ms
+sizes: 236223201280 width: 1024
+Time taken Chunkp: 33142 ms
+sizes: 313532612608 width: 1024
+Time taken Chunkp: 45411 ms
+sizes: 77309411328 width: 1048576
+Time taken Chunkp: 3124 ms
+sizes: 158913789952 width: 1048576
+Time taken Chunkp: 10146 ms
+sizes: 236223201280 width: 1048576
+Time taken Chunkp: 30108 ms
+sizes: 313532612608 width: 1048576
+Time taken Chunkp: 43093 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/wide_range_access/TBN/range.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_TBN_range
+COMPILE START: 2026-07-06 11:45:10
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/TBN/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/TBN/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/TBN/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/TBN/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/TBN/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/TBN/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/TBN/range.cu(54): warning #550-D: variable "loc" was set but never used
+      cudaMemLocation loc{};
+                      ^
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/TBN/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+COMPILE OK
+RUN START: 2026-07-06 11:45:14
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_TBN_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken TBN: 9566 ms
+sizes: 158913789952 width: 32
+Time taken TBN: 18732 ms
+sizes: 236223201280 width: 32
+Time taken TBN: 29021 ms
+sizes: 313532612608 width: 32
+Time taken TBN: 39031 ms
+sizes: 77309411328 width: 128
+Time taken TBN: 9959 ms
+sizes: 158913789952 width: 128
+Time taken TBN: 20780 ms
+sizes: 236223201280 width: 128
+Time taken TBN: 30356 ms
+sizes: 313532612608 width: 128
+Time taken TBN: 39787 ms
+sizes: 77309411328 width: 1024
+Time taken TBN: 11412 ms
+sizes: 158913789952 width: 1024
+Time taken TBN: 23182 ms
+sizes: 236223201280 width: 1024
+Time taken TBN: 34427 ms
+sizes: 313532612608 width: 1024
+Time taken TBN: 44230 ms
+sizes: 77309411328 width: 1048576
+Time taken TBN: 8268 ms
+sizes: 158913789952 width: 1048576
+Time taken TBN: 19591 ms
+sizes: 236223201280 width: 1048576
+Time taken TBN: 30397 ms
+sizes: 313532612608 width: 1048576
+Time taken TBN: 40639 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_TBN_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken TBN: 10599 ms
+sizes: 158913789952 width: 32
+Time taken TBN: 18791 ms
+sizes: 236223201280 width: 32
+Time taken TBN: 29220 ms
+sizes: 313532612608 width: 32
+Time taken TBN: 39991 ms
+sizes: 77309411328 width: 128
+Time taken TBN: 10036 ms
+sizes: 158913789952 width: 128
+Time taken TBN: 19833 ms
+sizes: 236223201280 width: 128
+Time taken TBN: 29948 ms
+sizes: 313532612608 width: 128
+Time taken TBN: 39760 ms
+sizes: 77309411328 width: 1024
+Time taken TBN: 11501 ms
+sizes: 158913789952 width: 1024
+Time taken TBN: 23102 ms
+sizes: 236223201280 width: 1024
+Time taken TBN: 34272 ms
+sizes: 313532612608 width: 1024
+Time taken TBN: 44292 ms
+sizes: 77309411328 width: 1048576
+Time taken TBN: 8470 ms
+sizes: 158913789952 width: 1048576
+Time taken TBN: 19284 ms
+sizes: 236223201280 width: 1048576
+Time taken TBN: 29677 ms
+sizes: 313532612608 width: 1048576
+Time taken TBN: 40631 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_TBN_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken TBN: 8983 ms
+sizes: 158913789952 width: 32
+Time taken TBN: 16884 ms
+sizes: 236223201280 width: 32
+Time taken TBN: 25400 ms
+sizes: 313532612608 width: 32
+Time taken TBN: 33124 ms
+sizes: 77309411328 width: 128
+Time taken TBN: 9409 ms
+sizes: 158913789952 width: 128
+Time taken TBN: 17227 ms
+sizes: 236223201280 width: 128
+Time taken TBN: 26553 ms
+sizes: 313532612608 width: 128
+Time taken TBN: 34067 ms
+sizes: 77309411328 width: 1024
+Time taken TBN: 10480 ms
+sizes: 158913789952 width: 1024
+Time taken TBN: 20553 ms
+sizes: 236223201280 width: 1024
+Time taken TBN: 30913 ms
+sizes: 313532612608 width: 1024
+Time taken TBN: 39663 ms
+sizes: 77309411328 width: 1048576
+Time taken TBN: 7454 ms
+sizes: 158913789952 width: 1048576
+Time taken TBN: 16984 ms
+sizes: 236223201280 width: 1048576
+Time taken TBN: 26334 ms
+sizes: 313532612608 width: 1048576
+Time taken TBN: 35571 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/wide_range_access/memAdvise/range.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_memAdvise_range
+COMPILE START: 2026-07-06 12:58:48
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/memAdvise/range.cu(56): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/memAdvise/range.cu(56): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/memAdvise/range.cu(56): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/memAdvise/range.cu(56): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+COMPILE OK
+RUN START: 2026-07-06 12:58:51
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_memAdvise_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken memAdvise: 8961 ms
+sizes: 158913789952 width: 32
+Time taken memAdvise: 18132 ms
+sizes: 236223201280 width: 32
+Time taken memAdvise: 27108 ms
+sizes: 313532612608 width: 32
+Time taken memAdvise: 37120 ms
+sizes: 77309411328 width: 128
+Time taken memAdvise: 9430 ms
+sizes: 158913789952 width: 128
+Time taken memAdvise: 18723 ms
+sizes: 236223201280 width: 128
+Time taken memAdvise: 27221 ms
+sizes: 313532612608 width: 128
+Time taken memAdvise: 36949 ms
+sizes: 77309411328 width: 1024
+Time taken memAdvise: 9474 ms
+sizes: 158913789952 width: 1024
+Time taken memAdvise: 18889 ms
+sizes: 236223201280 width: 1024
+Time taken memAdvise: 28061 ms
+sizes: 313532612608 width: 1024
+Time taken memAdvise: 37040 ms
+sizes: 77309411328 width: 1048576
+Time taken memAdvise: 9183 ms
+sizes: 158913789952 width: 1048576
+Time taken memAdvise: 18998 ms
+sizes: 236223201280 width: 1048576
+Time taken memAdvise: 27812 ms
+sizes: 313532612608 width: 1048576
+Time taken memAdvise: 37278 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_memAdvise_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken memAdvise: 8849 ms
+sizes: 158913789952 width: 32
+Time taken memAdvise: 18101 ms
+sizes: 236223201280 width: 32
+Time taken memAdvise: 27021 ms
+sizes: 313532612608 width: 32
+Time taken memAdvise: 36538 ms
+sizes: 77309411328 width: 128
+Time taken memAdvise: 9367 ms
+sizes: 158913789952 width: 128
+Time taken memAdvise: 18836 ms
+sizes: 236223201280 width: 128
+Time taken memAdvise: 27401 ms
+sizes: 313532612608 width: 128
+Time taken memAdvise: 37287 ms
+sizes: 77309411328 width: 1024
+Time taken memAdvise: 9592 ms
+sizes: 158913789952 width: 1024
+Time taken memAdvise: 18980 ms
+sizes: 236223201280 width: 1024
+Time taken memAdvise: 27643 ms
+sizes: 313532612608 width: 1024
+Time taken memAdvise: 37199 ms
+sizes: 77309411328 width: 1048576
+Time taken memAdvise: 9211 ms
+sizes: 158913789952 width: 1048576
+Time taken memAdvise: 18552 ms
+sizes: 236223201280 width: 1048576
+Time taken memAdvise: 27445 ms
+sizes: 313532612608 width: 1048576
+Time taken memAdvise: 37068 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_memAdvise_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken memAdvise: 8102 ms
+sizes: 158913789952 width: 32
+Time taken memAdvise: 17453 ms
+sizes: 236223201280 width: 32
+Time taken memAdvise: 26003 ms
+sizes: 313532612608 width: 32
+Time taken memAdvise: 35426 ms
+sizes: 77309411328 width: 128
+Time taken memAdvise: 9079 ms
+sizes: 158913789952 width: 128
+Time taken memAdvise: 17937 ms
+sizes: 236223201280 width: 128
+Time taken memAdvise: 26526 ms
+sizes: 313532612608 width: 128
+Time taken memAdvise: 35746 ms
+sizes: 77309411328 width: 1024
+Time taken memAdvise: 9228 ms
+sizes: 158913789952 width: 1024
+Time taken memAdvise: 18188 ms
+sizes: 236223201280 width: 1024
+Time taken memAdvise: 26567 ms
+sizes: 313532612608 width: 1024
+Time taken memAdvise: 35510 ms
+sizes: 77309411328 width: 1048576
+Time taken memAdvise: 8920 ms
+sizes: 158913789952 width: 1048576
+Time taken memAdvise: 18059 ms
+sizes: 236223201280 width: 1048576
+Time taken memAdvise: 26688 ms
+sizes: 313532612608 width: 1048576
+Time taken memAdvise: 35818 ms
+RUN OK: repeat 3/3
+
+================================================================
+TEST: src/tests/access_paterns/wide_range_access/memAdvisePrefetch/range.cu
+BINARY: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_memAdvisePrefetch_range
+COMPILE START: 2026-07-06 14:21:49
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/memAdvisePrefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/memAdvisePrefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/memAdvisePrefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+/work/final-project-bitonic-sorting/include/cost_model/gpu_usage.h(9): warning #177-D: variable "free_m" was declared but never referenced
+      size_t free_m;
+             ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/work/final-project-bitonic-sorting/src/tests/access_paterns/wide_range_access/memAdvisePrefetch/range.cu(57): warning #177-D: variable "grid" was declared but never referenced
+      int grid = (int)((N+255)/256);
+          ^
+
+COMPILE OK
+RUN START: 2026-07-06 14:21:52
+----------------------------------------------------------------
+REPEAT: 1/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_memAdvisePrefetch_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken nemAdvise + Chunkp: 5432 ms
+sizes: 158913789952 width: 32
+Time taken nemAdvise + Chunkp: 12849 ms
+sizes: 236223201280 width: 32
+Time taken nemAdvise + Chunkp: 21514 ms
+sizes: 313532612608 width: 32
+Time taken nemAdvise + Chunkp: 29893 ms
+sizes: 77309411328 width: 128
+Time taken nemAdvise + Chunkp: 5448 ms
+sizes: 158913789952 width: 128
+Time taken nemAdvise + Chunkp: 12814 ms
+sizes: 236223201280 width: 128
+Time taken nemAdvise + Chunkp: 21523 ms
+sizes: 313532612608 width: 128
+Time taken nemAdvise + Chunkp: 30002 ms
+sizes: 77309411328 width: 1024
+Time taken nemAdvise + Chunkp: 5442 ms
+sizes: 158913789952 width: 1024
+Time taken nemAdvise + Chunkp: 12896 ms
+sizes: 236223201280 width: 1024
+Time taken nemAdvise + Chunkp: 21595 ms
+sizes: 313532612608 width: 1024
+Time taken nemAdvise + Chunkp: 30131 ms
+sizes: 77309411328 width: 1048576
+Time taken nemAdvise + Chunkp: 5442 ms
+sizes: 158913789952 width: 1048576
+Time taken nemAdvise + Chunkp: 12872 ms
+sizes: 236223201280 width: 1048576
+Time taken nemAdvise + Chunkp: 21567 ms
+sizes: 313532612608 width: 1048576
+Time taken nemAdvise + Chunkp: 30080 ms
+RUN OK: repeat 1/3
+----------------------------------------------------------------
+REPEAT: 2/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_memAdvisePrefetch_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken nemAdvise + Chunkp: 5430 ms
+sizes: 158913789952 width: 32
+Time taken nemAdvise + Chunkp: 12805 ms
+sizes: 236223201280 width: 32
+Time taken nemAdvise + Chunkp: 21398 ms
+sizes: 313532612608 width: 32
+Time taken nemAdvise + Chunkp: 29925 ms
+sizes: 77309411328 width: 128
+Time taken nemAdvise + Chunkp: 5432 ms
+sizes: 158913789952 width: 128
+Time taken nemAdvise + Chunkp: 12851 ms
+sizes: 236223201280 width: 128
+Time taken nemAdvise + Chunkp: 21546 ms
+sizes: 313532612608 width: 128
+Time taken nemAdvise + Chunkp: 30169 ms
+sizes: 77309411328 width: 1024
+Time taken nemAdvise + Chunkp: 5453 ms
+sizes: 158913789952 width: 1024
+Time taken nemAdvise + Chunkp: 12916 ms
+sizes: 236223201280 width: 1024
+Time taken nemAdvise + Chunkp: 21557 ms
+sizes: 313532612608 width: 1024
+Time taken nemAdvise + Chunkp: 30062 ms
+sizes: 77309411328 width: 1048576
+Time taken nemAdvise + Chunkp: 5482 ms
+sizes: 158913789952 width: 1048576
+Time taken nemAdvise + Chunkp: 12809 ms
+sizes: 236223201280 width: 1048576
+Time taken nemAdvise + Chunkp: 21576 ms
+sizes: 313532612608 width: 1048576
+Time taken nemAdvise + Chunkp: 30118 ms
+RUN OK: repeat 2/3
+----------------------------------------------------------------
+REPEAT: 3/3
+RUN COMMAND: /work/final-project-bitonic-sorting/build/access_paterns/src_tests_access_paterns_wide_range_access_memAdvisePrefetch_range 72 148 220 292
+sizes: 77309411328 width: 32
+Time taken nemAdvise + Chunkp: 5419 ms
+sizes: 158913789952 width: 32
+Time taken nemAdvise + Chunkp: 12812 ms
+sizes: 236223201280 width: 32
+Time taken nemAdvise + Chunkp: 21442 ms
+sizes: 313532612608 width: 32
+Time taken nemAdvise + Chunkp: 29848 ms
+sizes: 77309411328 width: 128
+Time taken nemAdvise + Chunkp: 5450 ms
+sizes: 158913789952 width: 128
+Time taken nemAdvise + Chunkp: 12848 ms
+sizes: 236223201280 width: 128
+Time taken nemAdvise + Chunkp: 21550 ms
+sizes: 313532612608 width: 128
+Time taken nemAdvise + Chunkp: 29947 ms
+sizes: 77309411328 width: 1024
+Time taken nemAdvise + Chunkp: 5424 ms
+sizes: 158913789952 width: 1024
+Time taken nemAdvise + Chunkp: 12922 ms
+sizes: 236223201280 width: 1024
+Time taken nemAdvise + Chunkp: 21578 ms
+sizes: 313532612608 width: 1024
+Time taken nemAdvise + Chunkp: 30247 ms
+sizes: 77309411328 width: 1048576
+Time taken nemAdvise + Chunkp: 5438 ms
+sizes: 158913789952 width: 1048576
+Time taken nemAdvise + Chunkp: 12781 ms
+sizes: 236223201280 width: 1048576
+Time taken nemAdvise + Chunkp: 21506 ms
+sizes: 313532612608 width: 1048576
+Time taken nemAdvise + Chunkp: 30031 ms
+RUN OK: repeat 3/3
+

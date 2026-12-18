@@ -1,0 +1,180 @@
+Input range: 0x7f9720000000, 4194304 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7eb760000000, 4194304 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7e85a0000000, 4194304 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x78af20000000, 4194304 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7f39e0000000, 4194304 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x71f100000000, 8388608 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x777020000000, 8388608 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x757980000000, 8388608 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7292a0000000, 8388608 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7214e0000000, 8388608 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7c1a60000000, 16777216 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7dede0000000, 16777216 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7a3dc0000000, 16777216 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x79b640000000, 16777216 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7457c0000000, 16777216 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7b4640000000, 33554432 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x71b720000000, 33554432 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x706020000000, 33554432 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x763220000000, 33554432 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x786340000000, 33554432 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x756ac0000000, 67108864 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x781640000000, 67108864 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7620e0000000, 67108864 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7bcea0000000, 67108864 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x77e0c0000000, 67108864 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x768c80000000, 134217728 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x77dce0000000, 134217728 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x713ea0000000, 134217728 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7e3680000000, 134217728 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7d44e0000000, 134217728 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7d31a0000000, 268435456 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7162a0000000, 268435456 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x79ce40000000, 268435456 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x713f80000000, 268435456 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x72b6e0000000, 268435456 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7c3660000000, 536870912 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x75e860000000, 536870912 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7ef240000000, 536870912 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x75ee60000000, 536870912 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x79de60000000, 536870912 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x725240000000, 1073741824 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7c10a0000000, 1073741824 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x787c80000000, 1073741824 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x717300000000, 1073741824 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
+Input range: 0x7628c0000000, 1073741824 bytes
+Configuration: mapped_cache_1
+Access-counter migration: 0
+Residency verification: external trace required
