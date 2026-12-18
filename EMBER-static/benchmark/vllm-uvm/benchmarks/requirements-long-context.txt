@@ -1,0 +1,16 @@
+# Install on top of this checkout's working CUDA vLLM environment.
+huggingface-hub>=0.27
+transformers>=5.16.1,<5.21.0
+matplotlib>=3.9
+numpy
+rouge==1.0.1
+jieba==0.42.1
+fuzzywuzzy==0.18.0
+psutil
+nvidia-ml-py
+PyYAML
+nltk
+wonderwords
+rouge-score
+tenacity
+jinja2>=3.1

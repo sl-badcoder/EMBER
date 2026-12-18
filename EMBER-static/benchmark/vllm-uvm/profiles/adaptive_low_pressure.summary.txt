@@ -1,0 +1,134 @@
+Generating SQLite file profiles/adaptive_low_pressure.sqlite from profiles/adaptive_low_pressure.nsys-rep
+Processing [profiles/adaptive_low_pressure.sqlite] with [/opt/nvidia/nsight-systems/2026.1.3/target-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)    Max (ns)   StdDev (ns)                          Name                        
+ --------  ---------------  ---------  -----------  -----------  ---------  ----------  -----------  ----------------------------------------------------
+     64.2       99,157,661        118    840,319.2    107,764.0     22,422  83,592,171  7,683,740.4  cudaFree                                            
+     27.1       41,857,026         10  4,185,702.6  3,436,459.0  2,723,528  11,566,987  2,610,437.4  cudaEventSynchronize                                
+      4.3        6,696,711      2,805      2,387.4      2,084.0      1,763      15,700      1,069.8  cudaLaunchKernel                                    
+      1.6        2,508,683      1,228      2,042.9      1,893.0      1,362      11,261        740.7  cuLaunchKernel                                      
+      1.1        1,701,920     10,586        160.8        130.0        100      62,498        661.5  cudaGetDevice                                       
+      0.3          428,385      3,597        119.1         81.0         60      90,141      1,504.5  cuDevicePrimaryCtxGetState                          
+      0.2          287,414      2,841        101.2         90.0         60       2,184         69.2  cuKernelGetName                                     
+      0.2          232,591         34      6,840.9      6,222.0      2,675      14,186      3,754.1  cudaMemcpyAsync                                     
+      0.1          217,498         59      3,686.4      3,256.0      2,194      13,776      1,618.9  cuLaunchKernelEx                                    
+      0.1          194,048          1    194,048.0    194,048.0    194,048     194,048          0.0  cudaMemGetInfo                                      
+      0.1          171,047      1,228        139.3        121.0         90         501         43.6  cuKernelGetFunction                                 
+      0.1          148,583         32      4,643.2      4,298.0      1,683      16,782      2,590.2  cudaFreeHost                                        
+      0.1          100,202        593        169.0        150.0        110       1,512         97.7  cudaDeviceGetAttribute                              
+      0.1           95,077         54      1,760.7      1,648.5        291       4,008      1,015.2  cudaEventRecordWithFlags                            
+      0.1           94,479          3     31,493.0     29,486.0     28,835      36,158      4,053.1  cudaDeviceSynchronize                               
+      0.1           78,674        821         95.8         90.0         50       1,543         95.8  cuCtxGetCurrent                                     
+      0.0           74,278        801         92.7         70.0         60       6,723        244.8  cudaGetLastError                                    
+      0.0           73,217         74        989.4        756.5        221       5,100        754.9  cudaEventQuery                                      
+      0.0           68,423         84        814.6        771.0        671       1,473        154.1  cudaFuncSetAttribute                                
+      0.0           63,550        358        177.5        141.0        120       1,172         99.6  cuOccupancyMaxActiveBlocksPerMultiprocessorWithFlags
+      0.0           52,844        300        176.1        160.0        110       1,233         87.2  cudaMemsetAsync                                     
+      0.0           37,920        129        294.0        220.0        110       1,202        232.4  cuPointerGetAttribute                               
+      0.0           37,059          9      4,117.7      3,817.0      2,625       7,704      1,532.1  cudaStreamWaitEvent                                 
+      0.0           32,936         97        339.5        201.0        150       1,112        244.2  cudaStreamIsCapturing                               
+      0.0           25,059         18      1,392.2      1,102.0        331       5,320      1,272.0  cudaEventCreateWithFlags                            
+      0.0           21,090         19      1,110.0      1,102.0        671       1,593        305.1  cudaEventDestroy                                    
+      0.0            8,858          4      2,214.5      2,154.5        952       3,597      1,313.3  cudaPointerGetAttributes                            
+      0.0            4,138          1      4,138.0      4,138.0      4,138       4,138          0.0  cuLogsUnregisterCallback                            
+
+Processing [profiles/adaptive_low_pressure.sqlite] with [/opt/nvidia/nsight-systems/2026.1.3/target-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+     62.2       61,319,004      1,211   50,635.0   55,361.0    10,624   696,684     66,158.8  void cutlass::Kernel2<cutlass_80_wmma_tensorop_f16_s161616gemm_f16_16x16_128x2_tn_align8>(T1::Param…
+     32.2       31,705,327        300  105,684.4  105,698.0   104,258   107,490        489.6  void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<(int)128, (int)64, (int)128, (int)4, (…
+      1.2        1,217,178        300    4,057.3    4,096.0     3,680     4,320        122.3  void flash::flash_fwd_splitkv_combine_kernel<Flash_fwd_kernel_traits<(int)128, (int)64, (int)128, (…
+      1.1        1,104,215        602    1,834.2    1,856.0     1,664     2,144         86.9  std::enable_if<T2>(int)0&&vllm::_typeConvert<T1>::exists, void>::type vllm::fused_add_rms_norm_kern…
+      1.0          979,956        600    1,633.3    1,664.0     1,472     1,920         89.5  void at::native::elementwise_kernel<(int)128, (int)4, void at::native::gpu_kernel_impl_nocast<at::n…
+      0.7          692,813        301    2,301.7    2,304.0     2,208     2,496         39.6  void vllm::act_and_mul_kernel<c10::Half, __half2, &vllm::silu_kernel<c10::Half>, &vllm::packed_silu…
+      0.6          594,696        300    1,982.3    1,760.0     1,536     7,648        495.5  void vllm::reshape_and_cache_flash_kernel<unsigned short, unsigned short, (vllm::Fp8KVCacheDataType…
+      0.6          549,417        300    1,831.4    1,824.0     1,600     2,080         62.7  void vllm::rotary_embedding_kernel<c10::Half, c10::Half, (bool)1>(const long *, T1 *, T1 *, const T…
+      0.1          139,426          9   15,491.8   15,264.0    13,664    18,752      1,602.6  _gumbel_sample_kernel                                                                               
+      0.1           65,505          9    7,278.3    7,936.0     2,304     8,096      1,869.5  _get_num_sampled_and_rejected_kernel                                                                
+      0.0           24,610          9    2,734.4    2,721.0     2,688     2,816         42.6  void at::native::reduce_kernel<(int)512, (int)1, at::native::ReduceOp<float, at::native::ArgMaxOps<…
+      0.0           22,594          8    2,824.3    2,800.5     2,625     3,072        141.6  _gather_block_tables_kernel                                                                         
+      0.0           21,632          9    2,403.6    2,336.0     2,272     2,848        193.0  _post_update_kernel                                                                                 
+      0.0           21,312          8    2,664.0    2,656.0     2,624     2,752         41.0  void at::native::<unnamed>::indexSelectSmallIndex<c10::Half, long, unsigned int, (int)2, (int)2, (i…
+      0.0           20,224          9    2,247.1    2,240.0     2,176     2,336         57.2  void at::native::index_elementwise_kernel<(int)128, (int)4, void at::native::gpu_index_kernel<void …
+      0.0           18,560          9    2,062.2    2,048.0     2,016     2,112         28.2  void at::native::index_elementwise_kernel<(int)128, (int)4, void at::native::gpu_index_kernel<void …
+      0.0           15,808          8    1,976.0    1,920.0     1,888     2,208        125.4  _combine_sampled_and_draft_tokens_kernel                                                            
+      0.0           15,712          8    1,964.0    1,952.0     1,952     2,016         23.8  _compute_slot_mappings_kernel                                                                       
+      0.0           13,376          8    1,672.0    1,664.0     1,632     1,760         41.0  void vllm::rms_norm_kernel<c10::Half, (int)8, (int)2, (bool)1>(T1 *, const T1 *, long, long, long, …
+      0.0           13,024          9    1,447.1    1,440.0     1,408     1,536         38.5  void at::native::_scatter_gather_elementwise_kernel<(int)128, (int)8, void at::native::_cuda_scatte…
+      0.0           10,528          9    1,169.8    1,184.0     1,120     1,184         23.2  void at::native::vectorized_gather_kernel<(int)16, long>(char *, char *, T2 *, int, long, long, lon…
+      0.0            9,600         17      564.7      608.0       448       672        100.5  void at::native::vectorized_elementwise_kernel<(int)4, at::native::FillFunctor<int>, std::array<cha…
+      0.0            7,936          8      992.0      992.0       992       992          0.0  void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIterator…
+      0.0            7,392          8      924.0      928.0       896       960         20.5  _prepare_pos_seq_lens_kernel                                                                        
+      0.0            5,664          8      708.0      704.0       672       768         26.7  void at::native::vectorized_elementwise_kernel<(int)4, at::native::FillFunctor<bool>, std::array<ch…
+      0.0            4,416          8      552.0      544.0       544       576         14.8  void <unnamed>::elementwise_kernel_with_index<int, at::native::arange_cuda_out(const c10::Scalar &,…
+
+Processing [profiles/adaptive_low_pressure.sqlite] with [/opt/nvidia/nsight-systems/2026.1.3/target-linux-x64/reports/cuda_gpu_mem_time_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Time) (cuda_gpu_mem_time_sum):
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)               Operation              
+ --------  ---------------  -----  --------  --------  --------  --------  -----------  ------------------------------------
+     99.9       21,066,727    283  74,440.7  74,305.0    73,409    79,682        940.8  [CUDA memcpy Unified Device-to-Host]
+      0.1           11,328     18     629.3     608.0       416       864        115.1  [CUDA memcpy Host-to-Device]        
+      0.0            9,536     18     529.8     304.0       288     1,216        333.9  [CUDA memcpy Device-to-Host]        
+
+Processing [profiles/adaptive_low_pressure.sqlite] with [/opt/nvidia/nsight-systems/2026.1.3/target-linux-x64/reports/cuda_gpu_mem_size_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Size) (cuda_gpu_mem_size_sum):
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)               Operation              
+ ----------  -----  --------  --------  --------  --------  -----------  ------------------------------------
+    593.494    283     2.097     2.097     2.097     2.097        0.000  [CUDA memcpy Unified Device-to-Host]
+      0.001     18     0.000     0.000     0.000     0.000        0.000  [CUDA memcpy Host-to-Device]        
+      0.001     18     0.000     0.000     0.000     0.000        0.000  [CUDA memcpy Device-to-Host]        
+
+Processing [profiles/adaptive_low_pressure.sqlite] with [/opt/nvidia/nsight-systems/2026.1.3/target-linux-x64/reports/osrt_sum.py]... 
+
+ ** OS Runtime Summary (osrt_sum):
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)       Med (ns)      Min (ns)     Max (ns)      StdDev (ns)            Name         
+ --------  ---------------  ---------  -------------  -------------  ----------  -------------  -------------  ----------------------
+     46.2   12,521,991,908        471   26,585,970.1   10,064,241.0     340,615    100,128,540   35,049,831.0  poll                  
+     42.2   11,438,200,601         49  233,432,665.3  100,054,409.0      15,088  4,000,063,126  574,748,923.5  pthread_cond_timedwait
+     11.0    2,977,044,319        296   10,057,582.2   10,060,990.0  10,047,660     10,068,199        6,808.5  epoll_wait            
+      0.3       82,793,448          1   82,793,448.0   82,793,448.0  82,793,448     82,793,448            0.0  mmap                  
+      0.2       48,585,720         30    1,619,524.0       28,063.5       3,647      9,978,829    3,453,626.6  pthread_join          
+      0.1       32,445,853          7    4,635,121.9    3,431,860.0   3,379,480     11,558,191    3,055,839.7  sem_wait              
+      0.1       16,623,702        247       67,302.4       38,093.0       2,174        718,952       83,488.6  ioctl                 
+      0.0        2,876,278        102       28,198.8       26,414.5       1,012         66,276       12,352.5  munmap                
+      0.0        1,432,725        116       12,351.1       10,154.5       1,132        139,524       14,624.4  read                  
+      0.0          693,861         12       57,821.8        6,772.5       1,823        538,389      153,085.8  open64                
+      0.0          162,003         33        4,909.2        2,434.0       1,052         46,057        8,094.6  close                 
+      0.0          155,384          1      155,384.0      155,384.0     155,384        155,384            0.0  pthread_mutex_lock    
+      0.0           72,005         10        7,200.5        1,974.0       1,112         52,920       16,080.2  write                 
+      0.0           50,376          1       50,376.0       50,376.0      50,376         50,376            0.0  pthread_mutex_trylock 
+      0.0           19,437         12        1,619.8        1,518.0       1,042          3,136          616.1  pthread_cond_signal   
+      0.0           10,198          6        1,699.7        1,542.5       1,203          2,494          506.5  pthread_cond_broadcast
+      0.0            8,166          1        8,166.0        8,166.0       8,166          8,166            0.0  fgets                 
+      0.0            8,015          1        8,015.0        8,015.0       8,015          8,015            0.0  fopen64               
+      0.0            7,114          2        3,557.0        3,557.0       2,315          4,799        1,756.5  mmap64                
+      0.0            6,312          2        3,156.0        3,156.0       2,665          3,647          694.4  flock                 
+      0.0            4,318          1        4,318.0        4,318.0       4,318          4,318            0.0  pthread_cond_wait     
+      0.0            3,066          1        3,066.0        3,066.0       3,066          3,066            0.0  openat64              
+      0.0            1,262          1        1,262.0        1,262.0       1,262          1,262            0.0  fclose                
+      0.0            1,072          1        1,072.0        1,072.0       1,072          1,072            0.0  fcntl                 
+      0.0            1,032          1        1,032.0        1,032.0       1,032          1,032            0.0  sigaction             
+      0.0            1,012          1        1,012.0        1,012.0       1,012          1,012            0.0  fflush                
+
+Processing [profiles/adaptive_low_pressure.sqlite] with [/opt/nvidia/nsight-systems/2026.1.3/target-linux-x64/reports/nvtx_sum.py]... 
+
+ ** NVTX Range Summary (nvtx_sum):
+
+Report was successfully run, but no data was returned.
+
+Processing [profiles/adaptive_low_pressure.sqlite] with [/opt/nvidia/nsight-systems/2026.1.3/target-linux-x64/reports/um_total_sum.py]... 
+SKIPPED: profiles/adaptive_low_pressure.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
+Processing [profiles/adaptive_low_pressure.sqlite] with [/opt/nvidia/nsight-systems/2026.1.3/target-linux-x64/reports/um_sum.py](rows=100)... 
+SKIPPED: profiles/adaptive_low_pressure.sqlite does not contain CUDA Unified Memory CPU page faults data.
+
