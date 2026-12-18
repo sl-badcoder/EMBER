@@ -1,0 +1,17 @@
+rm -f CNN
+/usr/local/cuda-12.8/bin/nvcc -lcuda -lcublas *.cu -o CNN
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+layer.cu(63): error: expected a ";"
+   , "CUDA error %s:%d: %s\n", "layer.cu", 63, cudaGetErrorString(_e)); exit(1); } } while (0));
+                                                                                              ^
+
+layer.cu(83): error: expected a ")"
+    do { cudaError_t _e = (cudaMemGetInfo(&free_m, &total_m); std::cout << "free size output: " << free_m << std::endl; do { cudaError_t _e = (cudaMemPrefetchAsync(output, std::min(sizeof(float) * O, free_m), deviceId, stream)); if (_e != cudaSuccess) { fprintf(
+                                                            ^
+
+layer.cu(83): error: expected a ";"
+   , "CUDA error %s:%d: %s\n", "layer.cu", 88, cudaGetErrorString(_e)); exit(1); } } while (0); cudaMemGetInfo(&free_m, &total_m)); if (_e != cudaSuccess) { fprintf(
+                                                                                                                                 ^
+
+3 errors detected in the compilation of "layer.cu".
+make: *** [Makefile:7: all] Error 2

@@ -1,0 +1,48 @@
+rm -f CNN
+/usr/local/cuda-12.8/bin/nvcc -lcuda -lcublas *.cu -o CNN
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+main.cu(115): warning #177-D: variable "total_test_size" was declared but never referenced
+    size_t total_test_size = (sizeof(mnist_data) * (size_t)test_cnt) % free_m;
+           ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+main.cu(335): warning #177-D: variable "res" was declared but never referenced
+    float res[10];
+          ^
+
+main.cu: In function ‘int main(int, const char**)’:
+main.cu:95:8: warning: format ‘%llu’ expects argument of type ‘long long unsigned int’, but argument 2 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+   95 |   printf("Traininng Set Size: %lluGiB\n", sz);
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  ~~
+      |                                         |
+      |                                         size_t {aka long unsigned int}
+main.cu:101:8: warning: format ‘%llu’ expects argument of type ‘long long unsigned int’, but argument 2 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  101 |   printf("free: %llu", total_train_size % free_m);
+      |        ^~~~~~~~~~~~  ~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                       |
+      |                                       size_t {aka long unsigned int}
+
+============================================================
+Benchmark execution
+============================================================
+benchmark=cnn
+config=both
+size=6GiB
+repeat=1
+start_time=2026-09-10 14:03:46
+max_runtime_seconds=3600
+timeout_enabled=1
+============================================================
+
+bias debug: ptr=0 N=0 bytes=0
+CUDA error layer.cu:72: invalid argument
+
+============================================================
+Benchmark finished
+============================================================
+end_time=2026-09-10 14:03:46
+elapsed_seconds=0
+exit_code=1
+status=run_failed
+============================================================

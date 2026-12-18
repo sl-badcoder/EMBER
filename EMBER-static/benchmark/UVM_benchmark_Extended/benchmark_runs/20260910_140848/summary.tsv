@@ -1,0 +1,3 @@
+benchmark	config	size	repeat	status	max_runtime_s	exit_code	log
+cnn	both	6GiB	1	ok	3600	0	/home/lemes/lemes_guided/thesis/benchmark/UVM_benchmark_Extended/benchmark_runs/20260910_140848/cnn_both_6GiB_run1.log
+cnn	both	6GiB	2	ok	3600	0	/home/lemes/lemes_guided/thesis/benchmark/UVM_benchmark_Extended/benchmark_runs/20260910_140848/cnn_both_6GiB_run2.log

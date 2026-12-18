@@ -1,0 +1,5 @@
+benchmark	config	size	repeat	status	max_runtime_s	exit_code	log
+cnn	none	0	1	ok	3600	0	/home/lemes/lemes_guided/thesis/benchmark/UVM_benchmark_Extended/benchmark_runs/20260910_135749/cnn_none_0_run1.log
+cnn	none	0	2	ok	3600	0	/home/lemes/lemes_guided/thesis/benchmark/UVM_benchmark_Extended/benchmark_runs/20260910_135749/cnn_none_0_run2.log
+cnn	none	0	3	ok	3600	0	/home/lemes/lemes_guided/thesis/benchmark/UVM_benchmark_Extended/benchmark_runs/20260910_135749/cnn_none_0_run3.log
+cnn	memadvise	0	1	compile_failed	3600	-	/home/lemes/lemes_guided/thesis/benchmark/UVM_benchmark_Extended/benchmark_runs/20260910_135749/cnn_memadvise_0_run1.log

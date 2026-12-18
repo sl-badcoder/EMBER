@@ -1,0 +1,4 @@
+benchmark	config	size	repeat	status	max_runtime_s	exit_code	log
+pathfinder	pref	295279:20000:20	1	ok	3600	0	/home/lemes/lemes_guided/thesis/benchmark/UVM_benchmark_Extended/benchmark_runs/20260912_124326/pathfinder_pref_295279_20000_20_run1.log
+pathfinder	memadvise	295279:20000:20	1	ok	3600	0	/home/lemes/lemes_guided/thesis/benchmark/UVM_benchmark_Extended/benchmark_runs/20260912_124326/pathfinder_memadvise_295279_20000_20_run1.log
+pathfinder	both	295279:20000:20	1	ok	3600	0	/home/lemes/lemes_guided/thesis/benchmark/UVM_benchmark_Extended/benchmark_runs/20260912_124326/pathfinder_both_295279_20000_20_run1.log

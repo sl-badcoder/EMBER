@@ -1,0 +1,40 @@
+rm -f pathfinder
+/usr/local/cuda-12.8/bin/nvcc pathfinder.cu -o pathfinder -I/usr/local/cuda-12.8/include -L/usr/local/cuda-12.8/lib64 
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+pathfinder.cu(355): warning #550-D: variable "final_ret" was set but never used
+      int final_ret = -1;
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+
+============================================================
+Benchmark execution
+============================================================
+benchmark=pathfinder
+config=none
+size=295279:20000:20
+repeat=1
+start_time=2026-09-12 12:40:13
+max_runtime_seconds=3600
+timeout_enabled=1
+============================================================
+
+pyramidHeight: 20
+gridSize: [295279]
+border:[20]
+blockSize: 256
+blockGrid:[1368]
+targetBlock:[216]
+Runtime: 2828181 us
+Logical Input Size: 22.00 GiB
+Managed Allocation Footprint: 22.00 GiB
+
+============================================================
+Benchmark finished
+============================================================
+end_time=2026-09-12 12:41:11
+elapsed_seconds=58
+exit_code=0
+status=ok
+============================================================

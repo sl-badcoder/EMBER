@@ -1,0 +1,2 @@
+benchmark	config	size	repeat	status	max_runtime_s	exit_code	log
+pathfinder	none	59055:100000:20	1	ok	3600	0	/home/lemes/lemes_guided/thesis/benchmark/UVM_benchmark_Extended/benchmark_runs/20260912_124134/pathfinder_none_59055_100000_20_run1.log
