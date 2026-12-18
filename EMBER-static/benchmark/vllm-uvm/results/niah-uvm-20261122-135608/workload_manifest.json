@@ -1,0 +1,6 @@
+{
+  "manifests": [
+    "results/niah-uvm-20261122-135608/workloads/niah-accuracy-16384-256.json",
+    "results/niah-uvm-20261122-135608/workloads/niah-accuracy-32768-256.json"
+  ]
+}

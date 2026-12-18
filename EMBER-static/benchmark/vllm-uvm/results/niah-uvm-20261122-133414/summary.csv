@@ -1,0 +1,8 @@
+backend,benchmark,mode,context_length,batch_size,output_tokens,repeat,status
+uvm,niah,performance,4096,1,32,0,failed
+uvm,niah,performance,4096,2,32,0,failed
+uvm,niah,performance,4096,4,32,0,failed
+uvm,niah,performance,4096,8,32,0,failed
+uvm,niah,performance,4096,16,32,0,failed
+uvm,niah,performance,4096,24,32,0,failed
+uvm,niah,performance,4096,32,32,0,failed
