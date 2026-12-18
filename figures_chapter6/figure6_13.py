@@ -14,6 +14,8 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FormatStrFormatter, NullLocator
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 STEM = "gh200_workload_runtime"
 INPUTS = PACKAGE / "data" / "figure6_13" / "inputs"
 WORKLOADS = ("pathfinder", "kmeans", "cnn", "bitonic", "radix", "bfs", "LLM gen.")
@@ -105,7 +107,7 @@ def main():
     axes[0].legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncols=4,
                    frameon=False, handlelength=1.2, columnspacing=0.9)
     for ext in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"{STEM}.{ext}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{STEM}.{ext}", dpi=300)
     plt.close(fig)
     with (PACKAGE / f"{STEM}_plotted.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)

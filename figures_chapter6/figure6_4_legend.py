@@ -30,7 +30,9 @@ def main():
     )
     fig.canvas.draw()
     bounds = legend.get_window_extent().transformed(fig.dpi_scale_trans.inverted())
-    output = Path(__file__).with_name("ablation_shared_legend.pdf")
+    attachments = Path(__file__).resolve().parent / "attachments"
+    attachments.mkdir(exist_ok=True)
+    output = attachments / "ablation_shared_legend.pdf"
     fig.savefig(output, bbox_inches=bounds.padded(0.06))
     plt.close(fig)
 

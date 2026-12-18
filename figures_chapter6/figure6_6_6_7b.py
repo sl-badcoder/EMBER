@@ -14,6 +14,8 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 SUFFIX = "1_5x"
 DEVICES = ("RTX 5080", "A40", "H200")
 WORKLOADS = ("pathfinder", "kmeans", "cnn", "bitonic", "radix", "bfs")
@@ -140,7 +142,7 @@ def draw_panel(group, devices, results, y_min, y_max):
     fig.supylabel("Speedup vs. naive UVM", fontsize=17, rotation=90)
     stem = f"{group}_mixte_adaptive_speedup_{SUFFIX}_vram_20261216_142407"
     for ext in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"{stem}.{ext}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{stem}.{ext}", dpi=300)
     plt.close(fig)
     with (PACKAGE / f"{stem}_plotted.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)

@@ -16,6 +16,8 @@ from matplotlib.patches import Patch
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 VRAM_BYTES = 16_000_000_000
 COLORS = {
     "managed": "#ffffff",
@@ -139,7 +141,7 @@ def draw_phase(data, models, phase, tokens):
     ax.spines[["top", "right"]].set_visible(False)
     stem = f"a40_llama_{phase}_speedup_20261216_150040"
     for extension in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"{stem}.{extension}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{stem}.{extension}", dpi=300)
     plt.close(fig)
     with (PACKAGE / f"{stem}_plotted.csv").open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(records[0]))
@@ -164,7 +166,7 @@ def draw_shared_legend():
                         handlelength=2.8, handletextpad=0.45, columnspacing=1.0)
     fig.canvas.draw()
     bounds = legend.get_window_extent().transformed(fig.dpi_scale_trans.inverted())
-    fig.savefig(PACKAGE / "llama_phase_shared_legend.pdf", bbox_inches=bounds.padded(0.06))
+    fig.savefig(ATTACHMENTS / "llama_phase_shared_legend.pdf", bbox_inches=bounds.padded(0.06))
     plt.close(fig)
 
 

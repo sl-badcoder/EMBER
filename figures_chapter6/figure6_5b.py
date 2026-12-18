@@ -14,6 +14,8 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FixedLocator, FuncFormatter
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 BENCHMARK = "hotcold"
 STEM = "hotcold_footprint_kernel_time"
 X_VALUES = (12, 16, 20, 24)
@@ -93,7 +95,7 @@ def main():
     ax.spines[["left", "bottom"]].set_linewidth(1.2)
     ax.tick_params(axis="both", which="major", length=4, width=1.2)
     for extension in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"{STEM}.{extension}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{STEM}.{extension}", dpi=300)
     handles, labels = ax.get_legend_handles_labels()
     legend_figure = plt.figure(figsize=(10, 0.9))
     legend = legend_figure.legend(handles, labels, loc="center", ncols=len(labels),
@@ -101,7 +103,7 @@ def main():
                                   columnspacing=0.9)
     legend_figure.canvas.draw()
     bounds = legend.get_window_extent().transformed(legend_figure.dpi_scale_trans.inverted())
-    legend_figure.savefig(PACKAGE / "hotcold_shared_legend.pdf", bbox_inches=bounds.padded(0.06))
+    legend_figure.savefig(ATTACHMENTS / "hotcold_shared_legend.pdf", bbox_inches=bounds.padded(0.06))
     plt.close(legend_figure)
     plt.close(fig)
     with (PACKAGE / f"{STEM}_plotted.csv").open("w", newline="") as stream:

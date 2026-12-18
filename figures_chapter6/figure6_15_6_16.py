@@ -15,6 +15,8 @@ import numpy as np
 import pandas as pd
 
 PACKAGE_DIR = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE_DIR / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 INPUTS = PACKAGE_DIR / "data" / "figure6_15_6_16" / "inputs"
 RANDOMNESS = (0, 10, 25, 50, 75, 100)
 LINE_RANDOMNESS = (0, 50, 75, 100)
@@ -99,7 +101,7 @@ def create_heatmap(data: pd.DataFrame, output_prefix: str) -> None:
     )
     fig.subplots_adjust(left=0.17, right=0.98, bottom=0.12, top=0.84)
 
-    output_base = PACKAGE_DIR / output_prefix
+    output_base = ATTACHMENTS / output_prefix
     for extension in ("pdf", "svg", "png"):
         kwargs = {"dpi": 300} if extension == "png" else {}
         fig.savefig(Path(f"{output_base}.{extension}"), bbox_inches="tight", **kwargs)
@@ -206,7 +208,7 @@ def create_migration_plot(data: pd.DataFrame, output_prefix: str, within: bool) 
     ax.set_title("Shading shows the updated runtime winner", fontsize=12)
     fig.subplots_adjust(left=0.14, right=0.985, bottom=0.22, top=0.79)
 
-    output_base = PACKAGE_DIR / output_prefix
+    output_base = ATTACHMENTS / output_prefix
     for extension in ("pdf", "svg", "png"):
         kwargs = {"dpi": 300} if extension == "png" else {}
         fig.savefig(Path(f"{output_base}.{extension}"), bbox_inches="tight", **kwargs)
@@ -291,7 +293,7 @@ def create_sweep_lines(data: pd.DataFrame, styles, ylabel: str, stem: str, *, lo
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="outside upper center", ncols=3, frameon=False, fontsize=18)
     for extension in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE_DIR / f"{stem}.{extension}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{stem}.{extension}", dpi=300)
     plt.close(fig)
 
 

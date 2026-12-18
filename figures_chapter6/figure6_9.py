@@ -14,6 +14,8 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import FixedLocator, StrMethodFormatter
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 RESERVATIONS = (0, 7000, 11500, 13000, 14200)
 METHODS = {
     "managed": ("Naive UVM", "#353535", "D", "-", "#ffffff"),
@@ -77,7 +79,7 @@ def save_panel(measurements, factors, metric, ylabel, phase):
     ax.set_axisbelow(True)
     ax.spines[["top", "right"]].set_visible(False)
     for extension in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"rtx5080_llama_oversubscription_{phase}.{extension}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"rtx5080_llama_oversubscription_{phase}.{extension}", dpi=300)
     plt.close(fig)
 
 
@@ -93,7 +95,7 @@ def save_legend(measurements):
                         fontsize=14, columnspacing=1.0, handlelength=1.6, handletextpad=0.45)
     fig.canvas.draw()
     bounds = legend.get_window_extent().transformed(fig.dpi_scale_trans.inverted())
-    fig.savefig(PACKAGE / "rtx5080_llama_oversubscription_shared_legend.pdf",
+    fig.savefig(ATTACHMENTS / "rtx5080_llama_oversubscription_shared_legend.pdf",
                 bbox_inches=bounds.padded(0.06))
     plt.close(fig)
 

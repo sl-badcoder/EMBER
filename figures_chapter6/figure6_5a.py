@@ -14,6 +14,8 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FixedLocator, FuncFormatter
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 BENCHMARK = "drift"
 STEM = "hotcold_drift_kernel_time"
 X_VALUES = (0, 25, 50, 75, 100)
@@ -93,7 +95,7 @@ def main():
     ax.spines[["left", "bottom"]].set_linewidth(1.2)
     ax.tick_params(axis="both", which="major", length=4, width=1.2)
     for extension in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"{STEM}.{extension}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{STEM}.{extension}", dpi=300)
     plt.close(fig)
     with (PACKAGE / f"{STEM}_plotted.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)

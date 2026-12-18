@@ -18,6 +18,8 @@ import pandas as pd
 
 
 PACKAGE_DIR = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE_DIR / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 INPUT_DIR = PACKAGE_DIR / "data" / "figure6_11_6_12" / "inputs"
 LOG_DIR = INPUT_DIR / "logs"
 PREFIX = "crystal_query_runtime_split_20261216_155516"
@@ -327,7 +329,7 @@ def plot_panels(data: pd.DataFrame) -> None:
             ax.yaxis.set_major_locator(MaxNLocator(nbins=3, min_n_ticks=3))
             ax.yaxis.set_major_formatter(FuncFormatter(lambda value, _: f"{value:g}"))
             for extension in ("pdf", "svg", "png"):
-                fig.savefig(PACKAGE_DIR / f"{panel_stem(device, scale)}.{extension}", dpi=300)
+                fig.savefig(ATTACHMENTS / f"{panel_stem(device, scale)}.{extension}", dpi=300)
             plt.close(fig)
 
 
@@ -380,7 +382,7 @@ def plot_rtx_refresh() -> None:
         ax.yaxis.set_major_locator(MaxNLocator(nbins=3, min_n_ticks=3))
         ax.yaxis.set_major_formatter(FuncFormatter(lambda value, _: f"{value:g}"))
         for extension in ("pdf", "svg", "png"):
-            fig.savefig(PACKAGE_DIR / f"{panel_stem('RTX 5080', scale)}.{extension}", dpi=300)
+            fig.savefig(ATTACHMENTS / f"{panel_stem('RTX 5080', scale)}.{extension}", dpi=300)
         plt.close(fig)
 
 
@@ -404,7 +406,7 @@ def plot_shared_legend(include_ariadne: bool) -> None:
     fig.canvas.draw()
     bounds = legend.get_window_extent().transformed(fig.dpi_scale_trans.inverted())
     filename = "shared_legend.pdf" if include_ariadne else "shared_legend_without_ariadne.pdf"
-    fig.savefig(PACKAGE_DIR / filename, bbox_inches=bounds.padded(0.06))
+    fig.savefig(ATTACHMENTS / filename, bbox_inches=bounds.padded(0.06))
     plt.close(fig)
 
 
@@ -416,7 +418,7 @@ def main() -> None:
     plot_shared_legend(include_ariadne=True)
     plot_shared_legend(include_ariadne=False)
     for name in RTX_EXPORTS:
-        require_file(PACKAGE_DIR / name)
+        require_file((PACKAGE_DIR if name.endswith(".csv") else ATTACHMENTS) / name)
     if args.rtx_refresh_only:
         return
 
@@ -443,7 +445,7 @@ def main() -> None:
     plot_panels(plot_data)
 
     for name in OUTPUTS:
-        path = PACKAGE_DIR / name
+        path = (PACKAGE_DIR if name.endswith(".csv") else ATTACHMENTS) / name
         if not path.is_file() or path.stat().st_size == 0:
             raise ValueError(f"Missing output: {name}")
     print(f"Verified {len(OUTPUTS)} outputs in {PACKAGE_DIR}")

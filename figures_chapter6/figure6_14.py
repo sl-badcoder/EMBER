@@ -14,6 +14,8 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import NullLocator
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 BENCHMARKS = ("cg", "sgemm", "tealeaf", "bfs-worst", "GRAMSCHM")
 PHASES = {
     "helm_kernel_runtime_s": ("run", "#8c8c8c"),
@@ -113,7 +115,7 @@ def draw_panel(results, breakdown):
                                    columnspacing=0.65, handletextpad=0.35)
         legend_fig.canvas.draw()
         bounds = legend.get_window_extent().transformed(legend_fig.dpi_scale_trans.inverted())
-        legend_fig.savefig(PACKAGE / "helm_shared_legend.pdf", bbox_inches=bounds.padded(0.06))
+        legend_fig.savefig(ATTACHMENTS / "helm_shared_legend.pdf", bbox_inches=bounds.padded(0.06))
         plt.close(legend_fig)
         stem = "helm_end_to_end_breakdown_cg_repeats"
     else:
@@ -130,7 +132,7 @@ def draw_panel(results, breakdown):
     ax.grid(axis="y", color="#e5e5e5", linewidth=0.85)
     ax.set_axisbelow(True)
     for extension in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"{stem}.{extension}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{stem}.{extension}", dpi=300)
     plt.close(fig)
 
 

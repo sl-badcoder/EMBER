@@ -13,6 +13,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 STEM = "ablation_vllm"
 METRIC = "output_tokens_per_second"
 CONFIGURATIONS = {
@@ -111,7 +113,7 @@ def main():
     ax.grid(axis="y", alpha=0.23)
 
     for extension in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"{STEM}.{extension}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{STEM}.{extension}", dpi=300)
     plt.close(fig)
     with (PACKAGE / f"{STEM}_plotted.csv").open("w", newline="") as output:
         writer = csv.writer(output)

@@ -15,6 +15,8 @@ from matplotlib.patches import Patch
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 SUFFIX = "0_5x"
 DEVICES = ("RTX 5080", "A40", "H200")
 WORKLOADS = ("pathfinder", "kmeans", "cnn", "bitonic", "radix", "bfs")
@@ -140,7 +142,7 @@ def draw_panel(group, devices, results, y_min, y_max):
     fig.supylabel("Speedup vs. naive UVM", fontsize=17, rotation=90)
     stem = f"{group}_mixte_adaptive_speedup_{SUFFIX}_vram_20261216_142407"
     for ext in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"{stem}.{ext}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{stem}.{ext}", dpi=300)
     plt.close(fig)
     with (PACKAGE / f"{stem}_plotted.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)
@@ -166,7 +168,7 @@ def draw_legend(entries, output_name):
     )
     fig.canvas.draw()
     bounds = legend.get_window_extent().transformed(fig.dpi_scale_trans.inverted())
-    fig.savefig(PACKAGE / output_name, bbox_inches=bounds.padded(0.06))
+    fig.savefig(ATTACHMENTS / output_name, bbox_inches=bounds.padded(0.06))
     plt.close(fig)
 
 

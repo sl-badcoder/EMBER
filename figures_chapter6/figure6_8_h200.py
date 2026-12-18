@@ -13,6 +13,8 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 VRAM_BYTES = 16_000_000_000
 COLORS = {
     "managed": "#ffffff",
@@ -124,7 +126,7 @@ def draw_phase(data, models, phase, tokens):
     ax.spines[["top", "right"]].set_visible(False)
     stem = f"h200_llama_{phase}_speedup_20261216_150040"
     for extension in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"{stem}.{extension}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{stem}.{extension}", dpi=300)
     plt.close(fig)
     with (PACKAGE / f"{stem}_plotted.csv").open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(records[0]))

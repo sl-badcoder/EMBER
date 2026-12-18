@@ -9,6 +9,8 @@ from matplotlib.patches import Patch
 from matplotlib.ticker import MultipleLocator, StrMethodFormatter
 
 PACKAGE = Path(__file__).resolve().parent
+ATTACHMENTS = PACKAGE / "attachments"
+ATTACHMENTS.mkdir(exist_ok=True)
 WORKLOADS = ("k-means", "radix-sort", "vLLM", "crystal")
 SETTINGS = (4, 8, 16, 32)
 BASELINE = 16
@@ -132,7 +134,7 @@ def main():
               fontsize=14, handlelength=1.15,
               handletextpad=0.4, columnspacing=0.8, borderaxespad=0)
     for extension in ("pdf", "svg", "png"):
-        fig.savefig(PACKAGE / f"{STEM}.{extension}", dpi=300)
+        fig.savefig(ATTACHMENTS / f"{STEM}.{extension}", dpi=300)
     plt.close(fig)
 
 
