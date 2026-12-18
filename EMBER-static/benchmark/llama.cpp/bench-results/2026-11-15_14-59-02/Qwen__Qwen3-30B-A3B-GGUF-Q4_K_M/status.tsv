@@ -1,0 +1,2 @@
+variant	status	jsonl	log
+managed	OK	bench-results/2026-11-15_14-59-02/Qwen__Qwen3-30B-A3B-GGUF-Q4_K_M/managed.jsonl	bench-results/2026-11-15_14-59-02/Qwen__Qwen3-30B-A3B-GGUF-Q4_K_M/managed.log
