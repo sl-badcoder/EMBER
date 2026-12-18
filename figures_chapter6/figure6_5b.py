@@ -14,6 +14,7 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FixedLocator, FuncFormatter
 
 PACKAGE = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE / "data" / "figure6_5b"
 ATTACHMENTS = PACKAGE / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 BENCHMARK = "hotcold"
@@ -106,7 +107,7 @@ def main():
     legend_figure.savefig(ATTACHMENTS / "hotcold_shared_legend.pdf", bbox_inches=bounds.padded(0.06))
     plt.close(legend_figure)
     plt.close(fig)
-    with (PACKAGE / f"{STEM}_plotted.csv").open("w", newline="") as stream:
+    with (DATA_DIR / f"{STEM}_plotted.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(["variant", "footprint_gib", "repeats", "median_runtime_s",
                          "min_runtime_s", "max_runtime_s"])

@@ -14,6 +14,7 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FixedLocator, FuncFormatter
 
 PACKAGE = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE / "data" / "figure6_5a"
 ATTACHMENTS = PACKAGE / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 BENCHMARK = "drift"
@@ -97,7 +98,7 @@ def main():
     for extension in ("pdf", "svg", "png"):
         fig.savefig(ATTACHMENTS / f"{STEM}.{extension}", dpi=300)
     plt.close(fig)
-    with (PACKAGE / f"{STEM}_plotted.csv").open("w", newline="") as stream:
+    with (DATA_DIR / f"{STEM}_plotted.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(["variant", "drift_pct", "repeats", "median_runtime_s",
                          "min_runtime_s", "max_runtime_s"])

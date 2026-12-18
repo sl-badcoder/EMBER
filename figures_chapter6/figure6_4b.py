@@ -13,6 +13,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 PACKAGE = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE / "data" / "figure6_4b"
 ATTACHMENTS = PACKAGE / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 STEM = "ablation_thrust_sort"
@@ -114,7 +115,7 @@ def main():
     for extension in ("pdf", "svg", "png"):
         fig.savefig(ATTACHMENTS / f"{STEM}.{extension}", dpi=300)
     plt.close(fig)
-    with (PACKAGE / f"{STEM}_plotted.csv").open("w", newline="") as output:
+    with (DATA_DIR / f"{STEM}_plotted.csv").open("w", newline="") as output:
         writer = csv.writer(output)
         writer.writerow(["configuration", "repeat", METRIC, f"mean_{METRIC}",
                          "repeat_speedup", "bar_speedup"])

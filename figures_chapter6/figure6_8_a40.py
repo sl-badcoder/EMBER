@@ -16,6 +16,7 @@ from matplotlib.patches import Patch
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
 
 PACKAGE = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE / "data" / "figure6_8_a40"
 ATTACHMENTS = PACKAGE / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 VRAM_BYTES = 16_000_000_000
@@ -143,7 +144,7 @@ def draw_phase(data, models, phase, tokens):
     for extension in ("pdf", "svg", "png"):
         fig.savefig(ATTACHMENTS / f"{stem}.{extension}", dpi=300)
     plt.close(fig)
-    with (PACKAGE / f"{stem}_plotted.csv").open("w", newline="") as stream:
+    with (DATA_DIR / f"{stem}_plotted.csv").open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(records[0]))
         writer.writeheader()
         writer.writerows(records)

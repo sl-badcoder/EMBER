@@ -15,6 +15,7 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import FixedLocator, StrMethodFormatter
 
 PACKAGE = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE / "data" / "figure6_10"
 ATTACHMENTS = PACKAGE / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 BATCHES = (1, 2, 4, 8, 16, 24, 32)
@@ -127,7 +128,7 @@ def main():
     draw(prefill, "prefill")
     draw(generation, "generation")
     draw_shared_legend({method for method, _ in prefill.keys() | generation.keys()})
-    with (PACKAGE / "vllm_pass2_phase_latency_plotted.csv").open("w", newline="") as stream:
+    with (DATA_DIR / "vllm_pass2_phase_latency_plotted.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(["method", "batch_size", "effective_prefill_tokens_per_second",
                          "output_tokens_per_second", "cached_prompt_tokens",

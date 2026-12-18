@@ -14,6 +14,7 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import FixedLocator, StrMethodFormatter
 
 PACKAGE = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE / "data" / "figure6_9"
 ATTACHMENTS = PACKAGE / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 RESERVATIONS = (0, 7000, 11500, 13000, 14200)
@@ -107,7 +108,7 @@ def main():
     for metric, (ylabel, phase) in PHASES.items():
         save_panel(measurements, factors, metric, ylabel, phase)
     save_legend(measurements)
-    with (PACKAGE / "rtx5080_llama_oversubscription_plotted.csv").open("w", newline="") as stream:
+    with (DATA_DIR / "rtx5080_llama_oversubscription_plotted.csv").open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(next(iter(measurements.values()))))
         writer.writeheader()
         writer.writerows(measurements.values())

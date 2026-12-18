@@ -9,6 +9,7 @@ from matplotlib.patches import Patch
 from matplotlib.ticker import MultipleLocator, StrMethodFormatter
 
 PACKAGE = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE / "data" / "figure6_2a"
 ATTACHMENTS = PACKAGE / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 WORKLOADS = ("k-means", "radix-sort", "vLLM", "crystal")
@@ -103,7 +104,7 @@ def main():
     ax.axhline(1, color="#777777", linestyle="--", linewidth=1, zorder=1)
     ax.tick_params(axis="x", length=3, pad=5)
 
-    with (PACKAGE / f"{STEM}.csv").open("w", newline="") as destination:
+    with (DATA_DIR / f"{STEM}.csv").open("w", newline="") as destination:
         writer = csv.writer(destination)
         writer.writerow(["workload", "setting", "metric", "metric_mean",
                          "metric_sample_sd", "completed_runs", "speedup", "speedup_se",

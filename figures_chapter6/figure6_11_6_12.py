@@ -18,6 +18,7 @@ import pandas as pd
 
 
 PACKAGE_DIR = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE_DIR / "data" / "figure6_11_6_12"
 ATTACHMENTS = PACKAGE_DIR / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 INPUT_DIR = PACKAGE_DIR / "data" / "figure6_11_6_12" / "inputs"
@@ -360,7 +361,7 @@ def plot_rtx_refresh() -> None:
     if not runtimes.map(math.isfinite).all() or (runtimes <= 0).any():
         raise ValueError("RTX 5080 timings must be finite and positive")
     data = aggregate_measured_runs(runs.assign(device="RTX 5080"))
-    data.to_csv(PACKAGE_DIR / "crystal_rtx5080_sf25_sf50_plot_data.csv", index=False)
+    data.to_csv(DATA_DIR / "crystal_rtx5080_sf25_sf50_plot_data.csv", index=False)
 
     apply_style()
     positions = list(range(len(RTX_QUERIES)))
@@ -418,7 +419,7 @@ def main() -> None:
     plot_shared_legend(include_ariadne=True)
     plot_shared_legend(include_ariadne=False)
     for name in RTX_EXPORTS:
-        require_file((PACKAGE_DIR if name.endswith(".csv") else ATTACHMENTS) / name)
+        require_file((DATA_DIR if name.endswith(".csv") else ATTACHMENTS) / name)
     if args.rtx_refresh_only:
         return
 
@@ -438,14 +439,14 @@ def main() -> None:
     plot_data["variant_order"] = plot_data["variant"].map(variant_order)
     plot_data.sort_values(["device_order", "scale_factor", "query", "variant_order"]).drop(
         columns=["device_order", "variant_order"]
-    ).to_csv(PACKAGE_DIR / f"{PREFIX}_plot_data.csv", index=False)
+    ).to_csv(DATA_DIR / f"{PREFIX}_plot_data.csv", index=False)
     raw_data.sort_values(["device", "scale_factor", "query", "variant", "repeat"]).to_csv(
-        PACKAGE_DIR / f"{PREFIX}_measured_run_data.csv", index=False
+        DATA_DIR / f"{PREFIX}_measured_run_data.csv", index=False
     )
     plot_panels(plot_data)
 
     for name in OUTPUTS:
-        path = (PACKAGE_DIR if name.endswith(".csv") else ATTACHMENTS) / name
+        path = (DATA_DIR if name.endswith(".csv") else ATTACHMENTS) / name
         if not path.is_file() or path.stat().st_size == 0:
             raise ValueError(f"Missing output: {name}")
     print(f"Verified {len(OUTPUTS)} outputs in {PACKAGE_DIR}")

@@ -15,6 +15,7 @@ import numpy as np
 import pandas as pd
 
 PACKAGE_DIR = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE_DIR / "data" / "figure6_15_6_16"
 ATTACHMENTS = PACKAGE_DIR / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 INPUTS = PACKAGE_DIR / "data" / "figure6_15_6_16" / "inputs"
@@ -341,7 +342,7 @@ def create_migration_lines(case: str) -> None:
     stem = f"microbench_130_{case}_passes_vab_migration_lines_four_panels"
     create_sweep_lines(data, styles, "Data moved [GB]", stem, log_y=False)
     plotted_data = data[data["randomness"].isin(LINE_RANDOMNESS)]
-    plotted_data.to_csv(PACKAGE_DIR / f"{stem}_plot_data.csv", index=False)
+    plotted_data.to_csv(DATA_DIR / f"{stem}_plot_data.csv", index=False)
 
 
 def main():
@@ -355,8 +356,8 @@ def main():
         create_runtime_lines(heat, case)
         create_migration_lines(case)
         create_migration_plot(moved, move_name, within=case == "within")
-        data.to_csv(PACKAGE_DIR / f"{heat_name}_runtime_comparison.csv", index=False)
-        moved.to_csv(PACKAGE_DIR / f"{move_name}_plot_data.csv", index=False)
+        data.to_csv(DATA_DIR / f"{heat_name}_runtime_comparison.csv", index=False)
+        moved.to_csv(DATA_DIR / f"{move_name}_plot_data.csv", index=False)
         for label, scope in (("full sweep", data), ("heatmap", heat), ("migration shading", moved)):
             geomean = np.exp(np.log(scope["adaptive_speedup_vs_old"]).mean())
             faster = (scope["adaptive_speedup_vs_old"] > 1).sum()

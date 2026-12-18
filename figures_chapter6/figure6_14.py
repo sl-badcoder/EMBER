@@ -14,6 +14,7 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import NullLocator
 
 PACKAGE = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE / "data" / "figure6_14"
 ATTACHMENTS = PACKAGE / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 BENCHMARKS = ("cg", "sgemm", "tealeaf", "bfs-worst", "GRAMSCHM")
@@ -142,7 +143,7 @@ def main():
     results = load_results()
     draw_panel(results, breakdown=True)
     draw_panel(results, breakdown=False)
-    with (PACKAGE / "helm_mixte_plotted_cg_repeats.csv").open("w", newline="") as stream:
+    with (DATA_DIR / "helm_mixte_plotted_cg_repeats.csv").open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(results[0]))
         writer.writeheader()
         writer.writerows(results)

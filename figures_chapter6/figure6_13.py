@@ -14,6 +14,7 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FormatStrFormatter, NullLocator
 
 PACKAGE = Path(__file__).resolve().parent
+DATA_DIR = PACKAGE / "data" / "figure6_13"
 ATTACHMENTS = PACKAGE / "attachments"
 ATTACHMENTS.mkdir(exist_ok=True)
 STEM = "gh200_workload_runtime"
@@ -109,7 +110,7 @@ def main():
     for ext in ("pdf", "svg", "png"):
         fig.savefig(ATTACHMENTS / f"{STEM}.{ext}", dpi=300)
     plt.close(fig)
-    with (PACKAGE / f"{STEM}_plotted.csv").open("w", newline="") as stream:
+    with (DATA_DIR / f"{STEM}_plotted.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(["nominal_vram_multiple", "app_working_set_gib", "workload",
                          "method", "runtime_s", "status", "source_file"])
